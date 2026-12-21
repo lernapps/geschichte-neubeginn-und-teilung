@@ -31,6 +31,17 @@ blocks:
           year: 1947
         source: { de: "eigener Text nach Berichten der Zeit", en: "own text based on reports of the time" }
         licence: CC-BY-4.0
+      - type: figure
+        image: images/truemmer-berlin-1945.jpg
+        alt:
+          de: "Schwarzweißfoto: Die Fassade eines großen, ausgebrannten Gebäudes mit eingestürzten Dachteilen, davor ein Schuttberg, auf der Straße ein Pferdefuhrwerk und ein Geländewagen."
+          en: "Black-and-white photo: the facade of a large burnt-out building with collapsed roof parts, a pile of rubble in front, a horse cart and an off-road vehicle on the street."
+        caption:
+          de: "Trümmer einer Schule in Berlin, Juli 1945 (Foto eines US-Soldaten, Darstellung der Zerstörung, kein Frankfurter Motiv). Es zeigt, in was für Städten die Menschen lebten."
+          en: "Ruins of a school in Berlin, July 1945 (photo by a US soldier, showing the destruction, not a Frankfurt scene). It shows the kind of cities people lived in."
+        source: https://www.trumanlibrary.gov/photograph-records/2017-1085
+        author: "Richard Beckman, Harry S. Truman Library"
+        licence: gemeinfrei
       - type: multiple-choice
         id: alltag-brief
         text:
@@ -85,6 +96,17 @@ blocks:
             Food came only on **ration cards**. They gave each person a fixed amount. In many cities in 1946 and 1947 this was often only 1,000 to 1,500 calories a day, less than an adult needs. Factories and railways lay in ruins. In the east the farmland of the lost eastern areas was missing, and there were more people to feed. Those who could went to the countryside and swapped belongings for food. On the **black market** forbidden trade went on. A cigarette counted almost like money there. The winter of 1946/47 was exceptionally cold, and coal was missing.
 
             The Brandt family gets through. Konrad is classified as a fellow traveller and teaches again from 1947.
+      - type: figure
+        image: images/lebensmittelkarten-wien-1947.jpg
+        alt:
+          de: "Foto eines Holzrahmens, hinter Glas viele aufgeklebte Papierkarten: Tabellen für Lebensmittelaufrufe, eine Lebensmittelkarte für Erwachsene, eine orangefarbene Reichskleiderkarte."
+          en: "Photo of a wooden frame with many paper cards stuck behind glass: tables for food calls, an adult ration card, an orange clothing card."
+        caption:
+          de: "Lebensmittelkarten und Bezugskarten aus Wien, 1946 bis 1948. Es sind Karten aus Österreich, das ebenfalls besetzt war. Das Prinzip war in Deutschland gleich: Essen gab es nur gegen Karte."
+          en: "Ration cards and entitlement cards from Vienna, 1946 to 1948. These are cards from Austria, which was also occupied. The principle was the same in Germany: food only against a card."
+        source: https://www.noemuseen.at/objekt-detail/catalog/201669/
+        author: "Landesernährungsamt Wien; Foto: MuseumORTH / Niederösterreichische Museen"
+        licence: CC0-1.0
       - type: definition
         term: { de: "Schwarzmarkt", en: "Black market" }
         explanation:
@@ -127,59 +149,24 @@ blocks:
         explanation:
           de: Alle vier Wörter beschreiben, wie Menschen den Mangel bewältigten.
           en: All four words describe how people coped with the shortage.
-      - type: single-choice
+      - type: number
         id: alltag-hunger
         text:
-          de: Warum reichte das Essen in den ersten Nachkriegsjahren nicht?
-          en: Why was there not enough food in the first post-war years?
-        options:
-          - text:
+          de: Ein Erwachsener braucht etwa 2.400 Kalorien am Tag. Auf den Karten stehen in einer Stadt 1.200 Kalorien. Wie viel Prozent seines Bedarfs deckt die Karte?
+          en: An adult needs about 2,400 calories a day. In one city the cards give 1,200 calories. What percentage of the need does the card cover?
+        answer: 50
+        tolerance: 0
+        unit: { de: "%", en: "%" }
+        mistakes:
+          - answer: 200
+            message:
               {
-                de: "Zerstörte Verkehrswege, verlorene Äcker im Osten und mehr Menschen kamen zusammen.",
-                en: "Destroyed transport routes, lost fields in the east and more people came together.",
-              }
-            correct: true
-            info:
-              {
-                de: "Mehrere Folgen des Krieges wirkten gleichzeitig.",
-                en: "Several consequences of the war worked at the same time.",
-              }
-          - text:
-              {
-                de: "Die Besatzer nahmen den Menschen absichtlich alle Lebensmittel weg.",
-                en: "The occupiers deliberately took all food from the people.",
-              }
-            correct: false
-            info:
-              {
-                de: "Die Siegermächte brachten selbst Hilfsgüter ins Land.",
-                en: "The victorious powers themselves brought relief supplies into the country.",
-              }
-          - text:
-              {
-                de: "Die Bauern erzeugten freiwillig weniger, weil sie keine Lust mehr hatten.",
-                en: "Farmers produced less on purpose because they no longer felt like working.",
-              }
-            correct: false
-            info:
-              {
-                de: "Es fehlten Dünger, Maschinen und Arbeitskräfte.",
-                en: "Fertiliser, machines and workers were missing.",
-              }
-          - text:
-              {
-                de: "Die Rationen waren gesetzlich auf einen niedrigen Wert gesenkt worden.",
-                en: "The rations had been cut to a low level by law.",
-              }
-            correct: false
-            info:
-              {
-                de: "Die Rationen waren so klein, weil es zu wenig gab.",
-                en: "The rations were small because there was too little.",
+                de: "Du hast den Bedarf durch die Karte geteilt. Gefragt ist, welcher Teil des Bedarfs gedeckt ist.",
+                en: "You divided the need by the card. The question asks which part of the need is covered.",
               }
         explanation:
-          de: Der Hunger hatte viele Ursachen. Er war nicht Absicht eines Einzelnen.
-          en: The hunger had many causes. It was not the intention of any one person.
+          de: Die Karte deckt die Hälfte. Die Lücke entstand aus mehreren Folgen des Krieges, nämlich zerstörte Verkehrswege, verlorene Äcker im Osten und mehr Menschen.
+          en: The card covers half. The gap arose from several consequences of the war, namely destroyed transport routes, lost fields in the east and more people.
   - type: section
     id: urteil
     title:

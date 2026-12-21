@@ -5,59 +5,42 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
-
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Explainer „Neubeginn und Teilung 1945–1949“ des Epics Geschichte (lernapps/apps#546, Issue #524), Strang `geschichte/nachkriegszeit` der Lernlandkarte (https://lernapps.net/apps/map/geschichte.json). Deutschland, Geschichte, weiterführende Schule. Keine Klassenstufe in Titeln und Texten. Orientierung: Lehrpläne HE, BY, NW (willkommen, nicht verbindlich). Gemeinsame Regeln und Komponenten: Branch `vorgaben` (`konzepte/epic/regeln.md`, `konzepte/komponenten/`).
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+Kapitel `stunde-null` „Stunde Null?“: `recap` (kriegsende-1945, flucht-und-vertreibung) · `zonen` (potsdamer-konferenz: Ich kann erklären, was die Siegermächte 1945 auf der Potsdamer Konferenz beschlossen und wie Deutschland in Besatzungszonen geteilt wurde) · `entnazifizierung` (Ich kann erklären, was Entnazifizierung bedeutete und wie die Siegermächte sie umsetzten) · `alltag` (nachkriegsalltag, mit Urteil zur Leitfrage „Stunde Null?“).
+Kapitel `zwei-staaten` „Zwei Staaten entstehen“: `recap` (weimarer-verfassung) · `kalter-krieg` (Ich kann erklären, wie nach 1945 der Kalte Krieg entstand) · `doppelte-staatsgruendung` (Ich kann erklären, wie es 1949 zur Gründung von zwei deutschen Staaten kam) · `grundgesetz` (Ich kann wichtige Grundsätze des Grundgesetzes nennen und Lehren aus Weimar zeigen; mit Urteil und Gegenwartsbezug). Übungs-IDs stehen in den Seiten (`zonen-*`, `entnazi-*`, `alltag-*`, `urteil-*`, `kk-*`, `staat-*`, `gg-*`).
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Dateien: `src/<kapitel>/<seite>.yaml`, Seitenliste in `chapter.yaml`. Fest: Abschnitte `einstieg` (Leitfrage, Komponente), `erklaerung`, `quellen` (nur kalter-krieg), `uebung`, `urteil` (am Ende jedes Kapitels). Jede Seite 4–5 Übungen in verschiedenen Arten, Text unter 350 Wörtern. Zweisprachig: jeder Text `{ de, en }`. Erste Seite jedes Kapitels (nach der Wiederholung) beginnt mit `ZeitstrahlAnzeige`. Die Familie Brandt (Frankfurt, Großvater Konrad, Lotte, Karl; Flüchtlinge Sommer) ist **erfunden** und als erfunden gekennzeichnet.
+YAML-Falle: In Flow-Maps `{ de: …, en: … }` Texte mit Komma oder Doppelpunkt in Anführungszeichen setzen. `.vibe/sketches/quote-flow.py` tut das, setzt aber nur dort an, wo noch keine Anführungszeichen stehen; nach dem Lauf `npx vp check --fix`.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+Du-Form. Begriffe: Besatzungszone, Potsdamer Abkommen, Entnazifizierung, Spruchkammer, Persilschein, Schwarzmarkt, Kalter Krieg, Marshallplan, Luftbrücke, Parlamentarischer Rat, Grundgesetz, Konstruktives Misstrauensvotum (je einmal als `definition`). Täterbegriffe wie „Mitläufer“ in Anführungszeichen oder erklärt. In `ordering` keine Zahl in den Optionen; Zahlen stehen in der Erklärung.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+Quelle einordnen: `single-choice` mit `quote` als Material (`kalter-krieg`, `kk-absicht`). Ordnen: `ordering` ohne Zahlen (`zonen-reihenfolge`, `staat-reihenfolge`). Zuordnen: `matching` (`zonen-staedte`, `gg-lehren`). Belege und Perspektiven: `multiple-choice` (`urteil-belege`, `kk-ostsicht`). Zahl: `number` (`staat-blockade`). Urteil: Belege per `multiple-choice`, Urteilsart per `single-choice`, dieselbe Leitfrage am Anfang und Ende. Richtige Option nie länger als die falschen; falsche Optionen sind typische Fehlvorstellungen.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+Komponenten aus `vorgaben` (Herkunft im Dateikopf): `KarteAnzeige` (G-02) mit Daten `deutschland-grundkarte`, `zonen-gebiete`, `zonen-orte` (Gebiete per `.vibe/sketches/zonen.py` aus Näherungen erzeugt, vereinfacht), `SchaubildAnzeige` (G-03) mit `verfassung-weimar-*` (Herkunft geschichte-weimarer-republik) und `verfassung-gg-*` (eigen), `ZeitstrahlAnzeige` (G-01). Fotos in `src/images/` mit Nachweis aus `bilder/geschichte-neubeginn-und-teilung/nachweis.yaml`; fehlende Originale (Fragebogen, DDR-Gründung, Grundgesetz-Unterzeichnung) werden beschrieben und verlinkt.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Lernlandkarte Geschichte; Fachliteratur zu Potsdamer Abkommen, Entnazifizierung, Truman-Doktrin, Marshallplan, Währungsreform, Berlin-Blockade, Grundgesetz. Wörtliche Zitate nur kurz und amtlich (Truman 12.3.1947, Marshall 5.6.1947, Grundgesetz Art. 1); Potsdam und Fragebogen als Nacherzählung bzw. Nachbildung gekennzeichnet. Zahlen mit Spanne (Flüchtlinge 12–14 Millionen, Kalorien 1.000–1.500). Ungeprüft: Internetzugang war eingeschränkt, Fakten aus Fachwissen.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Kompetenzen des Kapitels in der Lernlandkarte lesen. 2. Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten, ins `chapters` von `src/app.yaml`. 3. Nach dem Muster einer vorhandenen Seite schreiben (Zeitstrahl, Leitfrage, Quelle mit Kärtchen, 4–5 Übungen, Urteil). 4. Bilder über die Bilder-Session besorgen. 5. `quote-flow.py` und `npx vp check --fix`, `npx vp build`, `npx --no -- lernapps check`. 6. Inhalt dieses Leitfadens nachführen und committen.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+- Flow-Maps `{ de: …, en: … }`: Texte mit Komma oder Doppelpunkt in Anführungszeichen. Ein Text, der mit `{` beginnt (`{von} {verb}`), nie durch ein Skript quoten lassen; `texte` von `SchaubildAnzeige` von Hand prüfen.
+- Ein Skript, das Anführungszeichen setzt, darf nie ein zweites Mal über dieselbe Datei laufen, ohne vorher zu prüfen, dass keine Werte mit eingebetteten Anführungszeichen entstehen (`grep "'\""`).
+- Jede Übung ohne den Seitentext lösbar? Dann umbauen (Regel Nachtrag 3 des Epics).

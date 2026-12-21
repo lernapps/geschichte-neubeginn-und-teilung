@@ -19,10 +19,9 @@ blocks:
       de: Wer konnte in Weimar den Reichstag auflösen?
       en: Who could dissolve the Reichstag in Weimar?
     options:
-      - text: { de: '"Der Reichspräsident"', en: '"The Reich President"' }
+      - text: { de: "Der Reichspräsident", en: "The Reich President" }
         correct: true
-        info: { de: '"Das war eine große Macht des Präsidenten."', en: '"That was a great power of the President."' }
-      - text: { de: '"Der Reichskanzler allein"', en: '"The Chancellor alone"' }
+        info: { de: "Das war eine große Macht des Präsidenten.", en: "That was a great power of the President." }
+      - text: { de: "Der Reichskanzler allein", en: "The Chancellor alone" }
         correct: false
-        info:
-          { de: '"Der Kanzler brauchte dafür den Präsidenten."', en: '"The Chancellor needed the President for it."' }
+        info: { de: "Der Kanzler brauchte dafür den Präsidenten.", en: "The Chancellor needed the President for it." }

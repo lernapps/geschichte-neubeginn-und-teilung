@@ -24,8 +24,8 @@ blocks:
           de: Fragebogen von Konrad Brandt (erfunden, nachgebildet)
           en: Questionnaire of Konrad Brandt (invented, reconstructed)
         header:
-          - { de: '"Frage"', en: '"Question"' }
-          - { de: '"Antwort"', en: '"Answer"' }
+          - { de: "Frage", en: "Question" }
+          - { de: "Antwort", en: "Answer" }
         rowHeaders: true
         rows:
           - - {
@@ -44,39 +44,43 @@ blocks:
             - { de: '''"Ja, seit 1934"''', en: '''"Yes, since 1934"''' }
           - - { de: '''"Wurden Sie nach 1933 befördert?"''', en: '''"Were you promoted after 1933?"''' }
             - { de: '''"Ja, 1939 zum Oberstudienrat"''', en: '''"Yes, in 1939 to senior teacher"''' }
+      - type: text
+        text:
+          de: "Das Original kannst du dir ansehen, aber hier ist es nicht abgebildet, weil kein frei nutzbarer Scan vorliegt: [Fragebogen zur Entnazifizierung 1946 (German History in Documents and Images)](https://germanhistorydocs.org/de/die-besatzungszeit-und-die-entstehung-zweier-staaten-1945-1961/fragebogen-zur-entnazifizierung-1946)."
+          en: "You can look at the original, but it is not shown here because no freely usable scan exists: [Questionnaire on denazification 1946 (German History in Documents and Images)](https://germanhistorydocs.org/de/die-besatzungszeit-und-die-entstehung-zweier-staaten-1945-1961/fragebogen-zur-entnazifizierung-1946)."
       - type: single-choice
         id: fragebogen-einstufung
         text:
           de: Konrad Brandt war nur Mitglied und hatte kein Parteiamt. Das Gesetz von 1946 kennt fünf Gruppen. Welche Gruppe lag für ihn am nächsten?
           en: Konrad Brandt was only a member and held no party office. The law of 1946 knows five groups. Which group was closest for him?
         options:
-          - text: { de: '"Mitläufer"', en: '"Fellow traveller"' }
+          - text: { de: "Mitläufer", en: "Fellow traveller" }
             correct: true
             info:
               {
-                de: '"So hießen Menschen, die nur mitgemacht hatten, ohne selbst Täter zu sein."',
-                en: '"This was the name for people who had only gone along without being perpetrators themselves."',
+                de: "So hießen Menschen, die nur mitgemacht hatten, ohne selbst Täter zu sein.",
+                en: "This was the name for people who had only gone along without being perpetrators themselves.",
               }
-          - text: { de: '"Belasteter"', en: '"Offender"' }
+          - text: { de: "Belasteter", en: "Offender" }
             correct: false
             info:
               {
-                de: '"Belastete waren Aktivisten, Nutznießer oder Militaristen."',
-                en: '"Offenders were activists, profiteers or militarists."',
+                de: "Belastete waren Aktivisten, Nutznießer oder Militaristen.",
+                en: "Offenders were activists, profiteers or militarists.",
               }
-          - text: { de: '"Entlasteter"', en: '"Exonerated person"' }
+          - text: { de: "Entlasteter", en: "Exonerated person" }
             correct: false
             info:
               {
-                de: '"Dafür hätte er nachweisen müssen, dass er Widerstand geleistet hatte."',
-                en: '"For that he would have had to prove that he had resisted."',
+                de: "Dafür hätte er nachweisen müssen, dass er Widerstand geleistet hatte.",
+                en: "For that he would have had to prove that he had resisted.",
               }
-          - text: { de: '"Hauptschuldiger"', en: '"Major offender"' }
+          - text: { de: "Hauptschuldiger", en: "Major offender" }
             correct: false
             info:
               {
-                de: '"Das waren führende Täter wie Kriegsverbrecher."',
-                en: '"These were leading perpetrators such as war criminals."',
+                de: "Das waren führende Täter wie Kriegsverbrecher.",
+                en: "These were leading perpetrators such as war criminals.",
               }
         explanation:
           de: Es zählte, was jemand getan hatte, nicht nur, ob er Mitglied war. Die Spruchkammer entschied am Ende im Einzelfall.
@@ -102,23 +106,23 @@ blocks:
 
             **Soviet zone:** Here many people were dismissed from administration and schools, and large landowners and entrepreneurs were expropriated. The occupiers held suspects in special camps, including people without serious guilt. In 1948 the Soviet military administration declared denazification finished. Many former members found a place in the SED.
       - type: definition
-        term: { de: '"Entnazifizierung"', en: '"Denazification"' }
+        term: { de: "Entnazifizierung", en: "Denazification" }
         explanation:
           de: Der Versuch der Besatzungsmächte, Anhänger und Täter des Nationalsozialismus aus Ämtern, Schulen und Wirtschaft zu entfernen.
           en: The attempt of the occupying powers to remove followers and perpetrators of National Socialism from offices, schools and business.
       - type: definition
-        term: { de: '"Spruchkammer"', en: '"Denazification tribunal (Spruchkammer)"' }
+        term: { de: "Spruchkammer", en: "Denazification tribunal (Spruchkammer)" }
         explanation:
           de: Ein Laiengericht in den Westzonen, das ab 1946 entschied, in welche Gruppe ein Mensch eingestuft wurde.
           en: A lay tribunal in the western zones that from 1946 decided which group a person was placed in.
       - type: definition
-        term: { de: '"Persilschein"', en: '"Persilschein"' }
+        term: { de: "Persilschein", en: "Persilschein" }
         explanation:
           de: Eine Bestätigung von Bekannten, dass jemand kein überzeugter Nationalsozialist gewesen sei. Der Name spielt auf ein Waschmittel an.
           en: A statement by acquaintances that someone had not been a convinced Nazi. The name alludes to a washing powder.
   - type: section
     id: uebung
-    title: { de: '"Übung"', en: '"Practice"' }
+    title: { de: "Übung", en: "Practice" }
     blocks:
       - type: matching
         id: entnazi-gruppen
@@ -127,24 +131,24 @@ blocks:
           en: Match each description to the group in which the tribunal placed such a person.
         pairs:
           - {
-              left: { de: '"Hat leitend an Verbrechen mitgewirkt"', en: '"Took a leading part in crimes"' },
-              right: { de: '"Hauptschuldiger"', en: '"Major offender"' },
+              left: { de: "Hat leitend an Verbrechen mitgewirkt", en: "Took a leading part in crimes" },
+              right: { de: "Hauptschuldiger", en: "Major offender" },
             }
           - {
               left:
                 {
-                  de: '"Hat als Aktivist oder Nutznießer vom Regime profitiert"',
-                  en: '"Profited from the regime as an activist or beneficiary"',
+                  de: "Hat als Aktivist oder Nutznießer vom Regime profitiert",
+                  en: "Profited from the regime as an activist or beneficiary",
                 },
-              right: { de: '"Belasteter"', en: '"Offender"' },
+              right: { de: "Belasteter", en: "Offender" },
             }
           - {
-              left: { de: '"War nur Mitglied und zahlte Beiträge"', en: '"Was only a member and paid dues"' },
-              right: { de: '"Mitläufer"', en: '"Fellow traveller"' },
+              left: { de: "War nur Mitglied und zahlte Beiträge", en: "Was only a member and paid dues" },
+              right: { de: "Mitläufer", en: "Fellow traveller" },
             }
           - {
-              left: { de: '"Hat nachweislich Widerstand geleistet"', en: '"Demonstrably resisted"' },
-              right: { de: '"Entlasteter"', en: '"Exonerated person"' },
+              left: { de: "Hat nachweislich Widerstand geleistet", en: "Demonstrably resisted" },
+              right: { de: "Entlasteter", en: "Exonerated person" },
             }
         explanation:
           de: Die Gruppen sagten, wie viel Verantwortung jemand getragen hatte.
@@ -157,43 +161,43 @@ blocks:
         options:
           - text:
               {
-                de: '"Die Befragten hatten einen Grund, Belastendes zu verschweigen."',
-                en: '"The people questioned had a reason to leave out incriminating facts."',
+                de: "Die Befragten hatten einen Grund, Belastendes zu verschweigen.",
+                en: "The people questioned had a reason to leave out incriminating facts.",
               }
             correct: true
             info:
               {
-                de: '"Von der Einstufung hing ab, ob sie arbeiten durften."',
-                en: '"Their classification decided whether they were allowed to work."',
+                de: "Von der Einstufung hing ab, ob sie arbeiten durften.",
+                en: "Their classification decided whether they were allowed to work.",
               }
           - text:
               {
-                de: '"Die Fragebögen wurden erst Jahrzehnte später geschrieben."',
-                en: '"The questionnaires were written only decades later."',
+                de: "Die Fragebögen wurden erst Jahrzehnte später geschrieben.",
+                en: "The questionnaires were written only decades later.",
               }
             correct: false
             info:
               {
-                de: '"Sie entstanden 1945 und 1946, also in der Zeit selbst."',
-                en: '"They were made in 1945 and 1946, that is in the time itself."',
+                de: "Sie entstanden 1945 und 1946, also in der Zeit selbst.",
+                en: "They were made in 1945 and 1946, that is in the time itself.",
               }
           - text:
               {
-                de: '"Die Besatzer haben alle Antworten selbst eingetragen."',
-                en: '"The occupiers entered all the answers themselves."',
+                de: "Die Besatzer haben alle Antworten selbst eingetragen.",
+                en: "The occupiers entered all the answers themselves.",
               }
             correct: false
-            info: { de: '"Die Menschen füllten die Bögen selbst aus."', en: '"People filled in the forms themselves."' }
+            info: { de: "Die Menschen füllten die Bögen selbst aus.", en: "People filled in the forms themselves." }
           - text:
               {
-                de: '"In den Fragebögen standen nur erfundene Fragen."',
-                en: '"The questionnaires contained only invented questions."',
+                de: "In den Fragebögen standen nur erfundene Fragen.",
+                en: "The questionnaires contained only invented questions.",
               }
             correct: false
             info:
               {
-                de: '"Die Fragen stammten von der Militärregierung."',
-                en: '"The questions came from the military government."',
+                de: "Die Fragen stammten von der Militärregierung.",
+                en: "The questions came from the military government.",
               }
         explanation:
           de: Eine Quelle zeigt, was jemand angab, nicht immer, was stimmte. Darum prüften Spruchkammern auch Zeugen.
@@ -219,48 +223,45 @@ blocks:
         options:
           - text:
               {
-                de: '"Der Kalte Krieg rückte den Streit mit der Sowjetunion in den Vordergrund."',
-                en: '"The Cold War moved the dispute with the Soviet Union to the front."',
+                de: "Der Kalte Krieg rückte den Streit mit der Sowjetunion in den Vordergrund.",
+                en: "The Cold War moved the dispute with the Soviet Union to the front.",
               }
             correct: true
             info:
               {
-                de: '"Der Westen wollte Deutsche als Partner gewinnen."',
-                en: '"The West wanted to win Germans as partners."',
+                de: "Der Westen wollte Deutsche als Partner gewinnen.",
+                en: "The West wanted to win Germans as partners.",
               }
           - text:
               {
-                de: '"Fachleute für Verwaltung und Wirtschaft wurden gebraucht."',
-                en: '"Experts for administration and business were needed."',
+                de: "Fachleute für Verwaltung und Wirtschaft wurden gebraucht.",
+                en: "Experts for administration and business were needed.",
               }
             correct: true
             info:
               {
-                de: '"Wer entlassen war, fehlte beim Wiederaufbau."',
-                en: '"Whoever was dismissed was missing from the reconstruction."',
+                de: "Wer entlassen war, fehlte beim Wiederaufbau.",
+                en: "Whoever was dismissed was missing from the reconstruction.",
               }
           - text:
               {
-                de: '"Die Sieger hielten die Taten inzwischen für nicht mehr schlimm."',
-                en: '"The victors now considered the crimes no longer serious."',
+                de: "Die Sieger hielten die Taten inzwischen für nicht mehr schlimm.",
+                en: "The victors now considered the crimes no longer serious.",
               }
             correct: false
             info:
               {
-                de: '"Daran änderte sich nichts, das zeigen die Urteile von Nürnberg."',
-                en: '"That did not change, as the Nuremberg verdicts show."',
+                de: "Daran änderte sich nichts, das zeigen die Urteile von Nürnberg.",
+                en: "That did not change, as the Nuremberg verdicts show.",
               }
           - text:
               {
-                de: '"Die Besatzer verließen Deutschland schon 1947."',
-                en: '"The occupiers left Germany as early as 1947."',
+                de: "Die Besatzer verließen Deutschland schon 1947.",
+                en: "The occupiers left Germany as early as 1947.",
               }
             correct: false
             info:
-              {
-                de: '"Die Besatzung dauerte bis 1949 und länger."',
-                en: '"The occupation lasted until 1949 and beyond."',
-              }
+              { de: "Die Besatzung dauerte bis 1949 und länger.", en: "The occupation lasted until 1949 and beyond." }
         explanation:
           de: Politische und praktische Gründe spielten zusammen. Viele Betroffene konnten dadurch bald wieder in ihre Berufe zurück.
           en: Political and practical reasons worked together. As a result many of those affected soon returned to their jobs.
@@ -272,39 +273,33 @@ blocks:
         options:
           - text:
               {
-                de: '"Großgrundbesitzer und Unternehmer wurden enteignet."',
-                en: '"Large landowners and entrepreneurs were expropriated."',
+                de: "Großgrundbesitzer und Unternehmer wurden enteignet.",
+                en: "Large landowners and entrepreneurs were expropriated.",
               }
             correct: true
             info:
               {
-                de: '"Entnazifizierung und Umbau der Gesellschaft gingen dort zusammen."',
-                en: '"Denazification and the remodelling of society went together there."',
+                de: "Entnazifizierung und Umbau der Gesellschaft gingen dort zusammen.",
+                en: "Denazification and the remodelling of society went together there.",
               }
           - text:
-              {
-                de: '"Spruchkammern mit deutschen Laien entschieden."',
-                en: '"Tribunals of German lay people decided."',
-              }
+              { de: "Spruchkammern mit deutschen Laien entschieden.", en: "Tribunals of German lay people decided." }
             correct: false
-            info: { de: '"Das war die Praxis in den Westzonen."', en: '"That was the practice in the western zones."' }
+            info: { de: "Das war die Praxis in den Westzonen.", en: "That was the practice in the western zones." }
           - text:
-              {
-                de: '"Persilscheine halfen bei der Einstufung."',
-                en: '"Persilscheine helped with the classification."',
-              }
+              { de: "Persilscheine halfen bei der Einstufung.", en: "Persilscheine helped with the classification." }
             correct: false
-            info: { de: '"Auch das gab es im Westen."', en: '"That too happened in the West."' }
+            info: { de: "Auch das gab es im Westen.", en: "That too happened in the West." }
           - text:
               {
-                de: '"Die Hauptkriegsverbrecher wurden vor Gericht gestellt."',
-                en: '"The main war criminals were put on trial."',
+                de: "Die Hauptkriegsverbrecher wurden vor Gericht gestellt.",
+                en: "The main war criminals were put on trial.",
               }
             correct: false
             info:
               {
-                de: '"Der Prozess in Nürnberg war eine gemeinsame Sache aller vier Mächte."',
-                en: '"The Nuremberg trial was a joint matter of all four powers."',
+                de: "Der Prozess in Nürnberg war eine gemeinsame Sache aller vier Mächte.",
+                en: "The Nuremberg trial was a joint matter of all four powers.",
               }
         explanation:
           de: Beide Seiten wollten den Nationalsozialismus beseitigen, aber mit verschiedenen Mitteln.

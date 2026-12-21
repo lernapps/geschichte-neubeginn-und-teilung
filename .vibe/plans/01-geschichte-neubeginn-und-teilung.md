@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { plan-file: 2 }
+failedChecks: { app-content-guide: 1, checks-pass: 2, plan-file: 2 }
 ---
 
 # Plan: geschichte-neubeginn-und-teilung, first version
@@ -176,7 +176,7 @@ Engagement: zonen – Aufgabe zuerst (Welche Stadt lag wo?), Karte · entnazifiz
 - [x] Seite zwei-staaten/kalter-krieg mit Zitaten und Blockade
 - [x] Seite zwei-staaten/doppelte-staatsgruendung mit Karte, die sich teilt
 - [x] Seite zwei-staaten/grundgesetz mit G-03 neben Weimar, Urteil, Gegenwartsbezug
-- [ ] Englische Übersetzung, Glossar, Bilder der Bilder-Session einbauen, Medienübersicht
+- [x] Englische Übersetzung, Glossar, Bilder der Bilder-Session einbauen, Medienübersicht
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
