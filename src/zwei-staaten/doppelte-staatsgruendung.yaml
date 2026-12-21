@@ -1,0 +1,173 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Eine Karte, zwei Staaten
+  en: One map, two states
+description:
+  de: Wie es 1949 zur Gründung der Bundesrepublik und der DDR kam, und wie West und Ost den Weg erklärten.
+  en: How the Federal Republic and the GDR were founded in 1949, and how West and East explained the road there.
+competencies: [doppelte-staatsgruendung]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Die Karte teilt sich
+      en: The map divides
+    blocks:
+      - type: text
+        text:
+          de: |
+            Auf dieser Seite findest du heraus, wie aus vier Zonen zwei Staaten wurden. Danach kannst du erklären, wie es 1949 zur doppelten Staatsgründung kam. Schalte die Karte durch und vergleiche die drei Stände.
+          en: |
+            On this page you find out how four zones became two states. After that you can explain how the double founding of states came about in 1949. Switch through the map and compare the three stages.
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte: { data: deutschland-grundkarte }
+          gebiete: { data: zonen-gebiete }
+          orte: { data: zonen-orte }
+          start: zonen-1946
+          staende:
+            - id: zonen-1946
+              name: { de: '"1946"', en: '"1946"' }
+              gebiete: [amerikanisch, britisch, franzoesisch, sowjetisch, ostgebiete]
+              orte: [berlin]
+              satz:
+                de: "1946: vier Besatzungszonen. Berlin ist in vier Sektoren geteilt."
+                en: "1946: four occupation zones. Berlin is divided into four sectors."
+              ausschnitt: { west: 5.5, ost: 23.5, sued: 47.0, nord: 55.6 }
+            - id: bizone-1947
+              name: { de: '"1947"', en: '"1947"' }
+              gebiete: [bizone, franzoesisch, sowjetisch, ostgebiete]
+              orte: [berlin]
+              satz:
+                de: "1947: Die amerikanische und die britische Zone bilden die Bizone, ein gemeinsames Wirtschaftsgebiet."
+                en: "1947: the American and British zones form the Bizone, a joint economic area."
+              ausschnitt: { west: 5.5, ost: 23.5, sued: 47.0, nord: 55.6 }
+            - id: staaten-1949
+              name: { de: '"1949"', en: '"1949"' }
+              gebiete: [bundesrepublik, ddr, ostgebiete]
+              orte: [bonn, berlin]
+              satz:
+                de: "1949: die Bundesrepublik Deutschland mit der vorläufigen Hauptstadt Bonn und die DDR mit Ost-Berlin als Hauptstadt. Die Gebiete östlich von Oder und Neiße gehören nicht dazu."
+                en: "1949: the Federal Republic of Germany with Bonn as its provisional capital and the GDR with East Berlin as its capital. The areas east of the Oder and Neisse are not part of either."
+              ausschnitt: { west: 5.5, ost: 23.5, sued: 47.0, nord: 55.6 }
+          texte:
+            staende: { de: '"Stand der Karte"', en: '"Stage of the map"' }
+            gebiete: { de: '"Gebiete:"', en: '"Areas:"' }
+            orte: { de: '"Orte:"', en: '"Places:"' }
+            neu: { de: '"neu"', en: '"new"' }
+            neuLegende: { de: '"Neu:"', en: '"New:"' }
+            schmal:
+              {
+                de: '"Die Kürzel stehen in der Karte, die Namen in der Liste."',
+                en: '"The letters are in the map, the names in the list."',
+              }
+            karte: { de: '"Karte von Deutschland 1946 bis 1949."', en: '"Map of Germany 1946 to 1949."' }
+        nojs:
+          de: "Karte von Deutschland. 1946 gibt es vier Besatzungszonen. 1947 bilden die amerikanische und die britische Zone die Bizone. 1949 entstehen die Bundesrepublik im Westen und die DDR im Osten."
+          en: "Map of Germany. In 1946 there are four occupation zones. In 1947 the American and British zones form the Bizone. In 1949 the Federal Republic arises in the west and the GDR in the east."
+  - type: section
+    id: erklaerung
+    title:
+      de: Zwei Wege zu zwei Staaten
+      en: Two roads to two states
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Im Westen:** Am 1. Juli 1948 übergaben die Westmächte den Ministerpräsidenten der Länder die „Frankfurter Dokumente“. Sie baten die Deutschen, eine Verfassung für einen westdeutschen Staat vorzubereiten. Am 1. September 1948 trat der **Parlamentarische Rat** in Bonn zusammen. Am 23. Mai 1949 trat das Grundgesetz in Kraft, im August wählten die Menschen den ersten Bundestag. Konrad Adenauer wurde Kanzler. Die Gründer wollten den neuen Staat als **Provisorium** verstehen, bis Deutschland wieder vereint wäre.
+
+            **Im Osten:** Dort bereitete die SED mit einem Volkskongress eine Verfassung vor. Am 7. Oktober 1949 wurde die Deutsche Demokratische Republik gegründet. Ihre Führung sah sich als Antwort auf den westlichen Staat.
+
+            **Zwei Sichten:** Der Westen sagte: Die Sowjetunion hat durch Druck und Blockade eine gemeinsame Lösung verhindert. Der Osten sagte: Der Westen hat mit Währungsreform und Weststaat die Spaltung begonnen. Beide erhoben den Anspruch, für ganz Deutschland zu sprechen.
+          en: |
+            **In the West:** On 1 July 1948 the western powers handed the minister-presidents of the states the “Frankfurt Documents”. They asked the Germans to prepare a constitution for a West German state. On 1 September 1948 the **Parliamentary Council** met in Bonn. On 23 May 1949 the Basic Law came into force, and in August people elected the first Bundestag. Konrad Adenauer became chancellor. The founders wanted to see the new state as a **provisional arrangement** until Germany was united again.
+
+            **In the East:** There the SED prepared a constitution with a People's Congress. On 7 October 1949 the German Democratic Republic was founded. Its leadership saw itself as the answer to the western state.
+
+            **Two views:** The West said: the Soviet Union prevented a joint solution through pressure and blockade. The East said: the West began the division with the currency reform and a western state. Both claimed to speak for the whole of Germany.
+      - type: definition
+        term: { de: "Parlamentarischer Rat", en: "Parliamentary Council" }
+        explanation:
+          de: Die Versammlung von 65 Abgeordneten der Länder, die 1948 und 1949 in Bonn das Grundgesetz schrieb.
+          en: The assembly of 65 delegates of the states that wrote the Basic Law in Bonn in 1948 and 1949.
+  - type: section
+    id: uebung
+    title: { de: "Übung", en: "Practice" }
+    blocks:
+      - type: ordering
+        id: staat-reihenfolge
+        text:
+          de: Bring die Schritte zur Gründung der beiden Staaten in die richtige Reihenfolge.
+          en: Put the steps towards the founding of the two states in the right order.
+        items:
+          - {
+              de: "Die Westmächte übergeben die Frankfurter Dokumente",
+              en: "The western powers hand over the Frankfurt Documents",
+            }
+          - { de: "Der Parlamentarische Rat tritt in Bonn zusammen", en: "The Parliamentary Council meets in Bonn" }
+          - { de: "Das Grundgesetz tritt in Kraft", en: "The Basic Law comes into force" }
+          - {
+              de: "Die Menschen im Westen wählen den ersten Bundestag",
+              en: "People in the West elect the first Bundestag",
+            }
+          - { de: "Die DDR wird gegründet", en: "The GDR is founded" }
+        explanation:
+          de: Juli 1948, September 1948, Mai 1949, August 1949 und Oktober 1949.
+          en: July 1948, September 1948, May 1949, August 1949 and October 1949.
+      - type: single-choice
+        id: staat-zonen
+        text:
+          de: Welche Besatzungszonen bildeten zusammen die Bundesrepublik Deutschland?
+          en: Which occupation zones together formed the Federal Republic of Germany?
+        options:
+          - text:
+              {
+                de: "Die amerikanische, die britische und die französische Zone",
+                en: "The American, British and French zones",
+              }
+            correct: true
+            info: { de: "Die Westzonen schlossen sich zusammen.", en: "The western zones joined together." }
+          - text: { de: "Nur die amerikanische und die britische Zone", en: "Only the American and British zones" }
+            correct: false
+            info:
+              {
+                de: "Diese bildeten 1947 die Bizone, die Franzosen kamen 1948 dazu.",
+                en: "These formed the Bizone in 1947; the French joined in 1948.",
+              }
+          - text: { de: "Die amerikanische und die sowjetische Zone", en: "The American and Soviet zones" }
+            correct: false
+            info: { de: "Die sowjetische Zone wurde zur DDR.", en: "The Soviet zone became the GDR." }
+          - text: { de: "Alle vier Zonen zusammen", en: "All four zones together" }
+            correct: false
+            info: { de: "Das hätte eine gemeinsame Lösung bedeutet.", en: "That would have meant a joint solution." }
+        explanation:
+          de: Aus drei Zonen im Westen wurde die Bundesrepublik, aus der sowjetischen Zone die DDR.
+          en: The Federal Republic came from three zones in the West, the GDR from the Soviet zone.
+      - type: number
+        id: staat-blockade
+        text:
+          de: Die Sperre der Wege nach West-Berlin begann am 24. Juni 1948 und endete am 12. Mai 1949. Wie viele Monate dauerte sie ungefähr?
+          en: The blockade of the routes to West Berlin began on 24 June 1948 and ended on 12 May 1949. About how many months did it last?
+        answer: 11
+        tolerance: 0.5
+        unit: { de: "Monate", en: "months" }
+        mistakes:
+          - answer: 12
+            message:
+              {
+                de: '"Von Juni bis Mai sind es nicht ganz zwölf Monate. Der Mai war nicht voll, und der Juni war schon fast vorbei."',
+                en: '"From June to May is not quite twelve months. May was not complete and June was almost over."',
+              }
+        explanation:
+          de: Vom späten Juni 1948 bis Mitte Mai 1949 sind es knapp elf Monate.
+          en: From late June 1948 to mid May 1949 is just under eleven months.
+      - type: true-false
+        id: staat-provisorium
+        text:
+          de: "Die Gründer der Bundesrepublik wollten den neuen Staat als endgültige Teilung Deutschlands verstehen."
+          en: "The founders of the Federal Republic wanted to see the new state as a final division of Germany."
+        answer: false
+        explanation:
+          de: Sie sahen ihn als Provisorium, bis Deutschland wieder vereint wäre. Deshalb hieß die Verfassung „Grundgesetz“.
+          en: They saw it as a provisional arrangement until Germany was united again. That is why the constitution was called the “Basic Law”.

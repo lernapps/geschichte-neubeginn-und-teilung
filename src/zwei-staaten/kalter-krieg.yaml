@@ -1,0 +1,296 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Aus Verbündeten werden Gegner
+  en: From allies to opponents
+description:
+  de: Wie nach 1945 der Kalte Krieg zwischen den USA und der Sowjetunion entstand und Deutschland erfasste.
+  en: How the Cold War between the USA and the Soviet Union arose after 1945 and reached Germany.
+competencies: [kalter-krieg]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Zwei Sieger, zwei Ziele
+      en: Two victors, two aims
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage des Kapitels: Wie kam es 1949 zu zwei deutschen Staaten?** Dafür musst du erst den Streit der Sieger verstehen. Danach kannst du erklären, wie der Kalte Krieg entstand.
+          en: |
+            **Key question of the chapter: how did two German states come about in 1949?** For that you first need to understand the dispute between the victors. After that you can explain how the Cold War began.
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt: { von: 1945, bis: 1949, name: { de: "Zwei Staaten", en: "Two states" } }
+          frueher:
+            - { name: { de: "Kriegsende", en: "End of the war" }, jahr: 1945 }
+          ereignisse:
+            - { name: { de: "Truman-Doktrin", en: "Truman Doctrine" }, jahr: 1947 }
+            - { name: { de: "Berlin-Blockade", en: "Berlin blockade" }, jahr: 1948 }
+            - { name: { de: "Grundgesetz", en: "Basic Law" }, jahr: 1949 }
+          texte:
+            massstab: { de: '"Maßstab: große Zeitleiste"', en: '"Scale: large timeline"' }
+            kaestchen: { de: '"Ein Kästchen ist ein Jahr."', en: '"One box is one year."' }
+            satz:
+              de: "Große Zeitleiste von der Urgeschichte bis heute. Hervorgehoben sind die Jahre 1945 bis 1949. Eingetragen sind 1947 die Truman-Doktrin, 1948 die Berlin-Blockade und 1949 das Grundgesetz."
+              en: "Large timeline from prehistory to today. The years 1945 to 1949 are highlighted. Marked are the Truman Doctrine in 1947, the Berlin blockade in 1948 and the Basic Law in 1949."
+            ur: { de: '"Ur­ge­schich­te"', en: '"Pre­his­tory"' }
+            antike: { de: '"Antike"', en: '"Ancient times"' }
+            mittelalter: { de: '"Mittel­alter"', en: '"Middle Ages"' }
+            neuzeit: { de: '"Neuzeit"', en: '"Modern times"' }
+            schrift: { de: '"ca. 3000 v. Chr."', en: '"about 3000 BC"' }
+            christi: { de: '"Christi Geburt"', en: '"Birth of Christ"' }
+            heute: { de: '"heute"', en: '"today"' }
+            vChr: { de: '"v. Chr."', en: '"BC"' }
+            ereignisse: { de: '"Eingetragen:"', en: '"Marked:"' }
+            davor: { de: '"Davor schon eingetragen:"', en: '"Already marked before:"' }
+        nojs:
+          de: "Große Zeitleiste mit den Jahren 1945 bis 1949. Eingetragen sind die Truman-Doktrin 1947, die Berlin-Blockade 1948 und das Grundgesetz 1949."
+          en: "Large timeline with the years 1945 to 1949. Marked are the Truman Doctrine in 1947, the Berlin blockade in 1948 and the Basic Law in 1949."
+      - type: text
+        text:
+          de: |
+            Im Krieg kämpften die USA, Großbritannien und die Sowjetunion gemeinsam gegen Hitler. Nach dem Sieg zeigte sich, dass sie sehr verschiedene Vorstellungen hatten: Die USA und der Westen wollten Demokratie und freie Wirtschaft. Die Sowjetunion wollte kommunistische Regierungen in den Ländern, die ihre Armee besetzt hielt. Im März 1946 sagte Churchill, ein „Eiserner Vorhang“ teile Europa. Aus dem Misstrauen wurde der **Kalte Krieg**: ein Streit ohne offenen Krieg zwischen zwei Blöcken.
+          en: |
+            During the war the USA, Great Britain and the Soviet Union fought Hitler together. After victory it became clear that they had very different ideas: the USA and the West wanted democracy and a free economy. The Soviet Union wanted communist governments in the countries its army held. In March 1946 Churchill said that an “iron curtain” divided Europe. The mistrust grew into the **Cold War**: a conflict without open war between two blocs.
+      - type: definition
+        term: { de: "Kalter Krieg", en: "Cold War" }
+        explanation:
+          de: Der Streit zwischen den USA und der Sowjetunion nach 1945, der nicht zu einem offenen Krieg zwischen ihnen wurde.
+          en: The conflict between the USA and the Soviet Union after 1945 that did not turn into an open war between them.
+  - type: section
+    id: quellen
+    title:
+      de: Zwei Reden des Westens
+      en: Two speeches of the West
+    blocks:
+      - type: quote
+        text:
+          de: "Ich glaube, es muss die Politik der Vereinigten Staaten sein, freie Völker zu unterstützen, die sich einer versuchten Unterwerfung durch bewaffnete Minderheiten oder durch Druck von außen widersetzen."
+          en: "I believe that it must be the policy of the United States to support free peoples who are resisting attempted subjugation by armed minorities or by outside pressures."
+        origin:
+          author: Harry S. Truman
+          work: { de: '"Rede vor dem Kongress, 12. März 1947"', en: '"Address to Congress, 12 March 1947"' }
+          year: 1947
+        source:
+          {
+            de: '"Public Papers of the Presidents of the United States; deutsch: eigene Übersetzung"',
+            en: '"Public Papers of the Presidents of the United States"',
+          }
+        licence: gemeinfrei
+      - type: quote
+        text:
+          de: "Unsere Politik richtet sich nicht gegen ein Land oder eine Lehre, sondern gegen Hunger, Armut, Verzweiflung und Chaos."
+          en: "Our policy is directed not against any country or doctrine but against hunger, poverty, desperation and chaos."
+        origin:
+          author: George C. Marshall
+          work:
+            { de: '"Rede an der Harvard-Universität, 5. Juni 1947"', en: '"Speech at Harvard University, 5 June 1947"' }
+          year: 1947
+        source:
+          { de: '"Department of State Bulletin; deutsch: eigene Übersetzung"', en: '"Department of State Bulletin"' }
+        licence: gemeinfrei
+      - type: table
+        caption: { de: "Quellenkärtchen zu beiden Reden", en: "Source card for both speeches" }
+        header:
+          - { de: "Frage", en: "Question" }
+          - { de: "Truman", en: "Truman" }
+          - { de: "Marshall", en: "Marshall" }
+        rowHeaders: true
+        rows:
+          - - { de: '"Was?"', en: '"What?"' }
+            - { de: '"Rede"', en: '"Speech"' }
+            - { de: '"Rede"', en: '"Speech"' }
+          - - { de: '"Wer?"', en: '"Who?"' }
+            - { de: '"US-Präsident"', en: '"US President"' }
+            - { de: '"US-Außenminister"', en: '"US Secretary of State"' }
+          - - { de: '"Wann?"', en: '"When?"' }
+            - { de: '"März 1947"', en: '"March 1947"' }
+            - { de: '"Juni 1947"', en: '"June 1947"' }
+          - - { de: '"Für wen?"', en: '"For whom?"' }
+            - { de: '"Den Kongress"', en: '"Congress"' }
+            - { de: '"Studierende und die Öffentlichkeit"', en: '"Students and the public"' }
+          - - { de: '"Warum?"', en: '"Why?"' }
+            - { de: '"Geld für Griechenland und die Türkei gewinnen"', en: '"To win money for Greece and Turkey"' }
+            - { de: '"Ein Hilfsprogramm für Europa anstoßen"', en: '"To start an aid programme for Europe"' }
+          - - { de: '"Überrest oder Tradition?"', en: '"Remnant or tradition?"' }
+            - { de: '"Überrest"', en: '"Remnant"' }
+            - { de: '"Überrest"', en: '"Remnant"' }
+      - type: text
+        text:
+          de: |
+            Aus Marshalls Gedanken wurde der **Marshallplan**: Die USA gaben ab 1948 mehr als 12 Milliarden Dollar Hilfe an Länder Westeuropas, auch an die Westzonen. Die Sowjetunion sah darin ein Mittel der USA, Europa an sich zu binden, und lehnte ab. Sie drängte auch die Staaten Osteuropas, nicht teilzunehmen.
+
+            In Deutschland wirkte sich der Streit schnell aus. Die amerikanische und die britische Zone wuchsen 1947 wirtschaftlich zusammen. Am 20. Juni 1948 führten die Westzonen eine neue Währung ein, die D-Mark. Die Sowjetunion sah darin einen Schritt zur Spaltung und sperrte ab 24. Juni alle Wege nach West-Berlin. Die Westmächte versorgten die Stadt fast ein Jahr lang über die **Luftbrücke**. Im Mai 1949 hob die Sowjetunion die Sperre auf.
+          en: |
+            Marshall's ideas became the **Marshall Plan**: from 1948 the USA gave more than 12 billion dollars of aid to countries of western Europe, including the western zones. The Soviet Union saw it as a means for the USA to tie Europe to itself and refused. It also pressed the states of eastern Europe not to take part.
+
+            In Germany the dispute took effect quickly. The American and British zones grew together economically in 1947. On 20 June 1948 the western zones introduced a new currency, the Deutschmark. The Soviet Union saw this as a step towards division and from 24 June blocked all routes to West Berlin. The western powers supplied the city for almost a year through the **airlift**. In May 1949 the Soviet Union lifted the blockade.
+      - type: definition
+        term: { de: "Marshallplan", en: "Marshall Plan" }
+        explanation:
+          de: Das Hilfsprogramm der USA ab 1948, mit dem sie den Wiederaufbau in Westeuropa bezahlten.
+          en: The aid programme of the USA from 1948 with which it paid for reconstruction in western Europe.
+      - type: definition
+        term: { de: "Luftbrücke", en: "Airlift" }
+        explanation:
+          de: Die Versorgung West-Berlins mit Flugzeugen, während die Wege über Land gesperrt waren (1948 und 1949).
+          en: The supply of West Berlin by aircraft while the land routes were blocked (1948 and 1949).
+  - type: section
+    id: uebung
+    title: { de: "Übung", en: "Practice" }
+    blocks:
+      - type: single-choice
+        id: kk-absicht
+        text:
+          de: Truman hielt 1947 eine Rede vor dem Kongress. Welche Absicht verfolgte er damit?
+          en: In 1947 Truman gave a speech to Congress. What was his intention?
+        material:
+          - type: quote
+            text:
+              de: "Ich glaube, es muss die Politik der Vereinigten Staaten sein, freie Völker zu unterstützen, die sich einer versuchten Unterwerfung durch bewaffnete Minderheiten oder durch Druck von außen widersetzen."
+              en: "I believe that it must be the policy of the United States to support free peoples who are resisting attempted subjugation by armed minorities or by outside pressures."
+            origin:
+              author: Harry S. Truman
+              work: { de: '"Rede vor dem Kongress, 12. März 1947"', en: '"Address to Congress, 12 March 1947"' }
+              year: 1947
+            source:
+              {
+                de: '"Public Papers of the Presidents; deutsch: eigene Übersetzung"',
+                en: '"Public Papers of the Presidents"',
+              }
+            licence: gemeinfrei
+        options:
+          - text:
+              {
+                de: "Er wollte die Zustimmung für Hilfe an bedrohte Länder gewinnen.",
+                en: "He wanted to win approval for aid to threatened countries.",
+              }
+            correct: true
+            info: { de: "Es ging um Griechenland und die Türkei.", en: "It was about Greece and Turkey." }
+          - text:
+              {
+                de: "Er wollte Verhandlungen mit Stalin über einen Frieden anbieten.",
+                en: "He wanted to offer Stalin negotiations about peace.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Rede war eine Kampfansage, kein Angebot.",
+                en: "The speech was a declaration of resolve, not an offer.",
+              }
+          - text:
+              {
+                de: "Er wollte den Abzug der US-Truppen aus Europa ankündigen.",
+                en: "He wanted to announce the withdrawal of US troops from Europe.",
+              }
+            correct: false
+            info: { de: "Die USA blieben in Europa engagiert.", en: "The USA stayed engaged in Europe." }
+          - text:
+              {
+                de: "Er wollte die Teilung Deutschlands in zwei Staaten verlangen.",
+                en: "He wanted to demand the division of Germany into two states.",
+              }
+            correct: false
+            info: { de: "Von Deutschland ist in dem Satz keine Rede.", en: "The sentence does not mention Germany." }
+        explanation:
+          de: Der Satz stützt „freie Völker“ gegen „bewaffnete Minderheiten“ und Druck von außen. Gemeint war vor allem die Sowjetunion.
+          en: The sentence backs “free peoples” against “armed minorities” and outside pressure. The Soviet Union was mainly meant.
+      - type: ordering
+        id: kk-reihenfolge
+        text:
+          de: Bring die Ereignisse des beginnenden Kalten Krieges in die richtige Reihenfolge.
+          en: Put the events of the beginning Cold War in the right order.
+        items:
+          - { de: "Churchill spricht vom Eisernen Vorhang", en: "Churchill speaks of the Iron Curtain" }
+          - { de: "Truman sagt Griechenland und der Türkei Hilfe zu", en: "Truman promises aid to Greece and Turkey" }
+          - {
+              de: "Marshall schlägt ein Hilfsprogramm für Europa vor",
+              en: "Marshall proposes an aid programme for Europe",
+            }
+          - { de: "In den Westzonen gilt die D-Mark", en: "The Deutschmark applies in the western zones" }
+          - {
+              de: "Die Sowjetunion sperrt die Wege nach West-Berlin",
+              en: "The Soviet Union blocks the routes to West Berlin",
+            }
+        explanation:
+          de: Fulton im März 1946, Truman im März 1947, Marshall im Juni 1947, D-Mark am 20. Juni 1948, Blockade ab 24. Juni 1948.
+          en: Fulton in March 1946, Truman in March 1947, Marshall in June 1947, Deutschmark on 20 June 1948, blockade from 24 June 1948.
+      - type: matching
+        id: kk-zuordnen
+        text:
+          de: Ordne jede Aussage dem Programm zu, zu dem sie gehört.
+          en: Match each statement to the programme it belongs to.
+        pairs:
+          - {
+              left:
+                {
+                  de: "Unterstützt Griechenland und die Türkei gegen kommunistische Bewegungen",
+                  en: "Supports Greece and Turkey against communist movements",
+                },
+              right: { de: "Truman-Doktrin", en: "Truman Doctrine" },
+            }
+          - {
+              left:
+                {
+                  de: "Zahlt Wiederaufbau in Westeuropa mit Dollar-Hilfe",
+                  en: "Pays for reconstruction in western Europe with dollar aid",
+                },
+              right: { de: "Marshallplan", en: "Marshall Plan" },
+            }
+          - {
+              left: { de: "Versorgt West-Berlin mit Flugzeugen", en: "Supplies West Berlin by aircraft" },
+              right: { de: "Luftbrücke", en: "Airlift" },
+            }
+        distractors:
+          - { de: "Potsdamer Abkommen", en: "Potsdam Agreement" }
+        explanation:
+          de: Alle drei Antworten des Westens auf den Druck der Sowjetunion nutzten Hilfe statt Gewalt.
+          en: All three answers of the West to Soviet pressure used aid instead of force.
+      - type: multiple-choice
+        id: kk-ostsicht
+        text:
+          de: Die Sowjetunion sah die Entwicklung anders als der Westen. Welche Sichten vertrat sie?
+          en: The Soviet Union saw the development differently from the West. Which views did it hold?
+        options:
+          - text:
+              {
+                de: "Der Marshallplan soll Europa an die USA binden.",
+                en: "The Marshall Plan is meant to tie Europe to the USA.",
+              }
+            correct: true
+            info: { de: "So begründete sie ihre Ablehnung.", en: "This is how it justified its refusal." }
+          - text:
+              {
+                de: "Die westliche Währungsreform treibt die Spaltung Deutschlands voran.",
+                en: "The western currency reform drives the division of Germany.",
+              }
+            correct: true
+            info: { de: "Das war ihr Vorwurf an den Westen.", en: "That was its charge against the West." }
+          - text:
+              {
+                de: "Der Marshallplan ist uneigennützige Hilfe ohne politische Ziele.",
+                en: "The Marshall Plan is selfless aid without political aims.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das war die Sicht des Westens, nicht die der Sowjetunion.",
+                en: "That was the view of the West, not of the Soviet Union.",
+              }
+          - text:
+              {
+                de: "Die Währungsreform hilft, Deutschland zu einigen.",
+                en: "The currency reform helps to unite Germany.",
+              }
+            correct: false
+            info:
+              {
+                de: "Sie sah sie als Schritt in die Gegenrichtung.",
+                en: "It saw it as a step in the opposite direction.",
+              }
+        explanation:
+          de: Beide Seiten warfen sich vor, die Teilung zu betreiben. Als Historikerin oder Historiker prüfst du die Belege für beide Sichten.
+          en: Both sides accused each other of driving the division. As a historian you test the evidence for both views.

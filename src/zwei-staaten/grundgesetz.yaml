@@ -1,0 +1,383 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das Grundgesetz und die Lehren aus Weimar
+  en: The Basic Law and the lessons from Weimar
+description:
+  de: Wichtige Grundsätze des Grundgesetzes von 1949 und was es aus der Weimarer Republik lernte.
+  en: Important principles of the Basic Law of 1949 and what it learned from the Weimar Republic.
+competencies: [grundgesetz]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Zwei Verfassungen im Vergleich
+      en: Two constitutions compared
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Was hat das Grundgesetz aus Weimar gelernt?** Unten siehst du die Schaubilder beider Verfassungen. Danach kannst du Grundsätze des Grundgesetzes nennen und zeigen, welche Lehren es zog. Achte darauf, wer wen wählt, wer wen entlassen kann und wer wen auflösen darf.
+          en: |
+            **Key question: what did the Basic Law learn from Weimar?** Below you see the diagrams of both constitutions. After that you can name principles of the Basic Law and show which lessons it drew. Watch who elects whom, who can dismiss whom and who may dissolve whom.
+      - type: vue-component
+        component: SchaubildAnzeige
+        props:
+          kaesten: { data: verfassung-weimar-kaesten }
+          pfeile: { data: verfassung-weimar-pfeile }
+          verben: { data: verfassung-weimar-verben }
+          texte:
+            amt: { de: "Amt", en: "Office" }
+            herrscher: { de: "Staatsoberhaupt", en: "Head of state" }
+            liste: { de: "Die Pfeile als Sätze:", en: "The arrows as sentences:" }
+            satz: { de: "{von} {verb} {nach}.", en: "{von} {verb} {nach}." }
+            titel: { de: "Schaubild 1: Verfassung von Weimar 1919", en: "Diagram 1: the Weimar constitution of 1919" }
+            versammlung: { de: "Versammlung", en: "Assembly" }
+            volk: { de: "Volk", en: "People" }
+            weg: { de: "bis", en: "until" }
+            wegSatz: { de: "{satz} (Nicht mehr seit {datum}.)", en: "{satz} (No longer since {datum}.)" }
+        nojs:
+          de: "Schaubild der Weimarer Verfassung: Das Volk wählt Reichstag und Reichspräsident. Der Reichspräsident ernennt und entlässt den Reichskanzler, löst den Reichstag auf und erlässt Notverordnungen. Der Reichstag kann den Kanzler stürzen und Notverordnungen aufheben."
+          en: "Diagram of the Weimar constitution: the people elect the Reichstag and the Reich President. The Reich President appoints and dismisses the Chancellor, dissolves the Reichstag and issues emergency decrees. The Reichstag can topple the Chancellor and cancel emergency decrees."
+      - type: vue-component
+        component: SchaubildAnzeige
+        props:
+          kaesten: { data: verfassung-gg-kaesten }
+          pfeile: { data: verfassung-gg-pfeile }
+          verben: { data: verfassung-gg-verben }
+          texte:
+            amt: { de: "Amt", en: "Office" }
+            herrscher: { de: "Staatsoberhaupt", en: "Head of state" }
+            liste: { de: "Die Pfeile als Sätze:", en: "The arrows as sentences:" }
+            satz: { de: "{von} {verb} {nach}.", en: "{von} {verb} {nach}." }
+            titel: { de: "Schaubild 2: Grundgesetz 1949", en: "Diagram 2: the Basic Law of 1949" }
+            versammlung: { de: "Versammlung", en: "Assembly" }
+            volk: { de: "Volk", en: "People" }
+            weg: { de: "bis", en: "until" }
+            wegSatz: { de: "{satz} (Nicht mehr seit {datum}.)", en: "{satz} (No longer since {datum}.)" }
+        nojs:
+          de: "Schaubild des Grundgesetzes: Das Volk wählt den Bundestag. Der Bundestag wählt den Bundeskanzler, und der Bundespräsident ernennt ihn. Der Bundestag kann den Kanzler nur durch die Wahl eines Nachfolgers stürzen. Der Bundespräsident kann den Bundestag nur nach einer verlorenen Vertrauensfrage auflösen. Das Bundesverfassungsgericht kontrolliert den Bundestag."
+          en: "Diagram of the Basic Law: the people elect the Bundestag. The Bundestag elects the Chancellor and the Federal President appoints him. The Bundestag can topple the Chancellor only by electing a successor. The Federal President can dissolve the Bundestag only after a lost vote of confidence. The Federal Constitutional Court reviews the Bundestag."
+  - type: section
+    id: erklaerung
+    title:
+      de: Was sich geändert hat
+      en: What has changed
+    blocks:
+      - type: text
+        text:
+          de: |
+            Der Parlamentarische Rat nannte seinen Text **Grundgesetz**, nicht Verfassung, weil der Staat nur vorläufig sein sollte. Er wollte Fehler von Weimar vermeiden:
+
+            - **Schwacher Präsident:** Der Bundespräsident wird nicht vom Volk gewählt. Notverordnungen wie nach Artikel 48 gibt es nicht. Er kann den Bundestag nur unter strengen Bedingungen auflösen.
+            - **Stabile Regierung:** Der Bundestag kann den Kanzler nur stürzen, wenn er zugleich einen Nachfolger wählt. Das heißt **konstruktives Misstrauensvotum**.
+            - **Grundrechte:** Sie binden Gesetzgebung, Regierung und Gerichte. Das Bundesverfassungsgericht wacht darüber.
+            - **Ewigkeitsklausel:** Artikel 1 und die Grundsätze von Artikel 20 dürfen nie geändert werden.
+          en: |
+            The Parliamentary Council called its text the **Basic Law** (Grundgesetz), not a constitution, because the state was meant to be provisional. It wanted to avoid the mistakes of Weimar:
+
+            - **Weak president:** The Federal President is not elected by the people. There are no emergency decrees like those under Article 48. He can dissolve the Bundestag only under strict conditions.
+            - **Stable government:** The Bundestag can topple the Chancellor only if it elects a successor at the same time. This is called a **constructive vote of no confidence**.
+            - **Basic rights:** They bind legislation, government and courts. The Federal Constitutional Court watches over them.
+            - **Eternity clause:** Article 1 and the principles of Article 20 may never be changed.
+      - type: definition
+        term: { de: "Grundgesetz", en: "Basic Law" }
+        explanation:
+          de: Die Verfassung der Bundesrepublik Deutschland von 1949. Sie gilt seit 1990 für ganz Deutschland.
+          en: The constitution of the Federal Republic of Germany of 1949. Since 1990 it applies to the whole of Germany.
+      - type: definition
+        term: { de: "Konstruktives Misstrauensvotum", en: "Constructive vote of no confidence" }
+        explanation:
+          de: Der Bundestag kann einem Kanzler das Vertrauen nur entziehen, indem er mit Mehrheit einen neuen Kanzler wählt.
+          en: The Bundestag can withdraw confidence from a chancellor only by electing a new chancellor by majority.
+      - type: quote
+        text:
+          de: "Die Würde des Menschen ist unantastbar. Sie zu achten und zu schützen ist Verpflichtung aller staatlichen Gewalt."
+          en: "Human dignity shall be inviolable. To respect and protect it shall be the duty of all state authority."
+        origin:
+          author: Grundgesetz für die Bundesrepublik Deutschland
+          work: { de: "Artikel 1, Absatz 1", en: "Article 1, paragraph 1" }
+          year: 1949
+        source:
+          {
+            de: "Bundesgesetzblatt 1949; englisch: Übersetzung des Bundesministeriums der Justiz",
+            en: "Federal Law Gazette 1949; English: translation of the Federal Ministry of Justice",
+          }
+        licence: gemeinfrei
+      - type: table
+        caption: { de: "Quellenkärtchen zu Artikel 1", en: "Source card for Article 1" }
+        header:
+          - { de: "Frage", en: "Question" }
+          - { de: "Antwort", en: "Answer" }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Der erste Satz des Grundgesetzes", en: "The first sentence of the Basic Law" }
+          - - { de: "Wer?", en: "Who?" }
+            - { de: "Der Parlamentarische Rat", en: "The Parliamentary Council" }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "23. Mai 1949", en: "23 May 1949" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - {
+                de: "Für alle, die im Geltungsbereich leben, und für den Staat",
+                en: "For everyone living within its scope, and for the state",
+              }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Nach der NS-Herrschaft sollte die Würde jedes Menschen den Staat binden",
+                en: "After Nazi rule the dignity of every person was to bind the state",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Remnant or tradition?" }
+            - { de: "Überrest: der Gesetzestext selbst", en: "Remnant: the legal text itself" }
+  - type: section
+    id: uebung
+    title: { de: "Übung", en: "Practice" }
+    blocks:
+      - type: matching
+        id: gg-lehren
+        text:
+          de: Ordne jeder Schwäche der Weimarer Verfassung die Lehre zu, die das Grundgesetz daraus zog.
+          en: Match each weakness of the Weimar constitution to the lesson the Basic Law drew from it.
+        pairs:
+          - {
+              left:
+                {
+                  de: "Der Reichspräsident erließ Notverordnungen am Reichstag vorbei",
+                  en: "The Reich President issued emergency decrees past the Reichstag",
+                },
+              right:
+                {
+                  de: "Der Bundespräsident hat vor allem repräsentative Aufgaben",
+                  en: "The Federal President has mainly ceremonial duties",
+                },
+            }
+          - {
+              left: { de: "Regierungen konnten leicht gestürzt werden", en: "Governments could be toppled easily" },
+              right:
+                {
+                  de: "Der Kanzler kann nur mit einem gewählten Nachfolger gestürzt werden",
+                  en: "The Chancellor can be toppled only with an elected successor",
+                },
+            }
+          - {
+              left: { de: "Gesetze konnten Grundrechte aushöhlen", en: "Laws could hollow out basic rights" },
+              right:
+                {
+                  de: "Grundrechte binden die Gesetzgebung und ein Gericht wacht darüber",
+                  en: "Basic rights bind legislation and a court watches over them",
+                },
+            }
+          - {
+              left:
+                {
+                  de: "Der Präsident konnte den Reichstag leicht auflösen",
+                  en: "The President could dissolve the Reichstag easily",
+                },
+              right:
+                {
+                  de: "Die Auflösung ist nur nach einer verlorenen Vertrauensfrage möglich",
+                  en: "Dissolution is possible only after a lost vote of confidence",
+                },
+            }
+        explanation:
+          de: Jede Lehre antwortet auf einen Fehler, der die Demokratie in Weimar geschwächt hatte.
+          en: Each lesson answers a flaw that had weakened democracy in Weimar.
+      - type: single-choice
+        id: gg-kanzler
+        text:
+          de: Wie kommt im Grundgesetz ein Bundeskanzler ins Amt?
+          en: How does a Chancellor take office under the Basic Law?
+        options:
+          - text:
+              {
+                de: "Der Bundestag wählt ihn und der Bundespräsident ernennt ihn.",
+                en: "The Bundestag elects him and the Federal President appoints him.",
+              }
+            correct: true
+            info:
+              {
+                de: "Der Bundestag entscheidet, der Präsident vollzieht.",
+                en: "The Bundestag decides, the President carries it out.",
+              }
+          - text:
+              {
+                de: "Das Volk wählt ihn in einer eigenen Wahl.",
+                en: "The people elect him in an election of their own.",
+              }
+            correct: false
+            info: { de: "Das Volk wählt nur den Bundestag.", en: "The people elect only the Bundestag." }
+          - text:
+              {
+                de: "Der Bundespräsident wählt ihn nach eigenem Ermessen.",
+                en: "The Federal President chooses him at his own discretion.",
+              }
+            correct: false
+            info:
+              {
+                de: "So war es in Weimar, mit einem Präsidenten, der den Kanzler ernennen und entlassen konnte.",
+                en: "That was how it was in Weimar, with a president who could appoint and dismiss the Chancellor.",
+              }
+          - text:
+              { de: "Das Bundesverfassungsgericht bestimmt ihn.", en: "The Federal Constitutional Court appoints him." }
+            correct: false
+            info:
+              {
+                de: "Das Gericht prüft nur, ob sich alle an die Verfassung halten.",
+                en: "The court only checks whether everyone keeps to the constitution.",
+              }
+        explanation:
+          de: Die Macht liegt beim Bundestag, nicht beim Bundespräsidenten. Das ist eine Lehre aus Weimar.
+          en: Power lies with the Bundestag, not with the Federal President. That is a lesson from Weimar.
+      - type: single-choice
+        id: gg-artikel1
+        text:
+          de: Welche Erfahrung steht hinter Artikel 1 des Grundgesetzes?
+          en: Which experience stands behind Article 1 of the Basic Law?
+        options:
+          - text:
+              {
+                de: "Der Staat hatte im Nationalsozialismus Menschen ihre Würde und Rechte genommen.",
+                en: "Under National Socialism the state had taken dignity and rights from people.",
+              }
+            correct: true
+            info:
+              {
+                de: "Darum bindet Artikel 1 jede staatliche Gewalt.",
+                en: "That is why Article 1 binds all state authority.",
+              }
+          - text:
+              {
+                de: "Die Weimarer Verfassung hatte keine Grundrechte enthalten.",
+                en: "The Weimar constitution had contained no basic rights.",
+              }
+            correct: false
+            info:
+              {
+                de: "Auch Weimar hatte Grundrechte, aber sie waren schwächer gesichert.",
+                en: "Weimar had basic rights too, but they were less well secured.",
+              }
+          - text:
+              {
+                de: "Die Siegermächte hatten ihn als Bedingung vorgeschrieben.",
+                en: "The victorious powers had laid it down as a condition.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Westmächte stellten Bedingungen, aber diesen Satz schrieben die Deutschen selbst.",
+                en: "The western powers set conditions, but the Germans wrote this sentence themselves.",
+              }
+          - text:
+              {
+                de: "Die Länder wollten ihre Rechte gegenüber dem Bund schützen.",
+                en: "The states wanted to protect their rights against the federation.",
+              }
+            correct: false
+            info: { de: "Dafür stehen andere Artikel.", en: "Other articles deal with that." }
+        explanation:
+          de: Artikel 1 antwortet auf die Verbrechen der Nationalsozialisten, nicht auf einen Streit unter Ländern.
+          en: Article 1 answers the crimes of the Nazis, not a dispute among states.
+  - type: section
+    id: urteil
+    title:
+      de: Urteil und Gegenwart
+      en: Verdict and present
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage des Kapitels: Wie kam es 1949 zu zwei deutschen Staaten?** Prüfe, was die Belege sagen.
+          en: |
+            **Key question of the chapter: how did two German states come about in 1949?** Test what the evidence says.
+      - type: multiple-choice
+        id: urteil-staaten
+        text:
+          de: Welche Belege stützen das Urteil, dass der Kalte Krieg zur Teilung Deutschlands führte?
+          en: Which pieces of evidence support the verdict that the Cold War led to the division of Germany?
+        options:
+          - text:
+              {
+                de: "Der Streit um den Marshallplan trennte West- und Ostzonen wirtschaftlich.",
+                en: "The dispute over the Marshall Plan separated the western and eastern zones economically.",
+              }
+            correct: true
+            info: { de: "Der Westen nahm teil, der Osten lehnte ab.", en: "The West took part, the East refused." }
+          - text:
+              {
+                de: "Währungsreform und Blockade führten zu getrennten Währungen und einer Sperre.",
+                en: "Currency reform and blockade led to separate currencies and a blockade.",
+              }
+            correct: true
+            info: { de: "Beide Seiten gaben dem anderen die Schuld.", en: "Both sides blamed the other." }
+          - text:
+              {
+                de: "In Potsdam wurde beschlossen, vier getrennte Staaten zu gründen.",
+                en: "At Potsdam it was decided to found four separate states.",
+              }
+            correct: false
+            info:
+              { de: "Potsdam sah eine gemeinsame Verwaltung vor.", en: "Potsdam provided for joint administration." }
+          - text:
+              {
+                de: "Die meisten Deutschen forderten 1945 zwei Staaten.",
+                en: "Most Germans demanded two states in 1945.",
+              }
+            correct: false
+            info: { de: "Dafür gibt es keinen Beleg im Kapitel.", en: "There is no evidence for that in the chapter." }
+        explanation:
+          de: Die Teilung wuchs aus dem Streit der Sieger. Die Deutschen in beiden Teilen waren daran beteiligt, aber nicht die ersten Entscheider.
+          en: The division grew out of the dispute among the victors. Germans in both parts took part, but were not the first to decide.
+      - type: single-choice
+        id: urteil-heute
+        text:
+          de: Welches Urteil passt am besten zu den Belegen und zum Streit um die Schuld an der Teilung?
+          en: Which verdict fits the evidence and the dispute about blame for the division best?
+        options:
+          - text:
+              {
+                de: "Der Streit der Sieger legte den Weg fest, beide Seiten trieben ihn voran.",
+                en: "The dispute of the victors set the course, and both sides pushed it forward.",
+              }
+            correct: true
+            info:
+              {
+                de: "Es berücksichtigt die Sichten von West und Ost.",
+                en: "It takes the views of West and East into account.",
+              }
+          - text:
+              {
+                de: "Allein die Sowjetunion trug die Schuld an der Teilung.",
+                en: "The Soviet Union alone was to blame for the division.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das ist die Sicht des Westens, nicht das ganze Bild.",
+                en: "That is the view of the West, not the whole picture.",
+              }
+          - text:
+              {
+                de: "Allein der Westen trug die Schuld an der Teilung.",
+                en: "The West alone was to blame for the division.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das ist die Sicht des Ostens, nicht das ganze Bild.",
+                en: "That is the view of the East, not the whole picture.",
+              }
+          - text:
+              { de: "Die Teilung war ein Zufall ohne Ursachen.", en: "The division was an accident without causes." }
+            correct: false
+            info: { de: "Die Belege zeigen klare Ursachen.", en: "The evidence shows clear causes." }
+        explanation:
+          de: Ein Urteil wägt die Belege beider Seiten ab, statt eine Seite allein zu verurteilen.
+          en: A verdict weighs the evidence of both sides instead of condemning one side alone.
+      - type: note
+        title: { de: "Gegenwartsbezug", en: "Link to the present" }
+        blocks:
+          - type: text
+            text:
+              de: |
+                Das Grundgesetz gilt heute für ganz Deutschland. Artikel 1 schützt die Würde jedes Menschen. Artikel 3 Absatz 1 sagt: „Alle Menschen sind vor dem Gesetz gleich.“ Frag dich: Wo begegnet dir dieser Grundsatz in deinem Alltag?
+              en: |
+                The Basic Law applies today to the whole of Germany. Article 1 protects the dignity of every person. Article 3, paragraph 1, says: “All persons shall be equal before the law.” Ask yourself: where do you meet this principle in your daily life?

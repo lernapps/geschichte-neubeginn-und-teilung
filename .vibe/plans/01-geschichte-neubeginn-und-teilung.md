@@ -172,10 +172,10 @@ Engagement: zonen – Aufgabe zuerst (Welche Stadt lag wo?), Karte · entnazifiz
 - [x] Wiederholung stunde-null/recap (Kriegsende, Flucht und Vertreibung)
 - [x] Seite stunde-null/entnazifizierung mit Fragebogen als Quelle
 - [x] Seite stunde-null/alltag mit Familie Brandt und Urteil Stunde Null?
-- [ ] Wiederholung zwei-staaten/recap (Weimarer Verfassung)
-- [ ] Seite zwei-staaten/kalter-krieg mit Zitaten und Blockade
-- [ ] Seite zwei-staaten/doppelte-staatsgruendung mit Karte, die sich teilt
-- [ ] Seite zwei-staaten/grundgesetz mit G-03 neben Weimar, Urteil, Gegenwartsbezug
+- [x] Wiederholung zwei-staaten/recap (Weimarer Verfassung)
+- [x] Seite zwei-staaten/kalter-krieg mit Zitaten und Blockade
+- [x] Seite zwei-staaten/doppelte-staatsgruendung mit Karte, die sich teilt
+- [x] Seite zwei-staaten/grundgesetz mit G-03 neben Weimar, Urteil, Gegenwartsbezug
 - [ ] Englische Übersetzung, Glossar, Bilder der Bilder-Session einbauen, Medienübersicht
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).

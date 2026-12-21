@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Zwei Staaten entstehen
+  en: Two states emerge
+summary:
+  de: Aus dem Streit zwischen den USA und der Sowjetunion wird der Kalte Krieg. 1949 entstehen die Bundesrepublik und die DDR. Das Grundgesetz zieht Lehren aus Weimar.
+  en: The dispute between the USA and the Soviet Union becomes the Cold War. In 1949 the Federal Republic and the GDR emerge. The Basic Law draws lessons from Weimar.
+pages: [recap, kalter-krieg, doppelte-staatsgruendung, grundgesetz]

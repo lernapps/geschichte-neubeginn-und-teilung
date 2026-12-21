@@ -198,6 +198,19 @@ blocks:
         explanation:
           de: Eine Quelle zeigt, was jemand angab, nicht immer, was stimmte. Darum prüften Spruchkammern auch Zeugen.
           en: A source shows what someone stated, not always what was true. That is why tribunals also checked witnesses.
+      - type: ordering
+        id: entnazi-ablauf
+        text:
+          de: Bring den Ablauf eines Verfahrens in der amerikanischen Zone in die richtige Reihenfolge.
+          en: Put the course of a procedure in the American zone in the right order.
+        items:
+          - { de: "Der Mensch füllt den Fragebogen aus", en: "The person fills in the questionnaire" }
+          - { de: "Die Spruchkammer prüft Angaben und Zeugen", en: "The tribunal checks statements and witnesses" }
+          - { de: "Die Spruchkammer stuft ihn in eine Gruppe ein", en: "The tribunal places him in a group" }
+          - { de: "Er erhält Auflagen oder darf wieder arbeiten", en: "He receives conditions or may work again" }
+        explanation:
+          de: Der Fragebogen war der Anfang, die Einstufung das Ergebnis.
+          en: The questionnaire was the start, the classification the result.
       - type: multiple-choice
         id: entnazi-wandel
         text:
