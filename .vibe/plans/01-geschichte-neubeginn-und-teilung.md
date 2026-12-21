@@ -32,6 +32,7 @@ Lernende erklären an einer Deutschlandkarte im Wandel (Trümmer, vier Zonen, zw
 - Archetyp `explainer`: Seiten erklären, Übungen dazwischen, Komponenten G-01/G-02/G-03 (Auftrag des Orchestrators).
 - Zwei Kapitel wie im Issue #524; Komponenten nur G-01, G-02, G-03 aus `vorgaben`, keine eigene.
 - Deutsch und Englisch; keine Klassenstufe in Texten.
+- Kein `scope`: keine offenen Aufgaben (open-task), kein Material des Erstellers.
 
 
 ## Notes
@@ -154,12 +155,12 @@ Engagement: zonen – Aufgabe zuerst (Welche Stadt lag wo?), Karte · entnazifiz
 
 - [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype <archetype>`.
-- [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
+- [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-<archetype>`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-<archetype>`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [ ] Musterseite stunde-null/zonen: G-01, G-02 (Trümmer, vier Zonen), Quellenkärtchen, Übungen; Komponenten aus vorgaben kopieren
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->

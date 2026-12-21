@@ -1,10 +1,17 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
-languages: [de]
-chapters: [thema]
+strand: geschichte/nachkriegszeit
+title:
+  de: Neubeginn und Teilung 1945–1949
+  en: New beginning and division 1945–1949
+intro:
+  de: |
+    Im Mai 1945 liegt Deutschland in Trümmern. Die Siegermächte regieren das Land, und vier Jahre später gibt es zwei deutsche Staaten. Wie kam es dazu?
+
+    Du begleitest die **Familie Brandt aus Frankfurt am Main**. Sie ist **erfunden**, stützt sich aber auf Berichte und Zahlen aus der Zeit. Dazu liest du echte Quellen und siehst, wie sich die Karte Deutschlands ändert.
+  en: |
+    In May 1945 Germany lies in ruins. The victorious powers govern the country, and four years later there are two German states. How did that happen?
+
+    You follow the **Brandt family from Frankfurt am Main**. They are **invented**, but rest on reports and figures from the time. You also read real sources and see how the map of Germany changes.
+languages: [de, en]
+chapters: [stunde-null]

@@ -1,0 +1,53 @@
+# Orte der Karte Deutschland 1945-1949 (Längen- und Breitengrade, Projektion wie deutschland-grundkarte.yaml)
+- id: "berlin"
+  name: { "de": "Berlin", "en": "Berlin" }
+  x: 445.0
+  y: 312.9
+- id: "potsdam"
+  name: { "de": "Potsdam", "en": "Potsdam" }
+  x: 428.0
+  y: 322.3
+- id: "hamburg"
+  name: { "de": "Hamburg", "en": "Hamburg" }
+  x: 274.5
+  y: 231.9
+- id: "koeln"
+  name: { "de": "Köln", "en": "Cologne" }
+  x: 123.0
+  y: 437.1
+- id: "muenchen"
+  name: { "de": "München", "en": "Munich" }
+  x: 354.0
+  y: 657.2
+- id: "dresden"
+  name: { "de": "Dresden", "en": "Dresden" }
+  x: 462.0
+  y: 428.4
+- id: "bonn"
+  name: { "de": "Bonn", "en": "Bonn" }
+  x: 130.0
+  y: 453.6
+- id: "frankfurt"
+  name: { "de": "Frankfurt am Main", "en": "Frankfurt am Main" }
+  x: 209.0
+  y: 502.3
+- id: "leipzig"
+  name: { "de": "Leipzig", "en": "Leipzig" }
+  x: 393.5
+  y: 405.6
+- id: "koenigsberg"
+  name: { "de": "Königsberg", "en": "Königsberg" }
+  x: 800.0
+  y: 141.5
+- id: "breslau"
+  name: { "de": "Breslau", "en": "Breslau" }
+  x: 626.5
+  y: 424.5
+- id: "stettin"
+  name: { "de": "Stettin", "en": "Stettin" }
+  x: 502.5
+  y: 241.3
+- id: "freiburg"
+  name: { "de": "Freiburg", "en": "Freiburg" }
+  x: 167.5
+  y: 668.2
