@@ -39,8 +39,6 @@ blocks:
                 en: "Were you in the National Socialist Teachers'' League?",
               }
             - { de: "Ja, seit 1934", en: "Yes, since 1934" }
-          - - { de: "Wurden Sie nach 1933 befördert?", en: "Were you promoted after 1933?" }
-            - { de: "Ja, 1939 zum Oberstudienrat", en: "Yes, in 1939 to senior teacher" }
       - type: text
         text:
           de: "Das Original kannst du dir ansehen, aber hier ist es nicht abgebildet, weil kein frei nutzbarer Scan vorliegt: [Fragebogen zur Entnazifizierung 1946 (German History in Documents and Images)](https://germanhistorydocs.org/de/die-besatzungszeit-und-die-entstehung-zweier-staaten-1945-1961/fragebogen-zur-entnazifizierung-1946)."
@@ -51,7 +49,7 @@ blocks:
           de: Konrad Brandt war nur Mitglied und hatte kein Parteiamt. Das Gesetz von 1946 kennt fünf Gruppen. Welche Gruppe lag für ihn am nächsten?
           en: Konrad Brandt was only a member and held no party office. The law of 1946 knows five groups. Which group was closest for him?
         options:
-          - text: { de: "Mitläufer", en: "Fellow traveller" }
+          - text: { de: "Mitläufer", en: "Follower" }
             correct: true
             info:
               {
@@ -93,13 +91,13 @@ blocks:
           de: |
             **Entnazifizierung** heißt: Anhänger und Täter des Nationalsozialismus sollten aus Staat, Schule und Wirtschaft verschwinden. Das hatten die Sieger in Potsdam beschlossen. Die größten Täter standen vor Gericht: Im Nürnberger Prozess wurden ab November 1945 die Hauptkriegsverbrecher angeklagt.
 
-            **Westzonen:** In der amerikanischen Zone mussten Millionen Erwachsene einen Fragebogen ausfüllen. Seit März 1946 entschieden deutsche **Spruchkammern**, also Laiengerichte, über die Einstufung. Die Gruppen waren: Hauptschuldige, Belastete, Minderbelastete, Mitläufer und Entlastete. Viele Menschen holten sich Bestätigungen von Nachbarn. Weil solche Zeugnisse jeden „reinwuschen“, hießen sie **Persilscheine**. Die meisten wurden Mitläufer. Mit dem beginnenden Kalten Krieg und weil man Fachleute brauchte, wurden die Verfahren milder und Ende der 1940er Jahre abgeschlossen.
+            **Amerikanische Zone:** Hier mussten Millionen Erwachsene einen Fragebogen ausfüllen. Seit März 1946 entschieden deutsche **Spruchkammern**, also Laiengerichte, über die Einstufung. Die Gruppen waren: Hauptschuldige, Belastete, Minderbelastete, Mitläufer und Entlastete. Viele Menschen holten sich Bestätigungen von Nachbarn. Weil solche Zeugnisse jeden „reinwuschen“, hießen sie **Persilscheine**. Die meisten wurden Mitläufer. Mit dem beginnenden Kalten Krieg und weil man Fachleute brauchte, wurden die Verfahren milder und Ende der 1940er Jahre abgeschlossen.
 
             **Sowjetische Zone:** Hier wurden viele Menschen aus Verwaltung und Schulen entlassen, Großgrundbesitzer und Unternehmer enteignet. Die Besatzer hielten Verdächtige in Speziallagern fest, auch Menschen ohne schwere Schuld. 1948 erklärte die sowjetische Militärverwaltung die Entnazifizierung für beendet. Viele frühere Mitglieder fanden einen Platz in der SED.
           en: |
             **Denazification** means that followers and perpetrators of National Socialism were to disappear from the state, schools and business. The victors had decided this at Potsdam. The biggest offenders stood trial: at Nuremberg the main war criminals were charged from November 1945.
 
-            **Western zones:** In the American zone millions of adults had to fill in a questionnaire. From March 1946 German **tribunals** (Spruchkammern), made up of lay people, decided on the classification. The groups were: major offenders, offenders, lesser offenders, fellow travellers and exonerated persons. Many people collected statements from neighbours. Because such certificates “washed everyone clean”, they were called **Persilscheine** (after a washing powder). Most people became fellow travellers. With the beginning Cold War, and because experts were needed, the procedures became milder and ended in the late 1940s.
+            **American zone:** Here millions of adults had to fill in a questionnaire. From March 1946 German **tribunals** (Spruchkammern), made up of lay people, decided on the classification. The groups were: major offenders, offenders, lesser offenders, followers and exonerated persons. Many people collected statements from neighbours. Because such certificates “washed everyone clean”, they were called **Persilscheine** (after a washing powder). Most people became followers. With the beginning Cold War, and because experts were needed, the procedures became milder and ended in the late 1940s.
 
             **Soviet zone:** Here many people were dismissed from administration and schools, and large landowners and entrepreneurs were expropriated. The occupiers held suspects in special camps, including people without serious guilt. In 1948 the Soviet military administration declared denazification finished. Many former members found a place in the SED.
       - type: definition
@@ -110,8 +108,8 @@ blocks:
       - type: definition
         term: { de: "Spruchkammer", en: "Denazification tribunal (Spruchkammer)" }
         explanation:
-          de: Ein Laiengericht in den Westzonen, das ab 1946 entschied, in welche Gruppe ein Mensch eingestuft wurde.
-          en: A lay tribunal in the western zones that from 1946 decided which group a person was placed in.
+          de: Ein Laiengericht in der amerikanischen Zone, das ab 1946 entschied, in welche Gruppe ein Mensch eingestuft wurde.
+          en: A lay tribunal in the American zone that from 1946 decided which group a person was placed in.
       - type: definition
         term: { de: "Persilschein", en: "Persilschein" }
         explanation:
@@ -141,7 +139,7 @@ blocks:
             }
           - {
               left: { de: "War nur Mitglied und zahlte Beiträge", en: "Was only a member and paid dues" },
-              right: { de: "Mitläufer", en: "Fellow traveller" },
+              right: { de: "Mitläufer", en: "Follower" },
             }
           - {
               left: { de: "Hat nachweislich Widerstand geleistet", en: "Demonstrably resisted" },
@@ -265,8 +263,8 @@ blocks:
       - type: single-choice
         id: entnazi-ost-west
         text:
-          de: Westzonen und sowjetische Zone gingen unterschiedlich vor. Was traf nur für die sowjetische Zone zu?
-          en: The western zones and the Soviet zone proceeded differently. What applied only to the Soviet zone?
+          de: Die amerikanische und die sowjetische Zone gingen unterschiedlich vor. Was traf nur für die sowjetische Zone zu?
+          en: The American and the Soviet zones proceeded differently. What applied only to the Soviet zone?
         options:
           - text:
               {
@@ -282,7 +280,11 @@ blocks:
           - text:
               { de: "Spruchkammern mit deutschen Laien entschieden.", en: "Tribunals of German lay people decided." }
             correct: false
-            info: { de: "Das war die Praxis in den Westzonen.", en: "That was the practice in the western zones." }
+            info:
+              {
+                de: "Das war die Praxis in der amerikanischen Zone.",
+                en: "That was the practice in the American zone.",
+              }
           - text:
               { de: "Persilscheine halfen bei der Einstufung.", en: "Persilscheine helped with the classification." }
             correct: false

@@ -48,8 +48,8 @@ blocks:
               gebiete: [bundesrepublik, ddr, ostgebiete]
               orte: [bonn, berlin]
               satz:
-                de: "1949: die Bundesrepublik Deutschland mit der vorläufigen Hauptstadt Bonn und die DDR mit Ost-Berlin als Hauptstadt. Die Gebiete östlich von Oder und Neiße gehören nicht dazu."
-                en: "1949: the Federal Republic of Germany with Bonn as its provisional capital and the GDR with East Berlin as its capital. The areas east of the Oder and Neisse are not part of either."
+                de: "1949: die Bundesrepublik Deutschland mit der vorläufigen Hauptstadt Bonn und die DDR mit Ost-Berlin als Hauptstadt. Die Gebiete östlich von Oder und Neiße gehören nicht dazu. Die Grenzen sind vereinfacht gezeichnet; Saarland und West-Berlin gehörten nicht zur Bundesrepublik."
+                en: "1949: the Federal Republic of Germany with Bonn as its provisional capital and the GDR with East Berlin as its capital. The areas east of the Oder and Neisse are not part of either. The borders are drawn in a simplified way; the Saar and West Berlin were not part of the Federal Republic."
               ausschnitt: { west: 5.5, ost: 23.5, sued: 47.0, nord: 55.6 }
           texte:
             staende: { de: "Stand der Karte", en: "Stage of the map" }
@@ -75,7 +75,7 @@ blocks:
       - type: text
         text:
           de: |
-            **Im Westen:** Am 1. Juli 1948 übergaben die Westmächte den Ministerpräsidenten der Länder die „Frankfurter Dokumente“. Sie baten die Deutschen, eine Verfassung für einen westdeutschen Staat vorzubereiten. Am 1. September 1948 trat der **Parlamentarische Rat** in Bonn zusammen. Am 23. Mai 1949 trat das Grundgesetz in Kraft, im August wählten die Menschen den ersten Bundestag. Konrad Adenauer wurde Kanzler. Die Gründer wollten den neuen Staat als **Provisorium** verstehen, bis Deutschland wieder vereint wäre.
+            **Im Westen:** Am 1. Juli 1948 übergaben die Westmächte den Ministerpräsidenten der Länder die „Frankfurter Dokumente“. Sie baten die Deutschen, eine Verfassung für einen westdeutschen Staat vorzubereiten. Am 1. September 1948 trat der **Parlamentarische Rat** in Bonn zusammen. Am 23. Mai 1949 wurde das Grundgesetz verkündet und trat in Kraft, im August wählten die Menschen den ersten Bundestag. Konrad Adenauer wurde Kanzler. Die Gründer wollten den neuen Staat als **Provisorium** verstehen, bis Deutschland wieder vereint wäre.
 
             **Im Osten:** Dort bereitete die SED mit einem Volkskongress eine Verfassung vor. Am 7. Oktober 1949 wurde die Deutsche Demokratische Republik gegründet. Ihre Führung sah sich als Antwort auf den westlichen Staat.
 
@@ -134,8 +134,8 @@ blocks:
         options:
           - text:
               {
-                de: "Die amerikanische, die britische und die französische Zone",
-                en: "The American, British and French zones",
+                de: "Die drei Westzonen, ohne das Saarland und West-Berlin",
+                en: "The three western zones, without the Saar and West Berlin",
               }
             correct: true
             info: { de: "Die Westzonen schlossen sich zusammen.", en: "The western zones joined together." }
@@ -143,8 +143,8 @@ blocks:
             correct: false
             info:
               {
-                de: "Diese bildeten 1947 die Bizone, die Franzosen kamen 1948 dazu.",
-                en: "These formed the Bizone in 1947; the French joined in 1948.",
+                de: "Diese bildeten 1947 die Bizone, die Franzosen kamen 1948 und 1949 dazu.",
+                en: "These formed the Bizone in 1947; the French joined in 1948 and 1949.",
               }
           - text: { de: "Die amerikanische und die sowjetische Zone", en: "The American and Soviet zones" }
             correct: false

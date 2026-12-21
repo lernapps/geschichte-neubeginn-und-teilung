@@ -87,15 +87,15 @@ blocks:
           de: |
             In vielen Städten waren 1945 große Teile der Wohnungen zerstört. Dazu kamen Millionen Flüchtlinge und Vertriebene. Die Behörden wiesen ihnen Zimmer in fremden Wohnungen zu. Eine solche **Einquartierung** war oft eng und führte zu Streit.
 
-            Lebensmittel gab es nur auf **Lebensmittelkarten**. Sie gaben für jede Person eine festgelegte Menge. In vielen Städten waren das 1946 und 1947 oft nur 1.000 bis 1.500 Kalorien am Tag, weniger, als ein Erwachsener braucht. Fabriken und Bahnen lagen in Trümmern. Im Osten fehlte der Acker der verlorenen Ostgebiete, und es gab mehr Menschen zu ernähren. Wer konnte, fuhr aufs Land und tauschte dort Besitz gegen Essen. Auf dem **Schwarzmarkt** wurde verbotener Handel getrieben. Eine Zigarette galt dort fast wie Geld. Der Winter 1946/47 war außergewöhnlich kalt, Kohle fehlte.
+            Lebensmittel gab es nur auf **Lebensmittelkarten**. Sie gaben für jede Person eine festgelegte Menge. In vielen Städten waren das 1946 und 1947 oft nur 1.000 bis 1.500 Kalorien am Tag, weniger, als ein Erwachsener braucht. Fabriken und Bahnen lagen in Trümmern. Deutschland fehlten die Äcker der verlorenen Ostgebiete, und es gab mehr Menschen zu ernähren. Wer konnte, machte eine **Hamsterfahrt**: Er fuhr aufs Land und tauschte dort Besitz gegen Essen. Auf dem **Schwarzmarkt** wurde verbotener Handel getrieben. Eine Zigarette galt dort fast wie Geld. Der Winter 1946/47 war außergewöhnlich kalt, Kohle fehlte.
 
-            Die Familie Brandt kommt durch. Konrad wird als Mitläufer eingestuft und unterrichtet ab 1947 wieder.
+            Die Familie Brandt kommt durch. Konrad, Lottes Großvater, wird als „Mitläufer“ eingestuft, also als jemand, der nur mitgemacht hat. Ab 1947 unterrichtet er wieder.
           en: |
             In many cities large parts of the housing were destroyed in 1945. In addition came millions of refugees and expellees. The authorities assigned them rooms in other people's flats. Such **billeting** was often cramped and led to quarrels.
 
-            Food came only on **ration cards**. They gave each person a fixed amount. In many cities in 1946 and 1947 this was often only 1,000 to 1,500 calories a day, less than an adult needs. Factories and railways lay in ruins. In the east the farmland of the lost eastern areas was missing, and there were more people to feed. Those who could went to the countryside and swapped belongings for food. On the **black market** forbidden trade went on. A cigarette counted almost like money there. The winter of 1946/47 was exceptionally cold, and coal was missing.
+            Food came only on **ration cards**. They gave each person a fixed amount. In many cities in 1946 and 1947 this was often only 1,000 to 1,500 calories a day, less than an adult needs. Factories and railways lay in ruins. Germany lacked the farmland of the lost eastern areas, and there were more people to feed. Those who could made a **foraging trip**: they went to the countryside and swapped belongings for food. On the **black market** forbidden trade went on. A cigarette counted almost like money there. The winter of 1946/47 was exceptionally cold, and coal was missing.
 
-            The Brandt family gets through. Konrad is classified as a fellow traveller and teaches again from 1947.
+            The Brandt family gets through. Konrad, Lotte's grandfather, is classified as a “follower”, someone who only went along. From 1947 he teaches again.
       - type: figure
         image: images/lebensmittelkarten-wien-1947.jpg
         alt:
@@ -188,7 +188,7 @@ blocks:
           - text:
               {
                 de: "Viele Lehrer und Beamte arbeiteten nach der Einstufung als Mitläufer weiter.",
-                en: "Many teachers and officials went on working after being classified as fellow travellers.",
+                en: "Many teachers and officials went on working after being classified as followers.",
               }
             correct: true
             info:

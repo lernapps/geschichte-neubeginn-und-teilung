@@ -52,9 +52,9 @@ blocks:
       - type: text
         text:
           de: |
-            Im Krieg kämpften die USA, Großbritannien und die Sowjetunion gemeinsam gegen Hitler. Nach dem Sieg zeigte sich, dass sie sehr verschiedene Vorstellungen hatten: Die USA und der Westen wollten Demokratie und freie Wirtschaft. Die Sowjetunion wollte kommunistische Regierungen in den Ländern, die ihre Armee besetzt hielt. Im März 1946 sagte Churchill, ein „Eiserner Vorhang“ teile Europa. Aus dem Misstrauen wurde der **Kalte Krieg**: ein Streit ohne offenen Krieg zwischen zwei Blöcken.
+            Im Krieg kämpften die USA, Großbritannien und die Sowjetunion gemeinsam gegen Hitler. Nach dem Sieg zeigte sich, dass sie sehr verschiedene Vorstellungen hatten: Die USA und der Westen wollten Demokratie und freie Wirtschaft. Die Sowjetunion wollte kommunistische Regierungen in den Ländern, die ihre Armee besetzt hielt, und einen Gürtel befreundeter Staaten als Schutz. Im März 1946 sagte Churchill, ein „Eiserner Vorhang“ teile Europa. Aus dem Misstrauen wurde der **Kalte Krieg**: ein Streit ohne offenen Krieg zwischen zwei Blöcken.
           en: |
-            During the war the USA, Great Britain and the Soviet Union fought Hitler together. After victory it became clear that they had very different ideas: the USA and the West wanted democracy and a free economy. The Soviet Union wanted communist governments in the countries its army held. In March 1946 Churchill said that an “iron curtain” divided Europe. The mistrust grew into the **Cold War**: a conflict without open war between two blocs.
+            During the war the USA, Great Britain and the Soviet Union fought Hitler together. After victory it became clear that they had very different ideas: the USA and the West wanted democracy and a free economy. The Soviet Union wanted communist governments in the countries its army held, and a belt of friendly states as protection. In March 1946 Churchill said that an “iron curtain” divided Europe. The mistrust grew into the **Cold War**: a conflict without open war between two blocs.
       - type: definition
         term: { de: "Kalter Krieg", en: "Cold War" }
         explanation:
@@ -121,11 +121,11 @@ blocks:
           de: |
             Aus Marshalls Gedanken wurde der **Marshallplan**: Die USA gaben ab 1948 mehr als 12 Milliarden Dollar Hilfe an Länder Westeuropas, auch an die Westzonen. Die Sowjetunion sah darin ein Mittel der USA, Europa an sich zu binden, und lehnte ab. Sie drängte auch die Staaten Osteuropas, nicht teilzunehmen.
 
-            In Deutschland wirkte sich der Streit schnell aus. Die amerikanische und die britische Zone wuchsen 1947 wirtschaftlich zusammen. Am 20. Juni 1948 führten die Westzonen eine neue Währung ein, die D-Mark. Die Sowjetunion sah darin einen Schritt zur Spaltung und sperrte ab 24. Juni alle Wege nach West-Berlin. Die Westmächte versorgten die Stadt fast ein Jahr lang über die **Luftbrücke**. Im Mai 1949 hob die Sowjetunion die Sperre auf.
+            In Deutschland wirkte sich der Streit schnell aus. Die amerikanische und die britische Zone wuchsen 1947 wirtschaftlich zusammen. Am 20. Juni 1948 führten die Westzonen eine neue Währung ein, die D-Mark. Die Sowjetunion sah darin einen Schritt zur Spaltung, führte am 23. Juni in ihrer Zone eine eigene Währung ein und sperrte ab 24. Juni alle Wege nach West-Berlin. Die Westmächte versorgten die Stadt fast ein Jahr lang über die **Luftbrücke**. Im Mai 1949 hob die Sowjetunion die Sperre auf.
           en: |
             Marshall's ideas became the **Marshall Plan**: from 1948 the USA gave more than 12 billion dollars of aid to countries of western Europe, including the western zones. The Soviet Union saw it as a means for the USA to tie Europe to itself and refused. It also pressed the states of eastern Europe not to take part.
 
-            In Germany the dispute took effect quickly. The American and British zones grew together economically in 1947. On 20 June 1948 the western zones introduced a new currency, the Deutschmark. The Soviet Union saw this as a step towards division and from 24 June blocked all routes to West Berlin. The western powers supplied the city for almost a year through the **airlift**. In May 1949 the Soviet Union lifted the blockade.
+            In Germany the dispute took effect quickly. The American and British zones grew together economically in 1947. On 20 June 1948 the western zones introduced a new currency, the Deutschmark. The Soviet Union saw this as a step towards division, introduced its own currency in its zone on 23 June and from 24 June blocked all routes to West Berlin. The western powers supplied the city for almost a year through the **airlift**. In May 1949 the Soviet Union lifted the blockade.
       - type: figure
         image: images/erp-plakat-1949.jpg
         alt:
@@ -151,7 +151,7 @@ blocks:
           de: "Flugzeuge werden in Berlin-Tempelhof entladen, Juli 1948. Die Luftbrücke versorgte West-Berlin fast ein Jahr lang."
           en: "Aircraft being unloaded at Berlin-Tempelhof, July 1948. The airlift supplied West Berlin for almost a year."
         source: https://www.dvidshub.net/image/9156056/airlift-supplies-arrive-tempelhof-airport-during-berlin-blockade
-        author: "US-Streitkräfte, Harry S. Truman Library"
+        author: "US-Streitkräfte (DVIDS)"
         licence: gemeinfrei
       - type: definition
         term: { de: "Luftbrücke", en: "Airlift" }
@@ -196,11 +196,7 @@ blocks:
                 en: "He wanted to offer Stalin negotiations about peace.",
               }
             correct: false
-            info:
-              {
-                de: "Die Rede war eine Kampfansage, kein Angebot.",
-                en: "The speech was a declaration of resolve, not an offer.",
-              }
+            info: { de: "Die Rede bot keine Verhandlungen an.", en: "The speech offered no negotiations." }
           - text:
               {
                 de: "Er wollte den Abzug der US-Truppen aus Europa ankündigen.",
@@ -267,7 +263,7 @@ blocks:
         distractors:
           - { de: "Potsdamer Abkommen", en: "Potsdam Agreement" }
         explanation:
-          de: Alle drei Antworten des Westens auf den Druck der Sowjetunion nutzten Hilfe statt Gewalt.
+          de: Die drei Antworten des Westens setzten vor allem auf Wirtschaftshilfe und Versorgung.
           en: All three answers of the West to Soviet pressure used aid instead of force.
       - type: multiple-choice
         id: kk-ostsicht

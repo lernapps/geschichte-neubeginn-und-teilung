@@ -68,14 +68,14 @@ blocks:
           de: |
             Der Parlamentarische Rat nannte seinen Text **Grundgesetz**, nicht Verfassung, weil der Staat nur vorläufig sein sollte. Er wollte Fehler von Weimar vermeiden:
 
-            - **Schwacher Präsident:** Der Bundespräsident wird nicht vom Volk gewählt. Notverordnungen wie nach Artikel 48 gibt es nicht. Er kann den Bundestag nur unter strengen Bedingungen auflösen.
+            - **Schwacher Präsident:** Der Bundespräsident wird nicht vom Volk gewählt. Notverordnungen wie nach Artikel 48 gibt es nicht; für Notlagen gelten enge Sonderregeln. Er kann den Bundestag nur unter strengen Bedingungen auflösen. Das Schaubild ist vereinfacht.
             - **Stabile Regierung:** Der Bundestag kann den Kanzler nur stürzen, wenn er zugleich einen Nachfolger wählt. Das heißt **konstruktives Misstrauensvotum**.
             - **Grundrechte:** Sie binden Gesetzgebung, Regierung und Gerichte. Das Bundesverfassungsgericht wacht darüber.
             - **Ewigkeitsklausel:** Artikel 1 und die Grundsätze von Artikel 20 dürfen nie geändert werden.
           en: |
             The Parliamentary Council called its text the **Basic Law** (Grundgesetz), not a constitution, because the state was meant to be provisional. It wanted to avoid the mistakes of Weimar:
 
-            - **Weak president:** The Federal President is not elected by the people. There are no emergency decrees like those under Article 48. He can dissolve the Bundestag only under strict conditions.
+            - **Weak president:** The Federal President is not elected by the people. There are no emergency decrees like those under Article 48; narrow special rules apply to emergencies. He can dissolve the Bundestag only under strict conditions. The diagram is simplified.
             - **Stable government:** The Bundestag can topple the Chancellor only if it elects a successor at the same time. This is called a **constructive vote of no confidence**.
             - **Basic rights:** They bind legislation, government and courts. The Federal Constitutional Court watches over them.
             - **Eternity clause:** Article 1 and the principles of Article 20 may never be changed.
@@ -92,15 +92,15 @@ blocks:
       - type: quote
         text:
           de: "Die Würde des Menschen ist unantastbar. Sie zu achten und zu schützen ist Verpflichtung aller staatlichen Gewalt."
-          en: "Human dignity shall be inviolable. To respect and protect it shall be the duty of all state authority."
+          en: "Human dignity is inviolable. Respecting and protecting it is the duty of all state authority."
         origin:
           author: Grundgesetz für die Bundesrepublik Deutschland
           work: { de: "Artikel 1, Absatz 1", en: "Article 1, paragraph 1" }
           year: 1949
         source:
           {
-            de: "Bundesgesetzblatt 1949; englisch: Übersetzung des Bundesministeriums der Justiz",
-            en: "Federal Law Gazette 1949; English: translation of the Federal Ministry of Justice",
+            de: "Bundesgesetzblatt 1949; englisch: eigene Übersetzung",
+            en: "Federal Law Gazette 1949; English: own translation",
           }
         licence: gemeinfrei
       - type: table
@@ -141,13 +141,13 @@ blocks:
           - {
               left:
                 {
-                  de: "Der Reichspräsident erließ Notverordnungen am Reichstag vorbei",
+                  de: "Der Reichspräsident regierte mit Notverordnungen am Reichstag vorbei",
                   en: "The Reich President issued emergency decrees past the Reichstag",
                 },
               right:
                 {
-                  de: "Der Bundespräsident hat vor allem repräsentative Aufgaben",
-                  en: "The Federal President has mainly ceremonial duties",
+                  de: "Der Bundespräsident hat keine Notverordnungen wie Artikel 48",
+                  en: "The Federal President has no emergency decrees like Article 48",
                 },
             }
           - {
@@ -300,11 +300,15 @@ blocks:
                 en: "The dispute over the Marshall Plan separated the western and eastern zones economically.",
               }
             correct: true
-            info: { de: "Der Westen nahm teil, der Osten lehnte ab.", en: "The West took part, the East refused." }
+            info:
+              {
+                de: "Der Westen nahm teil, die Sowjetunion lehnte ab.",
+                en: "The West took part, the Soviet Union refused.",
+              }
           - text:
               {
-                de: "Währungsreform und Blockade führten zu getrennten Währungen und einer Sperre.",
-                en: "Currency reform and blockade led to separate currencies and a blockade.",
+                de: "Die Währungsreform im Westen und die Blockade West-Berlins vertieften den Bruch.",
+                en: "The currency reform in the West and the blockade of West Berlin deepened the rift.",
               }
             correct: true
             info: { de: "Beide Seiten gaben dem anderen die Schuld.", en: "Both sides blamed the other." }
@@ -380,4 +384,4 @@ blocks:
               de: |
                 Das Grundgesetz gilt heute für ganz Deutschland. Artikel 1 schützt die Würde jedes Menschen. Artikel 3 Absatz 1 sagt: „Alle Menschen sind vor dem Gesetz gleich.“ Frag dich: Wo begegnet dir dieser Grundsatz in deinem Alltag?
               en: |
-                The Basic Law applies today to the whole of Germany. Article 1 protects the dignity of every person. Article 3, paragraph 1, says: “All persons shall be equal before the law.” Ask yourself: where do you meet this principle in your daily life?
+                The Basic Law applies today to the whole of Germany. Article 1 protects the dignity of every person. Article 3, paragraph 1, says: “All people are equal before the law.” Ask yourself: where do you meet this principle in your daily life?
