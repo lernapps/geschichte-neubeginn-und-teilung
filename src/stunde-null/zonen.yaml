@@ -130,6 +130,42 @@ blocks:
         explanation:
           de: Der Beschluss der USA, der Sowjetunion und Großbritanniens vom 2. August 1945, wie Deutschland verwaltet und neu geordnet werden sollte.
           en: The decision of the USA, the Soviet Union and Great Britain of 2 August 1945 on how Germany was to be administered and reorganised.
+      - type: quote
+        text:
+          de: "Die drei Regierungen erkennen an, dass die Überführung der in Polen, der Tschechoslowakei und Ungarn verbliebenen Deutschen nach Deutschland durchgeführt werden muss. Sie sind sich einig, dass jede Überführung in ordnungsgemäßer und humaner Weise erfolgen soll."
+          en: "The Three Governments, having considered the question in all its aspects, recognize that the transfer to Germany of German populations, or elements thereof, remaining in Poland, Czechoslovakia and Hungary, will have to be undertaken. They agree that any transfers that take place should be effected in an orderly and humane manner."
+        origin:
+          author: "Truman, Stalin, Attlee"
+          work:
+            {
+              de: "Potsdamer Abkommen, Abschnitt XIII, 2. August 1945",
+              en: "Potsdam Agreement, section XIII, 2 August 1945",
+            }
+          year: 1945
+        source:
+          {
+            de: "Foreign Relations of the United States 1945, Band II (history.state.gov); deutsch: eigene Übersetzung",
+            en: "Foreign Relations of the United States 1945, vol. II (history.state.gov)",
+          }
+        licence: "gemeinfrei"
+      - type: quote
+        text:
+          de: "Die drei Regierungschefs bekräftigen ihre Ansicht, dass die endgültige Festlegung der Westgrenze Polens der Friedensregelung vorbehalten bleiben soll."
+          en: "The three Heads of Government reaffirm their opinion that the final delimitation of the western frontier of Poland should await the peace settlement."
+        origin:
+          author: "Truman, Stalin, Attlee"
+          work:
+            {
+              de: "Potsdamer Abkommen, Abschnitt IX B, 2. August 1945 (Nummerierung nach FRUS)",
+              en: "Potsdam Agreement, section IX B, 2 August 1945 (numbering after FRUS)",
+            }
+          year: 1945
+        source:
+          {
+            de: "Foreign Relations of the United States 1945, Band II (history.state.gov); deutsch: eigene Übersetzung",
+            en: "Foreign Relations of the United States 1945, vol. II (history.state.gov)",
+          }
+        licence: "gemeinfrei"
       - type: table
         caption: { de: "Quellenkärtchen zum Potsdamer Abkommen", en: "Source card for the Potsdam Agreement" }
         header:
@@ -161,8 +197,8 @@ blocks:
               }
           - - { de: "Überrest oder Tradition?", en: "Remnant or tradition?" }
             - {
-                de: "Überrest: ein Dokument aus der Zeit selbst (hier in eigenen Worten wiedergegeben)",
-                en: "Remnant: a document from the time itself (here retold in our own words)",
+                de: "Überrest: ein Dokument aus der Zeit selbst (Auszüge, englisches Original)",
+                en: "Remnant: a document from the time itself (excerpts, English original)",
               }
       - type: note
         title: { de: "Merke", en: "Note" }

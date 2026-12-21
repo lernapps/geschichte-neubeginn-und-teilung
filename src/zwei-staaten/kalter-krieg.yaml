@@ -66,14 +66,49 @@ blocks:
       de: Zwei Reden des Westens
       en: Two speeches of the West
     blocks:
-      - type: text
+      - type: quote
         text:
-          de: "**Darstellung** (Nacherzählung, kein Wortlaut): Am 12. März 1947 sagte Präsident Truman vor dem Kongress sinngemäß, die USA sollten freie Völker unterstützen, die sich gegen Unterwerfung durch bewaffnete Minderheiten oder durch Druck von außen wehren."
-          en: "**Account** (retelling, not the exact words): On 12 March 1947 President Truman told Congress in essence that the USA should support free peoples resisting subjugation by armed minorities or by outside pressure."
-      - type: text
+          de: "Ich glaube, es muss die Politik der Vereinigten Staaten sein, freie Völker zu unterstützen, die sich einer versuchten Unterwerfung durch bewaffnete Minderheiten oder durch Druck von außen widersetzen."
+          en: "I believe that it must be the policy of the United States to support free peoples who are resisting attempted subjugation by armed minorities or by outside pressures."
+        origin:
+          author: "Harry S. Truman"
+          work: { de: "Rede vor dem Kongress, 12. März 1947", en: "Address to Congress, 12 March 1947" }
+          year: 1947
+        source:
+          {
+            de: "Public Papers of the Presidents of the United States (Truman Library); deutsch: eigene Übersetzung",
+            en: "Public Papers of the Presidents of the United States (Truman Library)",
+          }
+        licence: "gemeinfrei"
+      - type: quote
         text:
-          de: "**Darstellung** (Nacherzählung, kein Wortlaut): Am 5. Juni 1947 sagte Außenminister Marshall in Harvard sinngemäß, die Politik der USA richte sich nicht gegen ein Land oder eine Lehre, sondern gegen Hunger, Armut, Verzweiflung und Chaos."
-          en: "**Account** (retelling, not the exact words): On 5 June 1947 Secretary of State Marshall said at Harvard in essence that US policy was directed not against any country or doctrine but against hunger, poverty, desperation and chaos."
+          de: "Unsere Politik richtet sich nicht gegen ein Land oder eine Lehre, sondern gegen Hunger, Armut, Verzweiflung und Chaos."
+          en: "Our policy is directed not against any country or doctrine but against hunger, poverty, desperation and chaos."
+        origin:
+          author: "George C. Marshall"
+          work: { de: "Rede an der Harvard-Universität, 5. Juni 1947", en: "Speech at Harvard University, 5 June 1947" }
+          year: 1947
+        source:
+          { de: "George C. Marshall Foundation; deutsch: eigene Übersetzung", en: "George C. Marshall Foundation" }
+        licence: "gemeinfrei"
+      - type: quote
+        text:
+          de: "das imperialistische und antidemokratische Lager auf der einen Seite und das antiimperialistische und demokratische Lager auf der anderen. Die treibende Kraft des imperialistischen Lagers sind die USA."
+          en: "the imperialist and anti-democratic camp, on the one hand, and the anti-imperialist and democratic camp, on the other. The principal driving force of the imperialist camp is the U.S.A."
+        origin:
+          author: "Andrei A. Schdanow"
+          work:
+            {
+              de: "Bericht über die internationale Lage auf der Gründungskonferenz des Kominform, September 1947",
+              en: "Report on the international situation at the founding conference of the Cominform, September 1947",
+            }
+          year: 1947
+        source:
+          {
+            de: "Soviet History Archive, Michigan State University (englische Fassung); deutsch: eigene Übersetzung eines Auszugs",
+            en: "Soviet History Archive, Michigan State University",
+          }
+        licence: "Zitatrecht (§ 51 UrhG)"
       - type: table
         caption: { de: "Quellenkärtchen zu beiden Reden", en: "Source card for both speeches" }
         header:
@@ -102,12 +137,16 @@ blocks:
             - { de: "Überrest", en: "Remnant" }
       - type: text
         text:
+          de: "**Die Sicht der Sowjetunion:** Die dritte Quelle ist ein Bericht des Politikers Schdanow vom September 1947, ein Überrest für die kommunistischen Parteien Europas."
+          en: "**The view of the Soviet Union:** The third source is a report by the politician Zhdanov of September 1947, a remnant for the communist parties of Europe."
+      - type: text
+        text:
           de: |
-            Aus Marshalls Gedanken wurde der **Marshallplan**: Die USA gaben ab 1948 mehr als 12 Milliarden Dollar Hilfe an Länder Westeuropas, auch an die Westzonen. Die Sowjetunion sah darin ein Mittel der USA, Europa an sich zu binden, und lehnte ab. Sie drängte auch die Staaten Osteuropas, nicht teilzunehmen.
+            Aus Marshalls Gedanken wurde der **Marshallplan**: Die USA gaben ab 1948 mehr als 12 Milliarden Dollar Hilfe an Länder Westeuropas, auch an die Westzonen. Die Sowjetunion sah darin ein Mittel der USA, Europa an sich zu binden, und lehnte ab.
 
             In Deutschland wirkte sich der Streit schnell aus. Die amerikanische und die britische Zone wuchsen 1947 wirtschaftlich zusammen. Am 20. Juni 1948 führten die Westzonen eine neue Währung ein, die D-Mark. Die Sowjetunion sah darin einen Schritt zur Spaltung, führte am 23. Juni in ihrer Zone eine eigene Währung ein und sperrte ab 24. Juni alle Wege nach West-Berlin. Die Westmächte versorgten die Stadt fast ein Jahr lang über die **Luftbrücke**. Im Mai 1949 hob die Sowjetunion die Sperre auf.
           en: |
-            Marshall's ideas became the **Marshall Plan**: from 1948 the USA gave more than 12 billion dollars of aid to countries of western Europe, including the western zones. The Soviet Union saw it as a means for the USA to tie Europe to itself and refused. It also pressed the states of eastern Europe not to take part.
+            Marshall's ideas became the **Marshall Plan**: from 1948 the USA gave more than 12 billion dollars of aid to countries of western Europe, including the western zones. The Soviet Union saw it as a means for the USA to tie Europe to itself and refused.
 
             In Germany the dispute took effect quickly. The American and British zones grew together economically in 1947. On 20 June 1948 the western zones introduced a new currency, the Deutschmark. The Soviet Union saw this as a step towards division, introduced its own currency in its zone on 23 June and from 24 June blocked all routes to West Berlin. The western powers supplied the city for almost a year through the **airlift**. In May 1949 the Soviet Union lifted the blockade.
       - type: figure
@@ -152,10 +191,20 @@ blocks:
           de: Truman hielt 1947 eine Rede vor dem Kongress. Welche Absicht verfolgte er damit?
           en: In 1947 Truman gave a speech to Congress. What was his intention?
         material:
-          - type: text
+          - type: quote
             text:
-              de: "**Darstellung** (Nacherzählung, kein Wortlaut): Am 12. März 1947 sagte Präsident Truman vor dem Kongress sinngemäß, die USA sollten freie Völker unterstützen, die sich gegen Unterwerfung durch bewaffnete Minderheiten oder durch Druck von außen wehren."
-              en: "**Account** (retelling, not the exact words): On 12 March 1947 President Truman told Congress in essence that the USA should support free peoples resisting subjugation by armed minorities or by outside pressure."
+              de: "Ich glaube, es muss die Politik der Vereinigten Staaten sein, freie Völker zu unterstützen, die sich einer versuchten Unterwerfung durch bewaffnete Minderheiten oder durch Druck von außen widersetzen."
+              en: "I believe that it must be the policy of the United States to support free peoples who are resisting attempted subjugation by armed minorities or by outside pressures."
+            origin:
+              author: Harry S. Truman
+              work: { de: "Rede vor dem Kongress, 12. März 1947", en: "Address to Congress, 12 March 1947" }
+              year: 1947
+            source:
+              {
+                de: "Public Papers of the Presidents; deutsch: eigene Übersetzung",
+                en: "Public Papers of the Presidents",
+              }
+            licence: gemeinfrei
         options:
           - text:
               {

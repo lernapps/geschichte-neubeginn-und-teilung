@@ -89,10 +89,20 @@ blocks:
         explanation:
           de: Der Bundestag kann einem Kanzler das Vertrauen nur entziehen, indem er mit Mehrheit einen neuen Kanzler wählt.
           en: The Bundestag can withdraw confidence from a chancellor only by electing a new chancellor by majority.
-      - type: text
+      - type: quote
         text:
-          de: "**Darstellung** (Nacherzählung, kein Wortlaut): Artikel 1 des Grundgesetzes stellt die Würde des Menschen an den Anfang: Sie ist unantastbar, und alle staatliche Gewalt muss sie achten und schützen."
-          en: "**Account** (retelling, not the exact words): Article 1 of the Basic Law puts human dignity first: it is inviolable, and all state authority must respect and protect it."
+          de: "Die Würde des Menschen ist unantastbar. Sie zu achten und zu schützen ist Verpflichtung aller staatlichen Gewalt."
+          en: "Human dignity is inviolable. Respecting and protecting it is the duty of all state authority."
+        origin:
+          author: Grundgesetz für die Bundesrepublik Deutschland
+          work: { de: "Artikel 1, Absatz 1", en: "Article 1, paragraph 1" }
+          year: 1949
+        source:
+          {
+            de: "gesetze-im-internet.de (amtliches Werk); englisch: eigene Übersetzung",
+            en: "gesetze-im-internet.de (official text); English: own translation",
+          }
+        licence: gemeinfrei
       - type: table
         caption: { de: "Quellenkärtchen zu Artikel 1", en: "Source card for Article 1" }
         header:
@@ -378,6 +388,6 @@ blocks:
           - type: text
             text:
               de: |
-                Das Grundgesetz gilt heute für ganz Deutschland. Artikel 1 schützt die Würde jedes Menschen. Artikel 3 Absatz 1 sagt sinngemäß, dass alle Menschen vor dem Gesetz gleich sind. Frag dich: Wo begegnet dir dieser Grundsatz in deinem Alltag?
+                Das Grundgesetz gilt heute für ganz Deutschland. Artikel 1 schützt die Würde jedes Menschen. Artikel 3 Absatz 1 sagt: „Alle Menschen sind vor dem Gesetz gleich.“ Frag dich: Wo begegnet dir dieser Grundsatz in deinem Alltag?
               en: |
-                The Basic Law applies today to the whole of Germany. Article 1 protects the dignity of every person. Article 3, paragraph 1, says in essence that all people are equal before the law. Ask yourself: where do you meet this principle in your daily life?
+                The Basic Law applies today to the whole of Germany. Article 1 protects the dignity of every person. Article 3, paragraph 1, says (own translation): “All people are equal before the law.” Ask yourself: where do you meet this principle in your daily life?
