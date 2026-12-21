@@ -89,20 +89,10 @@ blocks:
         explanation:
           de: Der Bundestag kann einem Kanzler das Vertrauen nur entziehen, indem er mit Mehrheit einen neuen Kanzler wählt.
           en: The Bundestag can withdraw confidence from a chancellor only by electing a new chancellor by majority.
-      - type: quote
+      - type: text
         text:
-          de: "Die Würde des Menschen ist unantastbar. Sie zu achten und zu schützen ist Verpflichtung aller staatlichen Gewalt."
-          en: "Human dignity is inviolable. Respecting and protecting it is the duty of all state authority."
-        origin:
-          author: Grundgesetz für die Bundesrepublik Deutschland
-          work: { de: "Artikel 1, Absatz 1", en: "Article 1, paragraph 1" }
-          year: 1949
-        source:
-          {
-            de: "Bundesgesetzblatt 1949; englisch: eigene Übersetzung",
-            en: "Federal Law Gazette 1949; English: own translation",
-          }
-        licence: gemeinfrei
+          de: "**Darstellung** (Nacherzählung, kein Wortlaut): Artikel 1 des Grundgesetzes stellt die Würde des Menschen an den Anfang: Sie ist unantastbar, und alle staatliche Gewalt muss sie achten und schützen."
+          en: "**Account** (retelling, not the exact words): Article 1 of the Basic Law puts human dignity first: it is inviolable, and all state authority must respect and protect it."
       - type: table
         caption: { de: "Quellenkärtchen zu Artikel 1", en: "Source card for Article 1" }
         header:
@@ -184,13 +174,13 @@ blocks:
       - type: single-choice
         id: gg-kanzler
         text:
-          de: Wie kommt im Grundgesetz ein Bundeskanzler ins Amt?
-          en: How does a Chancellor take office under the Basic Law?
+          de: "Wie kommt im Grundgesetz ein Bundeskanzler ins Amt?"
+          en: "How does a Chancellor take office under the Basic Law?"
         options:
           - text:
               {
-                de: "Der Bundestag wählt ihn und der Bundespräsident ernennt ihn.",
-                en: "The Bundestag elects him and the Federal President appoints him.",
+                de: "Der Bundestag wählt ihn, der Bundespräsident ernennt ihn.",
+                en: "The Bundestag elects him, the Federal President appoints him.",
               }
             correct: true
             info:
@@ -200,24 +190,27 @@ blocks:
               }
           - text:
               {
-                de: "Das Volk wählt ihn in einer eigenen Wahl.",
-                en: "The people elect him in an election of their own.",
+                de: "Das Volk wählt ihn in einer Direktwahl neben der Bundestagswahl.",
+                en: "The people elect him in a direct election alongside the Bundestag election.",
               }
             correct: false
             info: { de: "Das Volk wählt nur den Bundestag.", en: "The people elect only the Bundestag." }
           - text:
               {
-                de: "Der Bundespräsident wählt ihn nach eigenem Ermessen.",
-                en: "The Federal President chooses him at his own discretion.",
+                de: "Der Bundespräsident sucht ihn nach eigenem Ermessen aus und ernennt ihn.",
+                en: "The Federal President picks him at his own discretion and appoints him.",
               }
             correct: false
             info:
               {
-                de: "So war es in Weimar, mit einem Präsidenten, der den Kanzler ernennen und entlassen konnte.",
-                en: "That was how it was in Weimar, with a president who could appoint and dismiss the Chancellor.",
+                de: "So lief es in Weimar, mit einem mächtigen Präsidenten.",
+                en: "That was how it worked in Weimar, with a powerful president.",
               }
           - text:
-              { de: "Das Bundesverfassungsgericht bestimmt ihn.", en: "The Federal Constitutional Court appoints him." }
+              {
+                de: "Das Bundesverfassungsgericht schlägt ihn dem Bundestag vor.",
+                en: "The Federal Constitutional Court proposes him to the Bundestag.",
+              }
             correct: false
             info:
               {
@@ -225,8 +218,8 @@ blocks:
                 en: "The court only checks whether everyone keeps to the constitution.",
               }
         explanation:
-          de: Die Macht liegt beim Bundestag, nicht beim Bundespräsidenten. Das ist eine Lehre aus Weimar.
-          en: Power lies with the Bundestag, not with the Federal President. That is a lesson from Weimar.
+          de: "Die Macht liegt beim Bundestag, nicht beim Bundespräsidenten. Das ist eine Lehre aus Weimar."
+          en: "Power lies with the Bundestag, not with the Federal President. That is a lesson from Weimar."
       - type: single-choice
         id: gg-artikel1
         text:
@@ -333,13 +326,13 @@ blocks:
       - type: single-choice
         id: urteil-heute
         text:
-          de: Welches Urteil passt am besten zu den Belegen und zum Streit um die Schuld an der Teilung?
-          en: Which verdict fits the evidence and the dispute about blame for the division best?
+          de: "Welches Urteil passt am besten zu den Belegen und zum Streit um die Schuld an der Teilung?"
+          en: "Which verdict fits the evidence and the dispute about blame for the division best?"
         options:
           - text:
               {
-                de: "Der Streit der Sieger legte den Weg fest, beide Seiten trieben ihn voran.",
-                en: "The dispute of the victors set the course, and both sides pushed it forward.",
+                de: "Der Streit der Sieger legte den Weg fest, beide Seiten trieben ihn weiter voran.",
+                en: "The dispute of the victors set the course, and both sides pushed it further.",
               }
             correct: true
             info:
@@ -349,39 +342,42 @@ blocks:
               }
           - text:
               {
-                de: "Allein die Sowjetunion trug die Schuld an der Teilung.",
-                en: "The Soviet Union alone was to blame for the division.",
+                de: "Die Sowjetunion plante die Teilung von Beginn an und setzte sie durch.",
+                en: "The Soviet Union planned the division from the start and carried it out.",
               }
             correct: false
             info:
               {
-                de: "Das ist die Sicht des Westens, nicht das ganze Bild.",
-                en: "That is the view of the West, not the whole picture.",
+                de: "Das ist die Sicht des Westens, aber kein Beleg zeigt einen frühen Plan.",
+                en: "That is the view of the West, but no evidence shows an early plan.",
               }
           - text:
               {
-                de: "Allein der Westen trug die Schuld an der Teilung.",
-                en: "The West alone was to blame for the division.",
+                de: "Die Westmächte planten die Teilung von Beginn an und setzten sie durch.",
+                en: "The western powers planned the division from the start and carried it out.",
               }
             correct: false
             info:
               {
-                de: "Das ist die Sicht des Ostens, nicht das ganze Bild.",
-                en: "That is the view of the East, not the whole picture.",
+                de: "Das ist die Sicht des Ostens, aber kein Beleg zeigt einen frühen Plan.",
+                en: "That is the view of the East, but no evidence shows an early plan.",
               }
           - text:
-              { de: "Die Teilung war ein Zufall ohne Ursachen.", en: "The division was an accident without causes." }
+              {
+                de: "Die deutschen Politiker entschieden 1949 allein über die Teilung.",
+                en: "German politicians alone decided on the division in 1949.",
+              }
             correct: false
-            info: { de: "Die Belege zeigen klare Ursachen.", en: "The evidence shows clear causes." }
+            info: { de: "Die Besatzungsmächte gaben den Rahmen vor.", en: "The occupying powers set the framework." }
         explanation:
-          de: Ein Urteil wägt die Belege beider Seiten ab, statt eine Seite allein zu verurteilen.
-          en: A verdict weighs the evidence of both sides instead of condemning one side alone.
+          de: "Ein Urteil wägt die Belege beider Seiten ab, statt eine Seite allein zu verurteilen."
+          en: "A verdict weighs the evidence of both sides instead of condemning one side alone."
       - type: note
         title: { de: "Gegenwartsbezug", en: "Link to the present" }
         blocks:
           - type: text
             text:
               de: |
-                Das Grundgesetz gilt heute für ganz Deutschland. Artikel 1 schützt die Würde jedes Menschen. Artikel 3 Absatz 1 sagt: „Alle Menschen sind vor dem Gesetz gleich.“ Frag dich: Wo begegnet dir dieser Grundsatz in deinem Alltag?
+                Das Grundgesetz gilt heute für ganz Deutschland. Artikel 1 schützt die Würde jedes Menschen. Artikel 3 Absatz 1 sagt sinngemäß, dass alle Menschen vor dem Gesetz gleich sind. Frag dich: Wo begegnet dir dieser Grundsatz in deinem Alltag?
               en: |
-                The Basic Law applies today to the whole of Germany. Article 1 protects the dignity of every person. Article 3, paragraph 1, says: “All people are equal before the law.” Ask yourself: where do you meet this principle in your daily life?
+                The Basic Law applies today to the whole of Germany. Article 1 protects the dignity of every person. Article 3, paragraph 1, says in essence that all people are equal before the law. Ask yourself: where do you meet this principle in your daily life?

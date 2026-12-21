@@ -231,39 +231,50 @@ blocks:
       - type: single-choice
         id: urteil-urteil
         text:
-          de: Welches Urteil über die „Stunde Null“ lassen die Belege am besten zu?
-          en: Which verdict on the “zero hour” do the pieces of evidence support best?
+          de: "Welches Urteil über die Stunde Null lassen die Belege am besten zu?"
+          en: "Which verdict on the zero hour do the pieces of evidence support best?"
         options:
           - text:
               {
-                de: "Die Herrschaft wechselte, doch Menschen und Nöte blieben zum Teil dieselben.",
-                en: "Rule changed, but people and hardships partly stayed the same.",
+                de: "Die Staatsgewalt wechselte, doch viele Menschen und Nöte blieben dieselben.",
+                en: "State authority changed, but many people and hardships stayed the same.",
               }
             correct: true
             info:
               { de: "Das berücksichtigt Bruch und Kontinuität.", en: "This takes break and continuity into account." }
           - text:
               {
-                de: "Am 8. Mai 1945 begann alles völlig neu, ohne Verbindung zum Vorher.",
-                en: "On 8 May 1945 everything began completely anew, with no link to what came before.",
-              }
-            correct: false
-            info: { de: "Das übersieht die Kontinuitäten.", en: "That overlooks the continuities." }
-          - text:
-              {
-                de: "Es änderte sich nichts, weil Deutsche und Gebäude dieselben blieben.",
-                en: "Nothing changed, because Germans and buildings stayed the same.",
+                de: "Die Siegermächte beseitigten alle Spuren des Nationalsozialismus sofort.",
+                en: "The victorious powers removed all traces of National Socialism at once.",
               }
             correct: false
             info:
-              { de: "Das übersieht den Bruch der Staatsgewalt.", en: "That overlooks the break in state authority." }
+              {
+                de: "Die Entnazifizierung dauerte Jahre und blieb lückenhaft.",
+                en: "Denazification took years and stayed patchy.",
+              }
           - text:
               {
-                de: "Nur in der sowjetischen Zone gab es einen echten Neuanfang.",
-                en: "Only in the Soviet zone was there a real new start.",
+                de: "Im Westen gab es einen Neubeginn, im Osten nur Fortsetzung.",
+                en: "In the West there was a new beginning, in the East only continuation.",
               }
             correct: false
-            info: { de: "Auch dort blieben viele Menschen im Amt.", en: "There too many people stayed in office." }
+            info:
+              {
+                de: "Auch im Osten blieben viele Menschen im Amt.",
+                en: "In the East too many people stayed in office.",
+              }
+          - text:
+              {
+                de: "Bis 1949 änderte sich im Alltag außer der Regierung fast nichts.",
+                en: "Until 1949 almost nothing changed in daily life except the government.",
+              }
+            correct: false
+            info:
+              {
+                de: "Zonen, Währungsreform und Flucht veränderten den Alltag stark.",
+                en: "Zones, currency reform and flight changed daily life greatly.",
+              }
         explanation:
-          de: Ein begründetes Urteil nennt Belege für beide Seiten. Damit beantwortest du die Leitfrage des Kapitels.
-          en: A reasoned verdict names evidence for both sides. This answers the key question of the chapter.
+          de: "Ein begründetes Urteil nennt Belege für beide Seiten. Damit beantwortest du die Leitfrage des Kapitels."
+          en: "A reasoned verdict names evidence for both sides. This answers the key question of the chapter."

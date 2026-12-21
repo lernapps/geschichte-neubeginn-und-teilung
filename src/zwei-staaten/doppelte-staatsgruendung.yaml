@@ -129,32 +129,40 @@ blocks:
       - type: single-choice
         id: staat-zonen
         text:
-          de: Welche Besatzungszonen bildeten zusammen die Bundesrepublik Deutschland?
-          en: Which occupation zones together formed the Federal Republic of Germany?
+          de: "Welche Besatzungszonen bildeten zusammen die Bundesrepublik Deutschland?"
+          en: "Which occupation zones together formed the Federal Republic of Germany?"
         options:
           - text:
               {
-                de: "Die drei Westzonen, ohne das Saarland und West-Berlin",
+                de: "Die drei Westzonen, ohne Saarland und West-Berlin",
                 en: "The three western zones, without the Saar and West Berlin",
               }
             correct: true
             info: { de: "Die Westzonen schlossen sich zusammen.", en: "The western zones joined together." }
-          - text: { de: "Nur die amerikanische und die britische Zone", en: "Only the American and British zones" }
+          - text: { de: "Die amerikanische und die britische Zone allein", en: "The American and British zones alone" }
             correct: false
             info:
               {
                 de: "Diese bildeten 1947 die Bizone, die Franzosen kamen 1948 und 1949 dazu.",
                 en: "These formed the Bizone in 1947; the French joined in 1948 and 1949.",
               }
-          - text: { de: "Die amerikanische und die sowjetische Zone", en: "The American and Soviet zones" }
+          - text:
+              {
+                de: "Die britische und die französische Zone zusammen mit Berlin",
+                en: "The British and French zones together with Berlin",
+              }
             correct: false
-            info: { de: "Die sowjetische Zone wurde zur DDR.", en: "The Soviet zone became the GDR." }
-          - text: { de: "Alle vier Zonen zusammen", en: "All four zones together" }
+            info:
+              {
+                de: "Die amerikanische Zone gehörte dazu, ganz Berlin nicht.",
+                en: "The American zone belonged to it, all of Berlin did not.",
+              }
+          - text: { de: "Alle vier Zonen, mit der sowjetischen Zone", en: "All four zones, including the Soviet zone" }
             correct: false
-            info: { de: "Das hätte eine gemeinsame Lösung bedeutet.", en: "That would have meant a joint solution." }
+            info: { de: "Aus der sowjetischen Zone wurde die DDR.", en: "The Soviet zone became the GDR." }
         explanation:
-          de: Aus drei Zonen im Westen wurde die Bundesrepublik, aus der sowjetischen Zone die DDR.
-          en: The Federal Republic came from three zones in the West, the GDR from the Soviet zone.
+          de: "Aus drei Zonen im Westen wurde die Bundesrepublik, aus der sowjetischen Zone die DDR."
+          en: "The Federal Republic came from three zones in the West, the GDR from the Soviet zone."
       - type: number
         id: staat-blockade
         text:
@@ -173,12 +181,48 @@ blocks:
         explanation:
           de: Vom späten Juni 1948 bis Mitte Mai 1949 sind es knapp elf Monate.
           en: From late June 1948 to mid May 1949 is just under eleven months.
-      - type: true-false
+      - type: multiple-choice
         id: staat-provisorium
         text:
-          de: "Die Gründer der Bundesrepublik wollten den neuen Staat als endgültige Teilung Deutschlands verstehen."
-          en: "The founders of the Federal Republic wanted to see the new state as a final division of Germany."
-        answer: false
+          de: "Welche Aussagen über die Gründung der Bundesrepublik stimmen?"
+          en: "Which statements about the founding of the Federal Republic are correct?"
+        options:
+          - text:
+              {
+                de: "Die Westmächte baten die Ministerpräsidenten der Länder, eine Verfassung vorzubereiten.",
+                en: "The western powers asked the minister-presidents of the states to prepare a constitution.",
+              }
+            correct: true
+            info: { de: "Das waren die Frankfurter Dokumente.", en: "These were the Frankfurt Documents." }
+          - text:
+              {
+                de: "Die Gründer sahen den neuen Staat als Provisorium bis zur Einheit.",
+                en: "The founders saw the new state as provisional until unity.",
+              }
+            correct: true
+            info: { de: "Darum hieß der Text Grundgesetz.", en: "That is why the text was called Basic Law." }
+          - text:
+              {
+                de: "Das Volk stimmte 1949 in einer Volksabstimmung über das Grundgesetz ab.",
+                en: "The people voted on the Basic Law in a referendum in 1949.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Landtage der Länder stimmten zu, nicht das Volk.",
+                en: "The state parliaments agreed, not the people.",
+              }
+          - text:
+              {
+                de: "Im Parlamentarischen Rat saßen Abgeordnete aus allen vier Besatzungszonen.",
+                en: "Delegates from all four occupation zones sat in the Parliamentary Council.",
+              }
+            correct: false
+            info:
+              {
+                de: "Er bestand aus Abgeordneten der Westländer.",
+                en: "It consisted of delegates from the western states.",
+              }
         explanation:
-          de: Sie sahen ihn als Provisorium, bis Deutschland wieder vereint wäre. Deshalb hieß die Verfassung „Grundgesetz“.
-          en: They saw it as a provisional arrangement until Germany was united again. That is why the constitution was called the “Basic Law”.
+          de: "Der Staat sollte nach dem Willen seiner Gründer vorläufig sein, bis Deutschland vereint wäre."
+          en: "According to its founders the state was to be provisional until Germany was united."
