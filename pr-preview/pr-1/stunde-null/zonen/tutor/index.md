@@ -63,6 +63,14 @@ Bild: Schwarzweißfoto: Stalin in Uniform, Truman im Anzug mit Fliege und Church
 
 - **Potsdamer Abkommen**: Der Beschluss der USA, der Sowjetunion und Großbritanniens vom 2. August 1945, wie Deutschland verwaltet und neu geordnet werden sollte.
 
+> Die drei Regierungen erkennen an, dass die Überführung der in Polen, der Tschechoslowakei und Ungarn verbliebenen Deutschen nach Deutschland durchgeführt werden muss. Sie sind sich einig, dass jede Überführung in ordnungsgemäßer und humaner Weise erfolgen soll.
+>
+> – Truman, Stalin, Attlee, Potsdamer Abkommen, Abschnitt XIII, 2. August 1945, 1945
+
+> Die drei Regierungschefs bekräftigen ihre Ansicht, dass die endgültige Festlegung der Westgrenze Polens der Friedensregelung vorbehalten bleiben soll.
+>
+> – Truman, Stalin, Attlee, Potsdamer Abkommen, Abschnitt IX B, 2. August 1945 (Nummerierung nach FRUS), 1945
+
 Quellenkärtchen zum Potsdamer Abkommen:
 - Frage | Antwort
 - Was? | Das Abschlussprotokoll der Konferenz von Potsdam
@@ -70,7 +78,7 @@ Quellenkärtchen zum Potsdamer Abkommen:
 - Wann? | 2. August 1945
 - Für wen? | Für die Besatzungsbehörden und die Regierungen der Sieger
 - Warum? | Die Sieger wollten festlegen, wie sie Deutschland gemeinsam verwalten
-- Überrest oder Tradition? | Überrest: ein Dokument aus der Zeit selbst (hier in eigenen Worten wiedergegeben)
+- Überrest oder Tradition? | Überrest: ein Dokument aus der Zeit selbst (Auszüge, englisches Original)
 
 **Merke: Merke**
 

@@ -53,9 +53,17 @@ Im Krieg kämpften die USA, Großbritannien und die Sowjetunion gemeinsam gegen 
 
 ### Zwei Reden des Westens
 
-**Darstellung** (Nacherzählung, kein Wortlaut): Am 12. März 1947 sagte Präsident Truman vor dem Kongress sinngemäß, die USA sollten freie Völker unterstützen, die sich gegen Unterwerfung durch bewaffnete Minderheiten oder durch Druck von außen wehren.
+> Ich glaube, es muss die Politik der Vereinigten Staaten sein, freie Völker zu unterstützen, die sich einer versuchten Unterwerfung durch bewaffnete Minderheiten oder durch Druck von außen widersetzen.
+>
+> – Harry S. Truman, Rede vor dem Kongress, 12. März 1947, 1947
 
-**Darstellung** (Nacherzählung, kein Wortlaut): Am 5. Juni 1947 sagte Außenminister Marshall in Harvard sinngemäß, die Politik der USA richte sich nicht gegen ein Land oder eine Lehre, sondern gegen Hunger, Armut, Verzweiflung und Chaos.
+> Unsere Politik richtet sich nicht gegen ein Land oder eine Lehre, sondern gegen Hunger, Armut, Verzweiflung und Chaos.
+>
+> – George C. Marshall, Rede an der Harvard-Universität, 5. Juni 1947, 1947
+
+> das imperialistische und antidemokratische Lager auf der einen Seite und das antiimperialistische und demokratische Lager auf der anderen. Die treibende Kraft des imperialistischen Lagers sind die USA.
+>
+> – Andrei A. Schdanow, Bericht über die internationale Lage auf der Gründungskonferenz des Kominform, September 1947, 1947
 
 Quellenkärtchen zu beiden Reden:
 - Frage | Truman | Marshall
@@ -66,7 +74,9 @@ Quellenkärtchen zu beiden Reden:
 - Warum? | Geld für Griechenland und die Türkei gewinnen | Ein Hilfsprogramm für Europa anstoßen
 - Überrest oder Tradition? | Überrest | Überrest
 
-Aus Marshalls Gedanken wurde der **Marshallplan**: Die USA gaben ab 1948 mehr als 12 Milliarden Dollar Hilfe an Länder Westeuropas, auch an die Westzonen. Die Sowjetunion sah darin ein Mittel der USA, Europa an sich zu binden, und lehnte ab. Sie drängte auch die Staaten Osteuropas, nicht teilzunehmen.
+**Die Sicht der Sowjetunion:** Die dritte Quelle ist ein Bericht des Politikers Schdanow vom September 1947, ein Überrest für die kommunistischen Parteien Europas.
+
+Aus Marshalls Gedanken wurde der **Marshallplan**: Die USA gaben ab 1948 mehr als 12 Milliarden Dollar Hilfe an Länder Westeuropas, auch an die Westzonen. Die Sowjetunion sah darin ein Mittel der USA, Europa an sich zu binden, und lehnte ab.
 
 In Deutschland wirkte sich der Streit schnell aus. Die amerikanische und die britische Zone wuchsen 1947 wirtschaftlich zusammen. Am 20. Juni 1948 führten die Westzonen eine neue Währung ein, die D-Mark. Die Sowjetunion sah darin einen Schritt zur Spaltung, führte am 23. Juni in ihrer Zone eine eigene Währung ein und sperrte ab 24. Juni alle Wege nach West-Berlin. Die Westmächte versorgten die Stadt fast ein Jahr lang über die **Luftbrücke**. Im Mai 1949 hob die Sowjetunion die Sperre auf.
 

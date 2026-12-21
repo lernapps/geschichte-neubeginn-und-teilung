@@ -62,7 +62,9 @@ Der Parlamentarische Rat nannte seinen Text **Grundgesetz**, nicht Verfassung, w
 
 - **Konstruktives Misstrauensvotum**: Der Bundestag kann einem Kanzler das Vertrauen nur entziehen, indem er mit Mehrheit einen neuen Kanzler wählt.
 
-**Darstellung** (Nacherzählung, kein Wortlaut): Artikel 1 des Grundgesetzes stellt die Würde des Menschen an den Anfang: Sie ist unantastbar, und alle staatliche Gewalt muss sie achten und schützen.
+> Die Würde des Menschen ist unantastbar. Sie zu achten und zu schützen ist Verpflichtung aller staatlichen Gewalt.
+>
+> – Grundgesetz für die Bundesrepublik Deutschland, Artikel 1, Absatz 1, 1949
 
 Quellenkärtchen zu Artikel 1:
 - Frage | Antwort
@@ -91,7 +93,7 @@ Quellenkärtchen zu Artikel 1:
 
 **Merke: Gegenwartsbezug**
 
-Das Grundgesetz gilt heute für ganz Deutschland. Artikel 1 schützt die Würde jedes Menschen. Artikel 3 Absatz 1 sagt sinngemäß, dass alle Menschen vor dem Gesetz gleich sind. Frag dich: Wo begegnet dir dieser Grundsatz in deinem Alltag?
+Das Grundgesetz gilt heute für ganz Deutschland. Artikel 1 schützt die Würde jedes Menschen. Artikel 3 Absatz 1 sagt: „Alle Menschen sind vor dem Gesetz gleich.“ Frag dich: Wo begegnet dir dieser Grundsatz in deinem Alltag?
 
 ### Aufgabe gg-lehren
 

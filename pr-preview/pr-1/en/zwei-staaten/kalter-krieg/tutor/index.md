@@ -53,9 +53,17 @@ During the war the USA, Great Britain and the Soviet Union fought Hitler togethe
 
 ### Two speeches of the West
 
-**Account** (retelling, not the exact words): On 12 March 1947 President Truman told Congress in essence that the USA should support free peoples resisting subjugation by armed minorities or by outside pressure.
+> I believe that it must be the policy of the United States to support free peoples who are resisting attempted subjugation by armed minorities or by outside pressures.
+>
+> – Harry S. Truman, Address to Congress, 12 March 1947, 1947
 
-**Account** (retelling, not the exact words): On 5 June 1947 Secretary of State Marshall said at Harvard in essence that US policy was directed not against any country or doctrine but against hunger, poverty, desperation and chaos.
+> Our policy is directed not against any country or doctrine but against hunger, poverty, desperation and chaos.
+>
+> – George C. Marshall, Speech at Harvard University, 5 June 1947, 1947
+
+> the imperialist and anti-democratic camp, on the one hand, and the anti-imperialist and democratic camp, on the other. The principal driving force of the imperialist camp is the U.S.A.
+>
+> – Andrei A. Schdanow, Report on the international situation at the founding conference of the Cominform, September 1947, 1947
 
 Source card for both speeches:
 - Question | Truman | Marshall
@@ -66,7 +74,9 @@ Source card for both speeches:
 - Why? | To win money for Greece and Turkey | To start an aid programme for Europe
 - Remnant or tradition? | Remnant | Remnant
 
-Marshall's ideas became the **Marshall Plan**: from 1948 the USA gave more than 12 billion dollars of aid to countries of western Europe, including the western zones. The Soviet Union saw it as a means for the USA to tie Europe to itself and refused. It also pressed the states of eastern Europe not to take part.
+**The view of the Soviet Union:** The third source is a report by the politician Zhdanov of September 1947, a remnant for the communist parties of Europe.
+
+Marshall's ideas became the **Marshall Plan**: from 1948 the USA gave more than 12 billion dollars of aid to countries of western Europe, including the western zones. The Soviet Union saw it as a means for the USA to tie Europe to itself and refused.
 
 In Germany the dispute took effect quickly. The American and British zones grew together economically in 1947. On 20 June 1948 the western zones introduced a new currency, the Deutschmark. The Soviet Union saw this as a step towards division, introduced its own currency in its zone on 23 June and from 24 June blocked all routes to West Berlin. The western powers supplied the city for almost a year through the **airlift**. In May 1949 the Soviet Union lifted the blockade.
 

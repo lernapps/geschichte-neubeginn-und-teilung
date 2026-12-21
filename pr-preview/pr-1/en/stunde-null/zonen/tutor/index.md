@@ -63,6 +63,14 @@ Picture: Black-and-white photo: Stalin in uniform, Truman in a suit with a bow t
 
 - **Potsdam Agreement**: The decision of the USA, the Soviet Union and Great Britain of 2 August 1945 on how Germany was to be administered and reorganised.
 
+> The Three Governments, having considered the question in all its aspects, recognize that the transfer to Germany of German populations, or elements thereof, remaining in Poland, Czechoslovakia and Hungary, will have to be undertaken. They agree that any transfers that take place should be effected in an orderly and humane manner.
+>
+> – Truman, Stalin, Attlee, Potsdam Agreement, section XIII, 2 August 1945, 1945
+
+> The three Heads of Government reaffirm their opinion that the final delimitation of the western frontier of Poland should await the peace settlement.
+>
+> – Truman, Stalin, Attlee, Potsdam Agreement, section IX B, 2 August 1945 (numbering after FRUS), 1945
+
 Source card for the Potsdam Agreement:
 - Question | Answer
 - What? | The final protocol of the Potsdam Conference
@@ -70,7 +78,7 @@ Source card for the Potsdam Agreement:
 - When? | 2 August 1945
 - For whom? | For the occupation authorities and the governments of the victors
 - Why? | The victors wanted to set out how to administer Germany together
-- Remnant or tradition? | Remnant: a document from the time itself (here retold in our own words)
+- Remnant or tradition? | Remnant: a document from the time itself (excerpts, English original)
 
 **Remember: Note**
 

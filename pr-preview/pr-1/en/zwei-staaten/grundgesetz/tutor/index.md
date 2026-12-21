@@ -62,7 +62,9 @@ The Parliamentary Council called its text the **Basic Law** (Grundgesetz), not a
 
 - **Constructive vote of no confidence**: The Bundestag can withdraw confidence from a chancellor only by electing a new chancellor by majority.
 
-**Account** (retelling, not the exact words): Article 1 of the Basic Law puts human dignity first: it is inviolable, and all state authority must respect and protect it.
+> Human dignity is inviolable. Respecting and protecting it is the duty of all state authority.
+>
+> – Grundgesetz für die Bundesrepublik Deutschland, Article 1, paragraph 1, 1949
 
 Source card for Article 1:
 - Question | Answer
@@ -91,7 +93,7 @@ Source card for Article 1:
 
 **Remember: Link to the present**
 
-The Basic Law applies today to the whole of Germany. Article 1 protects the dignity of every person. Article 3, paragraph 1, says in essence that all people are equal before the law. Ask yourself: where do you meet this principle in your daily life?
+The Basic Law applies today to the whole of Germany. Article 1 protects the dignity of every person. Article 3, paragraph 1, says (own translation): “All people are equal before the law.” Ask yourself: where do you meet this principle in your daily life?
 
 ### Exercise gg-lehren
 
