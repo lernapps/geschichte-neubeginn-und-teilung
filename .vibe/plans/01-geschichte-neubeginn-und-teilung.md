@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: code
+phase: commit
 prePushFailures: 0
 failedChecks: { app-content-guide: 1, checks-pass: 2, plan-file: 2 }
 ---
@@ -53,6 +53,7 @@ Kapitel 2 „Zwei Staaten entstehen“ (`zwei-staaten`): recap (weimarer-verfass
 Wie Lernende ankommen: Zonen – Karte lesen, Beschlüsse zuordnen (Fehlvorstellung: Zonen = spätere Staaten). Entnazifizierung – Fragebogen auswerten (Fehlvorstellung: alle bestraft oder niemand). Alltag – Quellen einordnen, Ursachen des Hungers. Kalter Krieg – Zitate nach Absicht ordnen, Blockade ordnen. Staatsgründung – Auslöser abwägen (Fehlvorstellung: Teilung war 1945 geplant). Grundgesetz – zwei Schaubilder lesen, Lehren zuordnen (Fehlvorstellung: gleiche Macht des Präsidenten).
 Umfang: in – 1945–1949, West und SBZ gleichwertig, Flucht nur als Alltag der Familie (sachlich); out – Leben in BRD/DDR (#527), Kalter Krieg weltweit (#525), Holocaust (#523). Quellenwortlaute nur kurz und sicher (Truman, Marshall, Churchill, Grundgesetz); sonst Nacherzählung, gekennzeichnet. Ungeprüft: Internetzugang eingeschränkt, Fakten aus Fachwissen.
 
+Prüfung: zwei Prüfer (Lernende, Fach) liefen vor dem PR. Behoben: Anführungszeichen-Fehler, Zonen-Genauigkeit (Saarland, Trizone), Spruchkammern nur US-Zone, Ost-Sicht ergänzt (eigene Währung SBZ), Übungsverräter teils. Offen: Zitate stehen aus dem Gedächtnis, Wortlaute bei Bilder-Session bestellt (texte.yaml); einige Übungen bleiben leicht lösbar; keine sowjetische Quelle.
 ## Explore
 
 <!--
@@ -180,10 +181,10 @@ Engagement: zonen – Aufgabe zuerst (Welche Stadt lag wo?), Karte · entnazifiz
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
 - [x] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [x] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
-- [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
 
@@ -195,7 +196,7 @@ Engagement: zonen – Aufgabe zuerst (Welche Stadt lag wo?), Karte · entnazifiz
 
 ### Tasks
 
-- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+- [x] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
 - [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
