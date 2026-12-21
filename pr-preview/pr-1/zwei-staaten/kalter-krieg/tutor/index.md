@@ -53,13 +53,9 @@ Im Krieg kämpften die USA, Großbritannien und die Sowjetunion gemeinsam gegen 
 
 ### Zwei Reden des Westens
 
-> Ich glaube, es muss die Politik der Vereinigten Staaten sein, freie Völker zu unterstützen, die sich einer versuchten Unterwerfung durch bewaffnete Minderheiten oder durch Druck von außen widersetzen.
->
-> – Harry S. Truman, Rede vor dem Kongress, 12. März 1947, 1947
+**Darstellung** (Nacherzählung, kein Wortlaut): Am 12. März 1947 sagte Präsident Truman vor dem Kongress sinngemäß, die USA sollten freie Völker unterstützen, die sich gegen Unterwerfung durch bewaffnete Minderheiten oder durch Druck von außen wehren.
 
-> Unsere Politik richtet sich nicht gegen ein Land oder eine Lehre, sondern gegen Hunger, Armut, Verzweiflung und Chaos.
->
-> – George C. Marshall, Rede an der Harvard-Universität, 5. Juni 1947, 1947
+**Darstellung** (Nacherzählung, kein Wortlaut): Am 5. Juni 1947 sagte Außenminister Marshall in Harvard sinngemäß, die Politik der USA richte sich nicht gegen ein Land oder eine Lehre, sondern gegen Hunger, Armut, Verzweiflung und Chaos.
 
 Quellenkärtchen zu beiden Reden:
 - Frage | Truman | Marshall
@@ -100,9 +96,9 @@ Bild: Auf dem Rollfeld des Flughafens Tempelhof stehen mehrere Transportflugzeug
   - ✓ Er wollte die Zustimmung für Hilfe an bedrohte Länder gewinnen. – Es ging um Griechenland und die Türkei.
   - ✗ Er wollte Verhandlungen mit Stalin über einen Frieden anbieten. – Die Rede bot keine Verhandlungen an.
   - ✗ Er wollte den Abzug der US-Truppen aus Europa ankündigen. – Die USA blieben in Europa engagiert.
-  - ✗ Er wollte die Teilung Deutschlands in zwei Staaten verlangen. – Von Deutschland ist in dem Satz keine Rede.
+  - ✗ Er wollte die Teilung Deutschlands in zwei Staaten verlangen. – Von Deutschland ist in der Rede keine Rede.
 - Lösung: Er wollte die Zustimmung für Hilfe an bedrohte Länder gewinnen.
-- Erklärung: Der Satz stützt „freie Völker“ gegen „bewaffnete Minderheiten“ und Druck von außen. Gemeint war vor allem die Sowjetunion.
+- Erklärung: Die Rede stützt freie Völker gegen bewaffnete Minderheiten und Druck von außen. Gemeint war vor allem die Sowjetunion.
 - Link: [../?via=tutor#kk-absicht](../?via=tutor#kk-absicht)
 
 ### Aufgabe kk-reihenfolge

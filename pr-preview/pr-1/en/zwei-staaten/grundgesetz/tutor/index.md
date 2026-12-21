@@ -62,9 +62,7 @@ The Parliamentary Council called its text the **Basic Law** (Grundgesetz), not a
 
 - **Constructive vote of no confidence**: The Bundestag can withdraw confidence from a chancellor only by electing a new chancellor by majority.
 
-> Human dignity is inviolable. Respecting and protecting it is the duty of all state authority.
->
-> – Grundgesetz für die Bundesrepublik Deutschland, Article 1, paragraph 1, 1949
+**Account** (retelling, not the exact words): Article 1 of the Basic Law puts human dignity first: it is inviolable, and all state authority must respect and protect it.
 
 Source card for Article 1:
 - Question | Answer
@@ -93,7 +91,7 @@ Source card for Article 1:
 
 **Remember: Link to the present**
 
-The Basic Law applies today to the whole of Germany. Article 1 protects the dignity of every person. Article 3, paragraph 1, says: “All people are equal before the law.” Ask yourself: where do you meet this principle in your daily life?
+The Basic Law applies today to the whole of Germany. Article 1 protects the dignity of every person. Article 3, paragraph 1, says in essence that all people are equal before the law. Ask yourself: where do you meet this principle in your daily life?
 
 ### Exercise gg-lehren
 
@@ -108,11 +106,11 @@ The Basic Law applies today to the whole of Germany. Article 1 protects the dign
 - Task: How does a Chancellor take office under the Basic Law?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The Bundestag elects him and the Federal President appoints him. – The Bundestag decides, the President carries it out.
-  - ✗ The people elect him in an election of their own. – The people elect only the Bundestag.
-  - ✗ The Federal President chooses him at his own discretion. – That was how it was in Weimar, with a president who could appoint and dismiss the Chancellor.
-  - ✗ The Federal Constitutional Court appoints him. – The court only checks whether everyone keeps to the constitution.
-- Solution: The Bundestag elects him and the Federal President appoints him.
+  - ✓ The Bundestag elects him, the Federal President appoints him. – The Bundestag decides, the President carries it out.
+  - ✗ The people elect him in a direct election alongside the Bundestag election. – The people elect only the Bundestag.
+  - ✗ The Federal President picks him at his own discretion and appoints him. – That was how it worked in Weimar, with a powerful president.
+  - ✗ The Federal Constitutional Court proposes him to the Bundestag. – The court only checks whether everyone keeps to the constitution.
+- Solution: The Bundestag elects him, the Federal President appoints him.
 - Explanation: Power lies with the Bundestag, not with the Federal President. That is a lesson from Weimar.
 - Link: [../?via=tutor#gg-kanzler](../?via=tutor#gg-kanzler)
 
@@ -147,10 +145,10 @@ The Basic Law applies today to the whole of Germany. Article 1 protects the dign
 - Task: Which verdict fits the evidence and the dispute about blame for the division best?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The dispute of the victors set the course, and both sides pushed it forward. – It takes the views of West and East into account.
-  - ✗ The Soviet Union alone was to blame for the division. – That is the view of the West, not the whole picture.
-  - ✗ The West alone was to blame for the division. – That is the view of the East, not the whole picture.
-  - ✗ The division was an accident without causes. – The evidence shows clear causes.
-- Solution: The dispute of the victors set the course, and both sides pushed it forward.
+  - ✓ The dispute of the victors set the course, and both sides pushed it further. – It takes the views of West and East into account.
+  - ✗ The Soviet Union planned the division from the start and carried it out. – That is the view of the West, but no evidence shows an early plan.
+  - ✗ The western powers planned the division from the start and carried it out. – That is the view of the East, but no evidence shows an early plan.
+  - ✗ German politicians alone decided on the division in 1949. – The occupying powers set the framework.
+- Solution: The dispute of the victors set the course, and both sides pushed it further.
 - Explanation: A verdict weighs the evidence of both sides instead of condemning one side alone.
 - Link: [../?via=tutor#urteil-heute](../?via=tutor#urteil-heute)

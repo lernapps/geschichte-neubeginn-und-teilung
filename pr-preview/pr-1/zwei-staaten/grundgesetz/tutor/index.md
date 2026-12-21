@@ -62,9 +62,7 @@ Der Parlamentarische Rat nannte seinen Text **Grundgesetz**, nicht Verfassung, w
 
 - **Konstruktives Misstrauensvotum**: Der Bundestag kann einem Kanzler das Vertrauen nur entziehen, indem er mit Mehrheit einen neuen Kanzler wählt.
 
-> Die Würde des Menschen ist unantastbar. Sie zu achten und zu schützen ist Verpflichtung aller staatlichen Gewalt.
->
-> – Grundgesetz für die Bundesrepublik Deutschland, Artikel 1, Absatz 1, 1949
+**Darstellung** (Nacherzählung, kein Wortlaut): Artikel 1 des Grundgesetzes stellt die Würde des Menschen an den Anfang: Sie ist unantastbar, und alle staatliche Gewalt muss sie achten und schützen.
 
 Quellenkärtchen zu Artikel 1:
 - Frage | Antwort
@@ -93,7 +91,7 @@ Quellenkärtchen zu Artikel 1:
 
 **Merke: Gegenwartsbezug**
 
-Das Grundgesetz gilt heute für ganz Deutschland. Artikel 1 schützt die Würde jedes Menschen. Artikel 3 Absatz 1 sagt: „Alle Menschen sind vor dem Gesetz gleich.“ Frag dich: Wo begegnet dir dieser Grundsatz in deinem Alltag?
+Das Grundgesetz gilt heute für ganz Deutschland. Artikel 1 schützt die Würde jedes Menschen. Artikel 3 Absatz 1 sagt sinngemäß, dass alle Menschen vor dem Gesetz gleich sind. Frag dich: Wo begegnet dir dieser Grundsatz in deinem Alltag?
 
 ### Aufgabe gg-lehren
 
@@ -108,11 +106,11 @@ Das Grundgesetz gilt heute für ganz Deutschland. Artikel 1 schützt die Würde 
 - Aufgabe: Wie kommt im Grundgesetz ein Bundeskanzler ins Amt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Bundestag wählt ihn und der Bundespräsident ernennt ihn. – Der Bundestag entscheidet, der Präsident vollzieht.
-  - ✗ Das Volk wählt ihn in einer eigenen Wahl. – Das Volk wählt nur den Bundestag.
-  - ✗ Der Bundespräsident wählt ihn nach eigenem Ermessen. – So war es in Weimar, mit einem Präsidenten, der den Kanzler ernennen und entlassen konnte.
-  - ✗ Das Bundesverfassungsgericht bestimmt ihn. – Das Gericht prüft nur, ob sich alle an die Verfassung halten.
-- Lösung: Der Bundestag wählt ihn und der Bundespräsident ernennt ihn.
+  - ✓ Der Bundestag wählt ihn, der Bundespräsident ernennt ihn. – Der Bundestag entscheidet, der Präsident vollzieht.
+  - ✗ Das Volk wählt ihn in einer Direktwahl neben der Bundestagswahl. – Das Volk wählt nur den Bundestag.
+  - ✗ Der Bundespräsident sucht ihn nach eigenem Ermessen aus und ernennt ihn. – So lief es in Weimar, mit einem mächtigen Präsidenten.
+  - ✗ Das Bundesverfassungsgericht schlägt ihn dem Bundestag vor. – Das Gericht prüft nur, ob sich alle an die Verfassung halten.
+- Lösung: Der Bundestag wählt ihn, der Bundespräsident ernennt ihn.
 - Erklärung: Die Macht liegt beim Bundestag, nicht beim Bundespräsidenten. Das ist eine Lehre aus Weimar.
 - Link: [../?via=tutor#gg-kanzler](../?via=tutor#gg-kanzler)
 
@@ -147,10 +145,10 @@ Das Grundgesetz gilt heute für ganz Deutschland. Artikel 1 schützt die Würde 
 - Aufgabe: Welches Urteil passt am besten zu den Belegen und zum Streit um die Schuld an der Teilung?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Streit der Sieger legte den Weg fest, beide Seiten trieben ihn voran. – Es berücksichtigt die Sichten von West und Ost.
-  - ✗ Allein die Sowjetunion trug die Schuld an der Teilung. – Das ist die Sicht des Westens, nicht das ganze Bild.
-  - ✗ Allein der Westen trug die Schuld an der Teilung. – Das ist die Sicht des Ostens, nicht das ganze Bild.
-  - ✗ Die Teilung war ein Zufall ohne Ursachen. – Die Belege zeigen klare Ursachen.
-- Lösung: Der Streit der Sieger legte den Weg fest, beide Seiten trieben ihn voran.
+  - ✓ Der Streit der Sieger legte den Weg fest, beide Seiten trieben ihn weiter voran. – Es berücksichtigt die Sichten von West und Ost.
+  - ✗ Die Sowjetunion plante die Teilung von Beginn an und setzte sie durch. – Das ist die Sicht des Westens, aber kein Beleg zeigt einen frühen Plan.
+  - ✗ Die Westmächte planten die Teilung von Beginn an und setzten sie durch. – Das ist die Sicht des Ostens, aber kein Beleg zeigt einen frühen Plan.
+  - ✗ Die deutschen Politiker entschieden 1949 allein über die Teilung. – Die Besatzungsmächte gaben den Rahmen vor.
+- Lösung: Der Streit der Sieger legte den Weg fest, beide Seiten trieben ihn weiter voran.
 - Erklärung: Ein Urteil wägt die Belege beider Seiten ab, statt eine Seite allein zu verurteilen.
 - Link: [../?via=tutor#urteil-heute](../?via=tutor#urteil-heute)

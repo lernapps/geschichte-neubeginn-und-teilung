@@ -125,13 +125,13 @@ Picture: Photo of a wooden frame with many paper cards stuck behind glass: table
 
 ### Exercise urteil-urteil
 
-- Task: Which verdict on the “zero hour” do the pieces of evidence support best?
+- Task: Which verdict on the zero hour do the pieces of evidence support best?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Rule changed, but people and hardships partly stayed the same. – This takes break and continuity into account.
-  - ✗ On 8 May 1945 everything began completely anew, with no link to what came before. – That overlooks the continuities.
-  - ✗ Nothing changed, because Germans and buildings stayed the same. – That overlooks the break in state authority.
-  - ✗ Only in the Soviet zone was there a real new start. – There too many people stayed in office.
-- Solution: Rule changed, but people and hardships partly stayed the same.
+  - ✓ State authority changed, but many people and hardships stayed the same. – This takes break and continuity into account.
+  - ✗ The victorious powers removed all traces of National Socialism at once. – Denazification took years and stayed patchy.
+  - ✗ In the West there was a new beginning, in the East only continuation. – In the East too many people stayed in office.
+  - ✗ Until 1949 almost nothing changed in daily life except the government. – Zones, currency reform and flight changed daily life greatly.
+- Solution: State authority changed, but many people and hardships stayed the same.
 - Explanation: A reasoned verdict names evidence for both sides. This answers the key question of the chapter.
 - Link: [../?via=tutor#urteil-urteil](../?via=tutor#urteil-urteil)

@@ -125,13 +125,13 @@ Bild: Foto eines Holzrahmens, hinter Glas viele aufgeklebte Papierkarten: Tabell
 
 ### Aufgabe urteil-urteil
 
-- Aufgabe: Welches Urteil über die „Stunde Null“ lassen die Belege am besten zu?
+- Aufgabe: Welches Urteil über die Stunde Null lassen die Belege am besten zu?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Herrschaft wechselte, doch Menschen und Nöte blieben zum Teil dieselben. – Das berücksichtigt Bruch und Kontinuität.
-  - ✗ Am 8. Mai 1945 begann alles völlig neu, ohne Verbindung zum Vorher. – Das übersieht die Kontinuitäten.
-  - ✗ Es änderte sich nichts, weil Deutsche und Gebäude dieselben blieben. – Das übersieht den Bruch der Staatsgewalt.
-  - ✗ Nur in der sowjetischen Zone gab es einen echten Neuanfang. – Auch dort blieben viele Menschen im Amt.
-- Lösung: Die Herrschaft wechselte, doch Menschen und Nöte blieben zum Teil dieselben.
+  - ✓ Die Staatsgewalt wechselte, doch viele Menschen und Nöte blieben dieselben. – Das berücksichtigt Bruch und Kontinuität.
+  - ✗ Die Siegermächte beseitigten alle Spuren des Nationalsozialismus sofort. – Die Entnazifizierung dauerte Jahre und blieb lückenhaft.
+  - ✗ Im Westen gab es einen Neubeginn, im Osten nur Fortsetzung. – Auch im Osten blieben viele Menschen im Amt.
+  - ✗ Bis 1949 änderte sich im Alltag außer der Regierung fast nichts. – Zonen, Währungsreform und Flucht veränderten den Alltag stark.
+- Lösung: Die Staatsgewalt wechselte, doch viele Menschen und Nöte blieben dieselben.
 - Erklärung: Ein begründetes Urteil nennt Belege für beide Seiten. Damit beantwortest du die Leitfrage des Kapitels.
 - Link: [../?via=tutor#urteil-urteil](../?via=tutor#urteil-urteil)

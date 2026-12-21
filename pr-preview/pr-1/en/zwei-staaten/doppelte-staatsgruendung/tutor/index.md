@@ -83,9 +83,9 @@ Picture: A worn banknote of five Deutschmark, series 1948, in brown and green. O
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ The three western zones, without the Saar and West Berlin – The western zones joined together.
-  - ✗ Only the American and British zones – These formed the Bizone in 1947; the French joined in 1948 and 1949.
-  - ✗ The American and Soviet zones – The Soviet zone became the GDR.
-  - ✗ All four zones together – That would have meant a joint solution.
+  - ✗ The American and British zones alone – These formed the Bizone in 1947; the French joined in 1948 and 1949.
+  - ✗ The British and French zones together with Berlin – The American zone belonged to it, all of Berlin did not.
+  - ✗ All four zones, including the Soviet zone – The Soviet zone became the GDR.
 - Solution: The three western zones, without the Saar and West Berlin
 - Explanation: The Federal Republic came from three zones in the West, the GDR from the Soviet zone.
 - Link: [../?via=tutor#staat-zonen](../?via=tutor#staat-zonen)
@@ -102,8 +102,13 @@ Picture: A worn banknote of five Deutschmark, series 1948, in brown and green. O
 
 ### Exercise staat-provisorium
 
-- Task: The founders of the Federal Republic wanted to see the new state as a final division of Germany.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: They saw it as a provisional arrangement until Germany was united again. That is why the constitution was called the “Basic Law”.
+- Task: Which statements about the founding of the Federal Republic are correct?
+- Answer format: choose all right answers
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ The western powers asked the minister-presidents of the states to prepare a constitution. – These were the Frankfurt Documents.
+  - ✓ The founders saw the new state as provisional until unity. – That is why the text was called Basic Law.
+  - ✗ The people voted on the Basic Law in a referendum in 1949. – The state parliaments agreed, not the people.
+  - ✗ Delegates from all four occupation zones sat in the Parliamentary Council. – It consisted of delegates from the western states.
+- Solution: The western powers asked the minister-presidents of the states to prepare a constitution.; The founders saw the new state as provisional until unity.
+- Explanation: According to its founders the state was to be provisional until Germany was united.
 - Link: [../?via=tutor#staat-provisorium](../?via=tutor#staat-provisorium)

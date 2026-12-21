@@ -53,13 +53,9 @@ During the war the USA, Great Britain and the Soviet Union fought Hitler togethe
 
 ### Two speeches of the West
 
-> I believe that it must be the policy of the United States to support free peoples who are resisting attempted subjugation by armed minorities or by outside pressures.
->
-> – Harry S. Truman, Address to Congress, 12 March 1947, 1947
+**Account** (retelling, not the exact words): On 12 March 1947 President Truman told Congress in essence that the USA should support free peoples resisting subjugation by armed minorities or by outside pressure.
 
-> Our policy is directed not against any country or doctrine but against hunger, poverty, desperation and chaos.
->
-> – George C. Marshall, Speech at Harvard University, 5 June 1947, 1947
+**Account** (retelling, not the exact words): On 5 June 1947 Secretary of State Marshall said at Harvard in essence that US policy was directed not against any country or doctrine but against hunger, poverty, desperation and chaos.
 
 Source card for both speeches:
 - Question | Truman | Marshall
@@ -100,9 +96,9 @@ Picture: Several transport aircraft stand on the apron of Tempelhof airport, tru
   - ✓ He wanted to win approval for aid to threatened countries. – It was about Greece and Turkey.
   - ✗ He wanted to offer Stalin negotiations about peace. – The speech offered no negotiations.
   - ✗ He wanted to announce the withdrawal of US troops from Europe. – The USA stayed engaged in Europe.
-  - ✗ He wanted to demand the division of Germany into two states. – The sentence does not mention Germany.
+  - ✗ He wanted to demand the division of Germany into two states. – The speech does not mention Germany.
 - Solution: He wanted to win approval for aid to threatened countries.
-- Explanation: The sentence backs “free peoples” against “armed minorities” and outside pressure. The Soviet Union was mainly meant.
+- Explanation: The speech backs free peoples against armed minorities and outside pressure. The Soviet Union was mainly meant.
 - Link: [../?via=tutor#kk-absicht](../?via=tutor#kk-absicht)
 
 ### Exercise kk-reihenfolge

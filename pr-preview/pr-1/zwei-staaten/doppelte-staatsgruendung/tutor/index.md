@@ -82,11 +82,11 @@ Bild: Eine abgegriffene Banknote Fünf Deutsche Mark, Serie 1948, in Braun und G
 - Aufgabe: Welche Besatzungszonen bildeten zusammen die Bundesrepublik Deutschland?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die drei Westzonen, ohne das Saarland und West-Berlin – Die Westzonen schlossen sich zusammen.
-  - ✗ Nur die amerikanische und die britische Zone – Diese bildeten 1947 die Bizone, die Franzosen kamen 1948 und 1949 dazu.
-  - ✗ Die amerikanische und die sowjetische Zone – Die sowjetische Zone wurde zur DDR.
-  - ✗ Alle vier Zonen zusammen – Das hätte eine gemeinsame Lösung bedeutet.
-- Lösung: Die drei Westzonen, ohne das Saarland und West-Berlin
+  - ✓ Die drei Westzonen, ohne Saarland und West-Berlin – Die Westzonen schlossen sich zusammen.
+  - ✗ Die amerikanische und die britische Zone allein – Diese bildeten 1947 die Bizone, die Franzosen kamen 1948 und 1949 dazu.
+  - ✗ Die britische und die französische Zone zusammen mit Berlin – Die amerikanische Zone gehörte dazu, ganz Berlin nicht.
+  - ✗ Alle vier Zonen, mit der sowjetischen Zone – Aus der sowjetischen Zone wurde die DDR.
+- Lösung: Die drei Westzonen, ohne Saarland und West-Berlin
 - Erklärung: Aus drei Zonen im Westen wurde die Bundesrepublik, aus der sowjetischen Zone die DDR.
 - Link: [../?via=tutor#staat-zonen](../?via=tutor#staat-zonen)
 
@@ -102,8 +102,13 @@ Bild: Eine abgegriffene Banknote Fünf Deutsche Mark, Serie 1948, in Braun und G
 
 ### Aufgabe staat-provisorium
 
-- Aufgabe: Die Gründer der Bundesrepublik wollten den neuen Staat als endgültige Teilung Deutschlands verstehen.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Sie sahen ihn als Provisorium, bis Deutschland wieder vereint wäre. Deshalb hieß die Verfassung „Grundgesetz“.
+- Aufgabe: Welche Aussagen über die Gründung der Bundesrepublik stimmen?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Die Westmächte baten die Ministerpräsidenten der Länder, eine Verfassung vorzubereiten. – Das waren die Frankfurter Dokumente.
+  - ✓ Die Gründer sahen den neuen Staat als Provisorium bis zur Einheit. – Darum hieß der Text Grundgesetz.
+  - ✗ Das Volk stimmte 1949 in einer Volksabstimmung über das Grundgesetz ab. – Die Landtage der Länder stimmten zu, nicht das Volk.
+  - ✗ Im Parlamentarischen Rat saßen Abgeordnete aus allen vier Besatzungszonen. – Er bestand aus Abgeordneten der Westländer.
+- Lösung: Die Westmächte baten die Ministerpräsidenten der Länder, eine Verfassung vorzubereiten.; Die Gründer sahen den neuen Staat als Provisorium bis zur Einheit.
+- Erklärung: Der Staat sollte nach dem Willen seiner Gründer vorläufig sein, bis Deutschland vereint wäre.
 - Link: [../?via=tutor#staat-provisorium](../?via=tutor#staat-provisorium)
