@@ -32,21 +32,21 @@ blocks:
             - { name: { de: "Währungsreform", en: "Currency reform" }, jahr: 1948 }
             - { name: { de: "Zwei Staaten", en: "Two states" }, jahr: 1949 }
           texte:
-            massstab: { de: '''"Maßstab: große Zeitleiste"''', en: '''"Scale: large timeline"''' }
-            kaestchen: { de: '''"Ein Kästchen ist ein Jahr."''', en: '''"One box is one year."''' }
+            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: large timeline" }
+            kaestchen: { de: "Ein Kästchen ist ein Jahr.", en: "One box is one year." }
             satz:
               de: "Große Zeitleiste von der Urgeschichte bis heute. Hervorgehoben sind die Jahre 1945 bis 1949 am Ende der Neuzeit. Davor liegen die Weimarer Republik 1919 und das Kriegsende 1945."
               en: "Large timeline from prehistory to today. The years 1945 to 1949 near the end of modern times are highlighted. Before them lie the Weimar Republic in 1919 and the end of the war in 1945."
-            ur: { de: '''"Ur­ge­schich­te"''', en: '''"Pre­his­tory"''' }
-            antike: { de: '''"Antike"''', en: '''"Ancient times"''' }
-            mittelalter: { de: '''"Mittel­alter"''', en: '''"Middle Ages"''' }
-            neuzeit: { de: '''"Neuzeit"''', en: '''"Modern times"''' }
-            schrift: { de: '''"ca. 3000 v. Chr."''', en: '''"about 3000 BC"''' }
-            christi: { de: '''"Christi Geburt"''', en: '''"Birth of Christ"''' }
-            heute: { de: '''"heute"''', en: '''"today"''' }
-            vChr: { de: '''"v. Chr."''', en: '''"BC"''' }
-            ereignisse: { de: '''"Eingetragen:"''', en: '''"Marked:"''' }
-            davor: { de: '''"Davor schon eingetragen:"''', en: '''"Already marked before:"''' }
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
         nojs:
           de: "Große Zeitleiste mit den Jahren 1945 bis 1949. Eingetragen sind die Potsdamer Konferenz 1945, die Währungsreform 1948 und die Gründung zweier Staaten 1949."
           en: "Large timeline with the years 1945 to 1949. Marked are the Potsdam Conference in 1945, the currency reform in 1948 and the founding of two states in 1949."
@@ -63,7 +63,7 @@ blocks:
           start: zonen
           staende:
             - id: mai-1945
-              name: { de: '''"Mai 1945"''', en: '''"May 1945"''' }
+              name: { de: "Mai 1945", en: "May 1945" }
               gebiete: [reich]
               orte: [berlin, hamburg, koeln, frankfurt, dresden, muenchen, breslau, koenigsberg]
               satz:
@@ -71,7 +71,7 @@ blocks:
                 en: "May 1945: the German Reich within its borders of 1937, without Austria. Foreign armies stand all over the country. Many cities are destroyed."
               ausschnitt: { west: 5.5, ost: 23.5, sued: 47.0, nord: 55.6 }
             - id: zonen
-              name: { de: '''"Sommer 1945"''', en: '''"Summer 1945"''' }
+              name: { de: "Sommer 1945", en: "Summer 1945" }
               gebiete: [amerikanisch, britisch, franzoesisch, sowjetisch, ostgebiete]
               orte: [berlin, hamburg, koeln, frankfurt, freiburg, dresden, breslau, koenigsberg]
               satz:
@@ -79,17 +79,17 @@ blocks:
                 en: "Summer 1945: four occupation zones. The areas east of the Oder and Neisse are under Polish and Soviet administration. Berlin lies in the middle of the Soviet zone and is divided into four sectors."
               ausschnitt: { west: 5.5, ost: 23.5, sued: 47.0, nord: 55.6 }
           texte:
-            staende: { de: '''"Stand der Karte"''', en: '''"Stage of the map"''' }
-            gebiete: { de: '''"Gebiete:"''', en: '''"Areas:"''' }
-            orte: { de: '''"Orte:"''', en: '''"Places:"''' }
-            neu: { de: '''"neu"''', en: '''"new"''' }
-            neuLegende: { de: '''"Neu:"''', en: '''"New:"''' }
+            staende: { de: "Stand der Karte", en: "Stage of the map" }
+            gebiete: { de: "Gebiete:", en: "Areas:" }
+            orte: { de: "Orte:", en: "Places:" }
+            neu: { de: "neu", en: "new" }
+            neuLegende: { de: "Neu:", en: "New:" }
             schmal:
               {
-                de: '''"Die Kürzel stehen in der Karte, die Namen in der Liste."''',
-                en: '''"The letters are in the map, the names in the list."''',
+                de: "Die Kürzel stehen in der Karte, die Namen in der Liste.",
+                en: "The letters are in the map, the names in the list.",
               }
-            karte: { de: '''"Karte von Deutschland 1945."''', en: '''"Map of Germany in 1945."''' }
+            karte: { de: "Karte von Deutschland 1945.", en: "Map of Germany in 1945." }
         nojs:
           de: "Karte von Deutschland 1945. Im Mai gehört das ganze Land zum Deutschen Reich. Im Sommer teilen es die Siegermächte in eine amerikanische (Süden), britische (Nordwesten), französische (Südwesten) und sowjetische Zone (Osten). Östlich von Oder und Neiße verwalten Polen und die Sowjetunion die früheren deutschen Gebiete."
           en: "Map of Germany in 1945. In May the whole country belongs to the German Reich. In summer the victorious powers divide it into an American (south), British (north-west), French (south-west) and Soviet zone (east). East of the Oder and Neisse, Poland and the Soviet Union administer the former German areas."
@@ -137,32 +137,32 @@ blocks:
           - { de: "Antwort", en: "Answer" }
         rowHeaders: true
         rows:
-          - - { de: '''"Was?"''', en: '''"What?"''' }
+          - - { de: "Was?", en: "What?" }
             - {
-                de: '''"Das Abschlussprotokoll der Konferenz von Potsdam"''',
-                en: '''"The final protocol of the Potsdam Conference"''',
+                de: "Das Abschlussprotokoll der Konferenz von Potsdam",
+                en: "The final protocol of the Potsdam Conference",
               }
-          - - { de: '''"Wer?"''', en: '''"Who?"''' }
+          - - { de: "Wer?", en: "Who?" }
             - {
-                de: '''"Die Regierungschefs der USA, der Sowjetunion und Großbritanniens"''',
-                en: '''"The heads of government of the USA, the Soviet Union and Great Britain"''',
+                de: "Die Regierungschefs der USA, der Sowjetunion und Großbritanniens",
+                en: "The heads of government of the USA, the Soviet Union and Great Britain",
               }
-          - - { de: '''"Wann?"''', en: '''"When?"''' }
-            - { de: '''"2. August 1945"''', en: '''"2 August 1945"''' }
-          - - { de: '''"Für wen?"''', en: '''"For whom?"''' }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "2. August 1945", en: "2 August 1945" }
+          - - { de: "Für wen?", en: "For whom?" }
             - {
-                de: '''"Für die Besatzungsbehörden und die Regierungen der Sieger"''',
-                en: '''"For the occupation authorities and the governments of the victors"''',
+                de: "Für die Besatzungsbehörden und die Regierungen der Sieger",
+                en: "For the occupation authorities and the governments of the victors",
               }
-          - - { de: '''"Warum?"''', en: '''"Why?"''' }
+          - - { de: "Warum?", en: "Why?" }
             - {
-                de: '''"Die Sieger wollten festlegen, wie sie Deutschland gemeinsam verwalten"''',
-                en: '''"The victors wanted to set out how to administer Germany together"''',
+                de: "Die Sieger wollten festlegen, wie sie Deutschland gemeinsam verwalten",
+                en: "The victors wanted to set out how to administer Germany together",
               }
-          - - { de: '''"Überrest oder Tradition?"''', en: '''"Remnant or tradition?"''' }
+          - - { de: "Überrest oder Tradition?", en: "Remnant or tradition?" }
             - {
-                de: '''"Überrest: ein Dokument aus der Zeit selbst (hier in eigenen Worten wiedergegeben)"''',
-                en: '''"Remnant: a document from the time itself (here retold in our own words)"''',
+                de: "Überrest: ein Dokument aus der Zeit selbst (hier in eigenen Worten wiedergegeben)",
+                en: "Remnant: a document from the time itself (here retold in our own words)",
               }
       - type: note
         title: { de: "Merke", en: "Note" }
@@ -270,11 +270,7 @@ blocks:
                 en: "Only a peace treaty was to fix the final border.",
               }
             correct: true
-            info:
-              {
-                de: '''"Genau, die Sieger schoben die Frage auf."''',
-                en: '''"Right, the victors put the question off."''',
-              }
+            info: { de: "Genau, die Sieger schoben die Frage auf.", en: "Right, the victors put the question off." }
           - text:
               {
                 de: "Polen musste die Gebiete nach einigen Jahren an Deutschland zurückgeben.",

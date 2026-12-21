@@ -28,22 +28,19 @@ blocks:
           - { de: "Antwort", en: "Answer" }
         rowHeaders: true
         rows:
+          - - { de: "Waren Sie Mitglied der NSDAP? Seit wann?", en: "Were you a member of the Nazi Party? Since when?" }
+            - { de: "Ja, seit 1937", en: "Yes, since 1937" }
+          - - { de: "Gehörten Sie der SA oder der SS an?", en: "Did you belong to the SA or the SS?" }
+            - { de: "Nein", en: "No" }
+          - - { de: "Hatten Sie ein Amt in der Partei?", en: "Did you hold an office in the party?" }
+            - { de: "Nein", en: "No" }
           - - {
-                de: '''"Waren Sie Mitglied der NSDAP? Seit wann?"''',
-                en: '''"Were you a member of the Nazi Party? Since when?"''',
+                de: "Waren Sie im Nationalsozialistischen Lehrerbund?",
+                en: "Were you in the National Socialist Teachers'' League?",
               }
-            - { de: '''"Ja, seit 1937"''', en: '''"Yes, since 1937"''' }
-          - - { de: '''"Gehörten Sie der SA oder der SS an?"''', en: '''"Did you belong to the SA or the SS?"''' }
-            - { de: '''"Nein"''', en: '''"No"''' }
-          - - { de: '''"Hatten Sie ein Amt in der Partei?"''', en: '''"Did you hold an office in the party?"''' }
-            - { de: '''"Nein"''', en: '''"No"''' }
-          - - {
-                de: '''"Waren Sie im Nationalsozialistischen Lehrerbund?"''',
-                en: '''"Were you in the National Socialist Teachers'''' League?"''',
-              }
-            - { de: '''"Ja, seit 1934"''', en: '''"Yes, since 1934"''' }
-          - - { de: '''"Wurden Sie nach 1933 befördert?"''', en: '''"Were you promoted after 1933?"''' }
-            - { de: '''"Ja, 1939 zum Oberstudienrat"''', en: '''"Yes, in 1939 to senior teacher"''' }
+            - { de: "Ja, seit 1934", en: "Yes, since 1934" }
+          - - { de: "Wurden Sie nach 1933 befördert?", en: "Were you promoted after 1933?" }
+            - { de: "Ja, 1939 zum Oberstudienrat", en: "Yes, in 1939 to senior teacher" }
       - type: text
         text:
           de: "Das Original kannst du dir ansehen, aber hier ist es nicht abgebildet, weil kein frei nutzbarer Scan vorliegt: [Fragebogen zur Entnazifizierung 1946 (German History in Documents and Images)](https://germanhistorydocs.org/de/die-besatzungszeit-und-die-entstehung-zweier-staaten-1945-1961/fragebogen-zur-entnazifizierung-1946)."
