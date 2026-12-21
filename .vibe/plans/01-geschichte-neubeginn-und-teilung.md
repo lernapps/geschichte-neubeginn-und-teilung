@@ -162,15 +162,16 @@ Engagement: zonen – Aufgabe zuerst (Welche Stadt lag wo?), Karte · entnazifiz
       skill `lernapps-explainer` names for this app's content.
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite stunde-null/zonen: G-01, G-02 (Trümmer, vier Zonen), Quellenkärtchen, Übungen; Komponenten aus vorgaben kopieren
+- [x] Musterseite stunde-null/zonen: G-01, G-02 (Trümmer, vier Zonen), Quellenkärtchen, Übungen; Komponenten aus vorgaben kopieren
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] (skipped: Prüfung durch die zwei Prüfer-Sessions vor dem PR (Lernende, Fach)) Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] (skipped: Prüfung durch die zwei Prüfer-Sessions vor dem PR (Lernende, Fach)) Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-- [ ] Wiederholung stunde-null/recap (Kriegsende, Flucht und Vertreibung)
-- [ ] Seite stunde-null/entnazifizierung mit Fragebogen als Quelle
-- [ ] Seite stunde-null/alltag mit Familie Brandt und Urteil Stunde Null?
+      Creator: Orchestrator: melden, nicht warten; weiterbauen
+- [x] Wiederholung stunde-null/recap (Kriegsende, Flucht und Vertreibung)
+- [x] Seite stunde-null/entnazifizierung mit Fragebogen als Quelle
+- [x] Seite stunde-null/alltag mit Familie Brandt und Urteil Stunde Null?
 - [ ] Wiederholung zwei-staaten/recap (Weimarer Verfassung)
 - [ ] Seite zwei-staaten/kalter-krieg mit Zitaten und Blockade
 - [ ] Seite zwei-staaten/doppelte-staatsgruendung mit Karte, die sich teilt

@@ -1,0 +1,282 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Leben in den Trümmern
+  en: Life in the ruins
+description:
+  de: Wie die Menschen nach 1945 lebten, und ob man von einer „Stunde Null“ sprechen kann.
+  en: How people lived after 1945, and whether one can speak of a “zero hour”.
+competencies: [nachkriegsalltag]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein Brief aus dem Winter
+      en: A letter from winter
+    blocks:
+      - type: text
+        text:
+          de: |
+            Winter 1946/47 in Frankfurt am Main. **Lotte Brandt** (13) schreibt an ihren Vater, der noch in Kriegsgefangenschaft ist. Familie und Brief sind **erfunden**. Sie stützen sich auf Berichte der Zeit über Hunger, Kälte und Wohnungsnot. Auf dieser Seite kannst du den Alltag nach 1945 beschreiben. Am Ende urteilst du über die Leitfrage des Kapitels.
+          en: |
+            Winter 1946/47 in Frankfurt am Main. **Lotte Brandt** (13) writes to her father, who is still a prisoner of war. The family and the letter are **invented**. They rest on reports of the time about hunger, cold and housing shortage. On this page you can describe everyday life after 1945. At the end you judge the key question of the chapter.
+      - type: quote
+        text:
+          de: |
+            Lieber Vater, wir wohnen noch in der Wohnung, aber nur in zwei Zimmern. Im dritten wohnen Frau Sommer und ihr Sohn Paul. Sie sind aus Breslau gekommen. Es ist so kalt, dass das Wasser im Eimer friert. Mutter hat Opas Uhr gegen Kartoffeln getauscht. Auf unseren Karten gibt es viel zu wenig. Komm bald heim. Deine Lotte
+          en: |
+            Dear Father, we still live in the flat, but only in two rooms. In the third live Mrs Sommer and her son Paul. They came from Breslau. It is so cold that the water in the bucket freezes. Mother swapped Grandfather's watch for potatoes. There is far too little on our cards. Come home soon. Your Lotte
+        origin:
+          author: { de: "Lotte Brandt (erfundene Figur)", en: "Lotte Brandt (invented character)" }
+          work: { de: "erfundener Brief", en: "invented letter" }
+          year: 1947
+        source: { de: "eigener Text nach Berichten der Zeit", en: "own text based on reports of the time" }
+        licence: CC-BY-4.0
+      - type: multiple-choice
+        id: alltag-brief
+        text:
+          de: Lotte schreibt einen Brief aus dem Winter 1946/47. Welche Zustände der Nachkriegszeit kommen in ihrem Brief vor?
+          en: Lotte writes a letter from the winter of 1946/47. Which conditions of the post-war period appear in her letter?
+        material:
+          - type: text
+            text:
+              de: "Aus dem Brief: „Im dritten wohnen Frau Sommer und ihr Sohn Paul. Sie sind aus Breslau gekommen. Es ist so kalt, dass das Wasser im Eimer friert. Mutter hat Opas Uhr gegen Kartoffeln getauscht.“"
+              en: "From the letter: “In the third live Mrs Sommer and her son Paul. They came from Breslau. It is so cold that the water in the bucket freezes. Mother swapped Grandfather's watch for potatoes.”"
+        options:
+          - text:
+              {
+                de: "Wohnungsnot und Einquartierung von Flüchtlingen",
+                en: "Housing shortage and billeting of refugees",
+              }
+            correct: true
+            info: { de: "Eine fremde Familie lebt im dritten Zimmer.", en: "A strange family lives in the third room." }
+          - text: { de: "Mangel an Heizmaterial", en: "Shortage of fuel" }
+            correct: true
+            info:
+              {
+                de: "Wasser, das im Eimer friert, zeigt eine kalte Wohnung.",
+                en: "Water freezing in a bucket shows a cold flat.",
+              }
+          - text: { de: "Tauschhandel gegen Lebensmittel", en: "Barter for food" }
+            correct: true
+            info: { de: "Eine Uhr wird gegen Kartoffeln getauscht.", en: "A watch is swapped for potatoes." }
+          - text: { de: "Die Zahlung von Reparationen", en: "The payment of reparations" }
+            correct: false
+            info: { de: "Davon steht nichts im Brief.", en: "The letter says nothing about that." }
+        explanation:
+          de: Der Brief zeigt drei Sorgen, die viele Familien teilten.
+          en: The letter shows three worries that many families shared.
+  - type: section
+    id: erklaerung
+    title:
+      de: Hunger, Kälte, Wohnungsnot
+      en: Hunger, cold, housing shortage
+    blocks:
+      - type: text
+        text:
+          de: |
+            In vielen Städten waren 1945 große Teile der Wohnungen zerstört. Dazu kamen Millionen Flüchtlinge und Vertriebene. Die Behörden wiesen ihnen Zimmer in fremden Wohnungen zu. Eine solche **Einquartierung** war oft eng und führte zu Streit.
+
+            Lebensmittel gab es nur auf **Lebensmittelkarten**. Sie gaben für jede Person eine festgelegte Menge. In vielen Städten waren das 1946 und 1947 oft nur 1.000 bis 1.500 Kalorien am Tag, weniger, als ein Erwachsener braucht. Fabriken und Bahnen lagen in Trümmern. Im Osten fehlte der Acker der verlorenen Ostgebiete, und es gab mehr Menschen zu ernähren. Wer konnte, fuhr aufs Land und tauschte dort Besitz gegen Essen. Auf dem **Schwarzmarkt** wurde verbotener Handel getrieben. Eine Zigarette galt dort fast wie Geld. Der Winter 1946/47 war außergewöhnlich kalt, Kohle fehlte.
+
+            Die Familie Brandt kommt durch. Konrad wird als Mitläufer eingestuft und unterrichtet ab 1947 wieder.
+          en: |
+            In many cities large parts of the housing were destroyed in 1945. In addition came millions of refugees and expellees. The authorities assigned them rooms in other people's flats. Such **billeting** was often cramped and led to quarrels.
+
+            Food came only on **ration cards**. They gave each person a fixed amount. In many cities in 1946 and 1947 this was often only 1,000 to 1,500 calories a day, less than an adult needs. Factories and railways lay in ruins. In the east the farmland of the lost eastern areas was missing, and there were more people to feed. Those who could went to the countryside and swapped belongings for food. On the **black market** forbidden trade went on. A cigarette counted almost like money there. The winter of 1946/47 was exceptionally cold, and coal was missing.
+
+            The Brandt family gets through. Konrad is classified as a fellow traveller and teaches again from 1947.
+      - type: definition
+        term: { de: "Schwarzmarkt", en: "Black market" }
+        explanation:
+          de: Verbotener Handel, bei dem Waren gegen Tauschgüter oder zu hohen Preisen den Besitzer wechseln.
+          en: Forbidden trade in which goods change hands for barter items or at high prices.
+  - type: section
+    id: uebung
+    title: { de: "Übung", en: "Practice" }
+    blocks:
+      - type: matching
+        id: alltag-begriffe
+        text:
+          de: Ordne jedem Begriff aus dem Alltag nach 1945 die passende Erklärung zu.
+          en: Match each term of everyday life after 1945 to the right explanation.
+        pairs:
+          - {
+              left: { de: "Lebensmittelkarte", en: "Ration card" },
+              right: { de: "Berechtigt zu einer festgelegten Menge Essen", en: "Entitles to a fixed amount of food" },
+            }
+          - {
+              left: { de: "Schwarzmarkt", en: "Black market" },
+              right: { de: "Verbotener Handel mit Tauschware", en: "Forbidden trade with barter goods" },
+            }
+          - {
+              left: { de: "Einquartierung", en: "Billeting" },
+              right:
+                {
+                  de: "Zuweisung eines Zimmers in einer fremden Wohnung",
+                  en: "Assignment of a room in someone else's flat",
+                },
+            }
+          - {
+              left: { de: "Hamsterfahrt", en: "Foraging trip" },
+              right:
+                {
+                  de: "Fahrt aufs Land, um Besitz gegen Essen zu tauschen",
+                  en: "Trip to the countryside to swap belongings for food",
+                },
+            }
+        explanation:
+          de: Alle vier Wörter beschreiben, wie Menschen den Mangel bewältigten.
+          en: All four words describe how people coped with the shortage.
+      - type: single-choice
+        id: alltag-hunger
+        text:
+          de: Warum reichte das Essen in den ersten Nachkriegsjahren nicht?
+          en: Why was there not enough food in the first post-war years?
+        options:
+          - text:
+              {
+                de: "Zerstörte Verkehrswege, verlorene Äcker im Osten und mehr Menschen kamen zusammen.",
+                en: "Destroyed transport routes, lost fields in the east and more people came together.",
+              }
+            correct: true
+            info:
+              {
+                de: "Mehrere Folgen des Krieges wirkten gleichzeitig.",
+                en: "Several consequences of the war worked at the same time.",
+              }
+          - text:
+              {
+                de: "Die Besatzer nahmen den Menschen absichtlich alle Lebensmittel weg.",
+                en: "The occupiers deliberately took all food from the people.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Siegermächte brachten selbst Hilfsgüter ins Land.",
+                en: "The victorious powers themselves brought relief supplies into the country.",
+              }
+          - text:
+              {
+                de: "Die Bauern erzeugten freiwillig weniger, weil sie keine Lust mehr hatten.",
+                en: "Farmers produced less on purpose because they no longer felt like working.",
+              }
+            correct: false
+            info:
+              {
+                de: "Es fehlten Dünger, Maschinen und Arbeitskräfte.",
+                en: "Fertiliser, machines and workers were missing.",
+              }
+          - text:
+              {
+                de: "Die Rationen waren gesetzlich auf einen niedrigen Wert gesenkt worden.",
+                en: "The rations had been cut to a low level by law.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Rationen waren so klein, weil es zu wenig gab.",
+                en: "The rations were small because there was too little.",
+              }
+        explanation:
+          de: Der Hunger hatte viele Ursachen. Er war nicht Absicht eines Einzelnen.
+          en: The hunger had many causes. It was not the intention of any one person.
+  - type: section
+    id: urteil
+    title:
+      de: "Urteil: Stunde Null?"
+      en: "Verdict: zero hour?"
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: War 1945 wirklich eine „Stunde Null“?** Das Wort sagt: Alles beginnt neu, bei null. Prüfe an den Belegen des Kapitels, ob das stimmt.
+          en: |
+            **Key question: was 1945 really a “zero hour”?** The phrase says: everything begins anew, from zero. Test this against the evidence of the chapter.
+      - type: multiple-choice
+        id: urteil-belege
+        text:
+          de: Welche Belege des Kapitels sprechen dagegen, dass 1945 alles bei null begann?
+          en: Which pieces of evidence from the chapter speak against everything beginning from zero in 1945?
+        options:
+          - text:
+              {
+                de: "Viele Lehrer und Beamte arbeiteten nach der Einstufung als Mitläufer weiter.",
+                en: "Many teachers and officials went on working after being classified as fellow travellers.",
+              }
+            correct: true
+            info:
+              {
+                de: "Auch im Neuen waren Menschen aus der Zeit davor tätig.",
+                en: "People from the time before were also active in the new.",
+              }
+          - text:
+              {
+                de: "Hunger und Wohnungsnot waren Folgen des Krieges und dauerten an.",
+                en: "Hunger and housing shortage were consequences of the war and continued.",
+              }
+            correct: true
+            info:
+              {
+                de: "Die Not entstand nicht erst 1945 und endete nicht an einem Tag.",
+                en: "The hardship did not begin in 1945 and did not end on one day.",
+              }
+          - text:
+              {
+                de: "Vier Siegermächte regierten jetzt das Land.",
+                en: "Four victorious powers now governed the country.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das ist ein Bruch. Er spricht für einen Neubeginn.",
+                en: "That is a break. It speaks for a new beginning.",
+              }
+          - text:
+              {
+                de: "Die Wehrmacht hatte bedingungslos kapituliert.",
+                en: "The armed forces had surrendered unconditionally.",
+              }
+            correct: false
+            info: { de: "Auch das ist ein Bruch mit der Zeit davor.", en: "That too is a break with the time before." }
+        explanation:
+          de: Es gab Brüche und Kontinuitäten. Ein Urteil wägt beides ab.
+          en: There were breaks and continuities. A verdict weighs both.
+      - type: single-choice
+        id: urteil-urteil
+        text:
+          de: Welches Urteil über die „Stunde Null“ lassen die Belege am besten zu?
+          en: Which verdict on the “zero hour” do the pieces of evidence support best?
+        options:
+          - text:
+              {
+                de: "Die Herrschaft wechselte, doch Menschen und Nöte blieben zum Teil dieselben.",
+                en: "Rule changed, but people and hardships partly stayed the same.",
+              }
+            correct: true
+            info:
+              { de: "Das berücksichtigt Bruch und Kontinuität.", en: "This takes break and continuity into account." }
+          - text:
+              {
+                de: "Am 8. Mai 1945 begann alles völlig neu, ohne Verbindung zum Vorher.",
+                en: "On 8 May 1945 everything began completely anew, with no link to what came before.",
+              }
+            correct: false
+            info: { de: "Das übersieht die Kontinuitäten.", en: "That overlooks the continuities." }
+          - text:
+              {
+                de: "Es änderte sich nichts, weil Deutsche und Gebäude dieselben blieben.",
+                en: "Nothing changed, because Germans and buildings stayed the same.",
+              }
+            correct: false
+            info:
+              { de: "Das übersieht den Bruch der Staatsgewalt.", en: "That overlooks the break in state authority." }
+          - text:
+              {
+                de: "Nur in der sowjetischen Zone gab es einen echten Neuanfang.",
+                en: "Only in the Soviet zone was there a real new start.",
+              }
+            correct: false
+            info: { de: "Auch dort blieben viele Menschen im Amt.", en: "There too many people stayed in office." }
+        explanation:
+          de: Ein begründetes Urteil nennt Belege für beide Seiten. Damit beantwortest du die Leitfrage des Kapitels.
+          en: A reasoned verdict names evidence for both sides. This answers the key question of the chapter.
