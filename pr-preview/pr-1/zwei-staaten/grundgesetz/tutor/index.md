@@ -162,9 +162,9 @@ Frag dich: Wo begegnet dir dieser Grundsatz in deinem Alltag?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Die Sowjetunion plante die Teilung von Beginn an und setzte sie durch. – So sahen es die Westmächte. Aber kein Beleg im Kapitel zeigt einen frühen Plan.
-  - ✓ Die Siegermächte stritten, und West und Ost trieben die Teilung voran. – Richtig. Dieses Urteil berücksichtigt, was beide Seiten getan haben.
   - ✗ Die Westmächte planten die Teilung von Beginn an und setzten sie durch. – So sah es die Sowjetunion. Aber kein Beleg im Kapitel zeigt einen frühen Plan.
   - ✗ Die deutschen Politiker in West und Ost entschieden 1949 selbst darüber. – Die Deutschen waren beteiligt, aber den Rahmen setzten die Siegermächte.
+  - ✓ Die Siegermächte stritten, und West und Ost trieben die Teilung voran. – Richtig. Dieses Urteil berücksichtigt, was beide Seiten getan haben.
 - Lösung: Die Siegermächte stritten, und West und Ost trieben die Teilung voran.
 - Erklärung: Ein gutes Urteil prüft die Belege zu beiden Seiten. Es gibt nicht einer Seite allein die Schuld, wenn die Belege das nicht zeigen.
 - Link: [../?via=tutor#urteil-heute](../?via=tutor#urteil-heute)

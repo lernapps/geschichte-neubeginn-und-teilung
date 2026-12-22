@@ -129,8 +129,8 @@ Bild: Auf dem Rollfeld des Flughafens Tempelhof stehen mehrere Transportflugzeug
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Er wollte Verhandlungen mit Stalin über einen Frieden anbieten. – Truman bot in der Rede keine Verhandlungen an. Er wollte bedrohten Ländern helfen.
   - ✗ Er wollte den Abzug der US-Truppen aus Europa ankündigen. – Im Gegenteil: Die USA wollten sich in Europa stärker einsetzen.
-  - ✓ Er wollte die Zustimmung für Hilfe an bedrohte Länder gewinnen. – Richtig. Er brauchte das Ja des Kongresses, um Griechenland und der Türkei Geld zu geben.
   - ✗ Er wollte die Teilung Deutschlands in zwei Staaten verlangen. – Der Satz aus der Rede spricht von freien Völkern, nicht von zwei deutschen Staaten.
+  - ✓ Er wollte die Zustimmung für Hilfe an bedrohte Länder gewinnen. – Richtig. Er brauchte das Ja des Kongresses, um Griechenland und der Türkei Geld zu geben.
 - Lösung: Er wollte die Zustimmung für Hilfe an bedrohte Länder gewinnen.
 - Erklärung: Truman versprach freien Völkern Hilfe gegen bewaffnete Minderheiten und Druck von außen. Er meinte vor allem die Sowjetunion und die Kommunisten, nannte sie in diesem Satz aber nicht.
 - Link: [../?via=tutor#kk-absicht](../?via=tutor#kk-absicht)

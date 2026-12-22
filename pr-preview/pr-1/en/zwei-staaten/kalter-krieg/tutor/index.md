@@ -129,8 +129,8 @@ Picture: Several transport aircraft stand on the apron of Tempelhof airport, tru
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ He wanted to offer Stalin negotiations about peace. – Truman offered no negotiations in the speech. He wanted to help threatened countries.
   - ✗ He wanted to announce the withdrawal of US troops from Europe. – On the contrary: the USA wanted to do more in Europe.
-  - ✓ He wanted to win approval for aid to threatened countries. – Correct. He needed Congress to agree before he could give money to Greece and Turkey.
   - ✗ He wanted to demand the division of Germany into two states. – The sentence from the speech is about free peoples, not about two German states.
+  - ✓ He wanted to win approval for aid to threatened countries. – Correct. He needed Congress to agree before he could give money to Greece and Turkey.
 - Solution: He wanted to win approval for aid to threatened countries.
 - Explanation: Truman promised free peoples help against armed minorities and outside pressure. He mainly meant the Soviet Union and the communists, but did not name them in this sentence.
 - Link: [../?via=tutor#kk-absicht](../?via=tutor#kk-absicht)

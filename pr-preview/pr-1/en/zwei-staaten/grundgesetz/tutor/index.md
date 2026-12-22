@@ -162,9 +162,9 @@ Ask yourself: where do you meet this principle in your daily life?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ The Soviet Union planned the division from the start and carried it out. – That is how the western powers saw it. But no evidence in the chapter shows an early plan.
-  - ✓ The victorious powers quarrelled, and West and East pushed the division on. – Correct. This verdict takes into account what both sides did.
   - ✗ The western powers planned the division from the start and carried it out. – That is how the Soviet Union saw it. But no evidence in the chapter shows an early plan.
   - ✗ German politicians in West and East decided on it themselves in 1949. – The Germans took part, but the victorious powers set the framework.
+  - ✓ The victorious powers quarrelled, and West and East pushed the division on. – Correct. This verdict takes into account what both sides did.
 - Solution: The victorious powers quarrelled, and West and East pushed the division on.
 - Explanation: A good verdict tests the evidence on both sides. It does not blame one side alone if the evidence does not show that.
 - Link: [../?via=tutor#urteil-heute](../?via=tutor#urteil-heute)

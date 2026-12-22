@@ -128,10 +128,10 @@ Ein echter Fragebogen ist hier nicht abgebildet, weil es kein Bild gibt, das wir
 - Aufgabe: Ein ausgefüllter Fragebogen ist eine Quelle. Warum darf man nicht alles glauben, was darin steht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Wer ihn ausfüllte, hatte Grund, etwas zu verschweigen. – Von der Einstufung, also der Gruppe, hing ab, ob sie arbeiten durften.
   - ✗ Die Fragebögen wurden erst Jahrzehnte später geschrieben. – Sie entstanden 1945 und 1946, also in der Zeit selbst.
   - ✗ Die Amerikaner haben alle Antworten selbst eingetragen. – Die Menschen füllten die Bögen selbst aus.
   - ✗ In den Fragebögen standen nur erfundene Fragen. – Die Fragen stammten von der Militärregierung.
+  - ✓ Wer ihn ausfüllte, hatte Grund, etwas zu verschweigen. – Von der Einstufung, also der Gruppe, hing ab, ob sie arbeiten durften.
 - Lösung: Wer ihn ausfüllte, hatte Grund, etwas zu verschweigen.
 - Erklärung: Der Fragebogen zeigt, was jemand angab, aber nicht immer, was stimmte. Deshalb hörten die Spruchkammern auch Zeugen.
 - Link: [../?via=tutor#entnazi-quelle](../?via=tutor#entnazi-quelle)

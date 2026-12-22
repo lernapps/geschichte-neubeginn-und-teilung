@@ -128,10 +128,10 @@ A real questionnaire is not shown here because there is no picture of it that we
 - Task: A completed questionnaire is a source. Why should you not believe everything in it?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The people filling it in had a reason to hide things. – Their group decided whether they were allowed to work.
   - ✗ The questionnaires were written only decades later. – They were made in 1945 and 1946, that is in the time itself.
   - ✗ The Americans entered all the answers themselves. – People filled in the forms themselves.
   - ✗ The questionnaires contained only invented questions. – The questions came from the military government.
+  - ✓ The people filling it in had a reason to hide things. – Their group decided whether they were allowed to work.
 - Solution: The people filling it in had a reason to hide things.
 - Explanation: The questionnaire shows what someone stated, but not always what was true. That is why the tribunals also heard witnesses.
 - Link: [../?via=tutor#entnazi-quelle](../?via=tutor#entnazi-quelle)
