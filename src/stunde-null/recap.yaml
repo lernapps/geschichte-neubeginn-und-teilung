@@ -9,31 +9,31 @@ blocks:
       de: |
         Kannst du das schon?
 
-        **Kriegsende 1945:** Ich kann beschreiben, wie der Krieg in Europa mit der bedingungslosen Kapitulation am 8. Mai 1945 endete, und eine Bilanz des Krieges ziehen. Die Wehrmacht musste aufgeben, ohne etwas auszuhandeln. Viele Städte waren zerstört, Millionen Menschen tot, verwundet oder ohne Heimat. Mehr dazu in der App [Zweiter Weltkrieg](https://lernapps.net/geschichte-zweiter-weltkrieg/).
+        **Kriegsende 1945:** Ich kann beschreiben, wie der Krieg in Europa mit der bedingungslosen Kapitulation am 8. Mai 1945 endete, und eine Bilanz des Krieges ziehen. Bedingungslos heißt: Die Wehrmacht, das deutsche Militär, musste aufgeben, ohne etwas aushandeln zu können. Der Krieg hatte schlimme Folgen: Viele Städte waren zerstört, Millionen Menschen tot, verwundet oder ohne Heimat. Mehr dazu in der App [Zweiter Weltkrieg](https://lernapps.net/geschichte-zweiter-weltkrieg/).
 
-        **Flucht und Vertreibung:** Ich kann erklären, warum Millionen Deutsche am Ende des Krieges und danach fliehen mussten oder vertrieben wurden, und was das für sie bedeutete. Sie verloren Haus und Besitz und kamen oft mit wenig in Gebiete, die selbst zerstört waren. Die Forschung nennt etwa 12 bis 14 Millionen Betroffene.
+        **Flucht und Vertreibung:** Ich kann erklären, warum Millionen Deutsche am Ende des Krieges und danach fliehen mussten oder vertrieben wurden, und was das für sie bedeutete. Sie flohen vor der näher rückenden Front oder mussten gehen, weil die Staaten im Osten die Deutschen nicht mehr im Land haben wollten. Sie verloren Haus und Besitz und kamen oft mit wenig in Gebiete, die selbst zerstört waren. Die Forschung nennt etwa 12 bis 14 Millionen Betroffene.
       en: |
         Do you know this already?
 
-        **End of the war 1945:** I can describe how the war in Europe ended with the unconditional surrender on 8 May 1945 and take stock of the war. The German armed forces had to give up without negotiating anything. Many cities were destroyed, millions of people were dead, wounded or homeless. More in the app [World War II](https://lernapps.net/geschichte-zweiter-weltkrieg/).
+        **End of the war 1945:** I can describe how the war in Europe ended with the unconditional surrender on 8 May 1945 and take stock of the war. Unconditional means: the Wehrmacht, the German military, had to give up without being able to negotiate anything. The war had terrible results: many cities were destroyed, millions of people were dead, wounded or homeless. More in the app [World War II](https://lernapps.net/geschichte-zweiter-weltkrieg/).
 
-        **Flight and expulsion:** I can explain why millions of Germans had to flee or were expelled at the end of the war and afterwards, and what that meant for them. They lost their homes and belongings and often arrived with little in regions that were themselves destroyed. Research gives about 12 to 14 million affected people.
+        **Flight and expulsion:** I can explain why millions of Germans had to flee or were expelled at the end of the war and afterwards, and what that meant for them. They fled as the front came closer, or had to leave because the states in the east no longer wanted Germans in their country. They lost their homes and belongings and often arrived with little in regions that were themselves destroyed. Research gives about 12 to 14 million affected people.
   - type: self-test
     question:
       de: Welche Aussage über den 8. Mai 1945 stimmt?
       en: Which statement about 8 May 1945 is correct?
     options:
       - text:
-          de: Die Wehrmacht kapitulierte bedingungslos.
-          en: The German armed forces surrendered unconditionally.
+          de: Die Wehrmacht gab ohne Bedingungen auf.
+          en: The German military gave up unconditionally.
         correct: true
         info:
-          de: Es gab keine Verhandlung über Bedingungen.
-          en: There was no negotiation of terms.
+          de: Ja, die Siegermächte verhandelten mit ihr über nichts.
+          en: Yes, the victorious powers did not negotiate anything with it.
       - text:
-          de: Deutschland und die Alliierten schlossen einen Friedensvertrag.
-          en: Germany and the Allies signed a peace treaty.
+          de: Deutschland und die Siegermächte schlossen Frieden.
+          en: Germany and the victorious powers made a peace treaty.
         correct: false
         info:
-          de: Einen Friedensvertrag gab es nicht.
-          en: There was no peace treaty.
+          de: Nein, einen Friedensvertrag gab es 1945 nicht.
+          en: No, there was no peace treaty in 1945.

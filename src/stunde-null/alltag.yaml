@@ -3,8 +3,8 @@ title:
   de: Leben in den Trümmern
   en: Life in the ruins
 description:
-  de: Wie die Menschen nach 1945 lebten, und ob man von einer „Stunde Null“ sprechen kann.
-  en: How people lived after 1945, and whether one can speak of a “zero hour”.
+  de: Wie die Menschen nach 1945 lebten und ob 1945 eine „Stunde Null“ war.
+  en: How people lived after 1945 and whether 1945 was a “zero hour”.
 competencies: [nachkriegsalltag]
 blocks:
   - type: section
@@ -16,9 +16,17 @@ blocks:
       - type: text
         text:
           de: |
-            Winter 1946/47 in Frankfurt am Main. **Lotte Brandt** (13) schreibt an ihren Vater, der noch in Kriegsgefangenschaft ist. Familie und Brief sind **erfunden**. Sie stützen sich auf Berichte der Zeit über Hunger, Kälte und Wohnungsnot. Auf dieser Seite kannst du den Alltag nach 1945 beschreiben. Am Ende urteilst du über die Leitfrage des Kapitels.
+            Winter 1946/47 in Frankfurt am Main. **Lotte Brandt** (13) schreibt an ihren Vater. Er ist noch in Kriegsgefangenschaft: Weil er Soldat war, halten ihn die Siegermächte fest.
+
+            Die Familie und der Brief sind **erfunden**. Was Lotte über Hunger, Kälte und Wohnungsnot schreibt, stützt sich aber auf Berichte aus der Zeit.
+
+            Auf dieser Seite lernst du, den Alltag nach 1945 zu beschreiben. Am Ende beantwortest du die Leitfrage des Kapitels.
           en: |
-            Winter 1946/47 in Frankfurt am Main. **Lotte Brandt** (13) writes to her father, who is still a prisoner of war. The family and the letter are **invented**. They rest on reports of the time about hunger, cold and housing shortage. On this page you can describe everyday life after 1945. At the end you judge the key question of the chapter.
+            Winter 1946/47 in Frankfurt am Main. **Lotte Brandt** (13) writes to her father. He is still a prisoner of war: the victorious powers are holding him because he was a soldier.
+
+            The family and the letter are **invented**. But what Lotte writes about hunger, cold and lack of housing is based on reports from the time.
+
+            On this page you learn to describe everyday life after 1945. At the end you answer the key question of the chapter.
       - type: quote
         text:
           de: |
@@ -37,45 +45,49 @@ blocks:
           de: "Schwarzweißfoto: Die Fassade eines großen, ausgebrannten Gebäudes mit eingestürzten Dachteilen, davor ein Schuttberg, auf der Straße ein Pferdefuhrwerk und ein Geländewagen."
           en: "Black-and-white photo: the facade of a large burnt-out building with collapsed roof parts, a pile of rubble in front, a horse cart and an off-road vehicle on the street."
         caption:
-          de: "Trümmer einer Schule in Berlin, Juli 1945 (Foto eines US-Soldaten, Darstellung der Zerstörung, kein Frankfurter Motiv). Es zeigt, in was für Städten die Menschen lebten."
-          en: "Ruins of a school in Berlin, July 1945 (photo by a US soldier, showing the destruction, not a Frankfurt scene). It shows the kind of cities people lived in."
+          de: "Eine zerstörte Schule in Berlin, Juli 1945. Ein US-Soldat hat das Foto gemacht. Es zeigt nicht Frankfurt, aber in solchen Trümmern lebten die Menschen in vielen Städten."
+          en: "A destroyed school in Berlin, July 1945. A US soldier took the photo. It does not show Frankfurt, but people in many cities lived among ruins like these."
         source: https://www.trumanlibrary.gov/photograph-records/2017-1085
         author: "Richard Beckman, Harry S. Truman Library"
         licence: gemeinfrei
       - type: multiple-choice
         id: alltag-brief
         text:
-          de: Lotte schreibt einen Brief aus dem Winter 1946/47. Welche Zustände der Nachkriegszeit kommen in ihrem Brief vor?
-          en: Lotte writes a letter from the winter of 1946/47. Which conditions of the post-war period appear in her letter?
+          de: Welche Sorgen der Nachkriegszeit kommen in Lottes Brief aus dem Winter 1946/47 vor?
+          en: Which worries of the post-war years appear in Lotte's letter from the winter of 1946/47?
         material:
           - type: text
             text:
               de: "Aus dem Brief: „Im dritten wohnen Frau Sommer und ihr Sohn Paul. Sie sind aus Breslau gekommen. Es ist so kalt, dass das Wasser im Eimer friert. Mutter hat Opas Uhr gegen Kartoffeln getauscht.“"
               en: "From the letter: “In the third live Mrs Sommer and her son Paul. They came from Breslau. It is so cold that the water in the bucket freezes. Mother swapped Grandfather's watch for potatoes.”"
         options:
-          - text:
-              {
-                de: "Wohnungsnot und Einquartierung von Flüchtlingen",
-                en: "Housing shortage and billeting of refugees",
-              }
-            correct: true
-            info: { de: "Eine fremde Familie lebt im dritten Zimmer.", en: "A strange family lives in the third room." }
-          - text: { de: "Mangel an Heizmaterial", en: "Shortage of fuel" }
+          - text: { de: "Zu wenig Wohnraum für alle", en: "Too little housing for all" }
             correct: true
             info:
               {
-                de: "Wasser, das im Eimer friert, zeigt eine kalte Wohnung.",
-                en: "Water freezing in a bucket shows a cold flat.",
+                de: "Im dritten Zimmer wohnen Frau Sommer und Paul, die aus Breslau kommen.",
+                en: "Mrs Sommer and Paul, who came from Breslau, live in the third room.",
               }
-          - text: { de: "Tauschhandel gegen Lebensmittel", en: "Barter for food" }
+          - text: { de: "Zu wenig Brennstoff im Haus", en: "Too little fuel to heat" }
             correct: true
-            info: { de: "Eine Uhr wird gegen Kartoffeln getauscht.", en: "A watch is swapped for potatoes." }
-          - text: { de: "Die Zahlung von Reparationen", en: "The payment of reparations" }
+            info:
+              {
+                de: "Das Wasser friert im Eimer, weil die Wohnung so kalt ist.",
+                en: "The water freezes in the bucket because the flat is so cold.",
+              }
+          - text: { de: "Tauschen, um Essen zu haben", en: "Swapping to get food" }
+            correct: true
+            info:
+              {
+                de: "Die Mutter gibt die Uhr her, weil Kartoffeln gerade mehr wert sind.",
+                en: "Mother gives up the watch because potatoes matter more just now.",
+              }
+          - text: { de: "Das Bezahlen von Reparationen", en: "The payment of reparations" }
             correct: false
             info: { de: "Davon steht nichts im Brief.", en: "The letter says nothing about that." }
         explanation:
-          de: Der Brief zeigt drei Sorgen, die viele Familien teilten.
-          en: The letter shows three worries that many families shared.
+          de: Viele Familien hatten dieselben drei Sorgen wie Lotte, nämlich Wohnen, Heizen und Essen.
+          en: "Many families had the same three worries as Lotte: housing, heating and food."
   - type: section
     id: erklaerung
     title:
@@ -85,33 +97,53 @@ blocks:
       - type: text
         text:
           de: |
-            In vielen Städten waren 1945 große Teile der Wohnungen zerstört. Dazu kamen Millionen Flüchtlinge und Vertriebene. Die Behörden wiesen ihnen Zimmer in fremden Wohnungen zu. Eine solche **Einquartierung** war oft eng und führte zu Streit.
+            **Zerstörte Wohnungen.** 1945 waren in vielen Städten große Teile der Wohnungen zerstört. Gleichzeitig kamen Millionen Flüchtlinge und Vertriebene an. Sie hatten ihre Heimat verloren und brauchten ein Dach über dem Kopf.
 
-            Lebensmittel gab es nur auf **Lebensmittelkarten**. Sie gaben für jede Person eine festgelegte Menge. In vielen Städten waren das 1946 und 1947 oft nur 1.000 bis 1.500 Kalorien am Tag, weniger, als ein Erwachsener braucht. Fabriken und Bahnen lagen in Trümmern. Deutschland fehlten die Äcker der verlorenen Ostgebiete, und es gab mehr Menschen zu ernähren. Wer konnte, machte eine **Hamsterfahrt**: Er fuhr aufs Land und tauschte dort Besitz gegen Essen. Auf dem **Schwarzmarkt** wurde verbotener Handel getrieben. Eine Zigarette galt dort fast wie Geld. Der Winter 1946/47 war außergewöhnlich kalt, Kohle fehlte.
+            **Einquartierung.** Deshalb wiesen die Behörden ihnen Zimmer in fremden Wohnungen zu. Das nennt man **Einquartierung**. Wer dort schon wohnte, musste zusammenrücken. Weil es eng war, gab es oft Streit.
 
-            Die Familie Brandt kommt durch. Konrad, Lottes Großvater, wird als „Mitläufer“ eingestuft, also als jemand, der nur mitgemacht hat. Ab 1947 unterrichtet er wieder.
+            **Lebensmittelkarten.** Essen war knapp. Damit jeder etwas bekam, gab es Lebensmittel nur auf **Lebensmittelkarten**. Sie erlaubten jeder Person eine feste Menge. 1946 und 1947 waren das in vielen Städten oft nur 1.000 bis 1.500 Kalorien am Tag. Ein Erwachsener braucht mehr.
+
+            **Warum das Essen fehlte.** Fabriken und Bahnen lagen in Trümmern. Deshalb konnte man wenig herstellen und wenig befördern. Von den Äckern östlich von Oder und Neiße kam kein Essen mehr, denn dort bestimmten jetzt Polen und die Sowjetunion. Zugleich mussten im übrigen Land mehr Menschen satt werden.
+
+            **Hamsterfahrten.** Weil die Karten nicht reichten, halfen sich die Menschen selbst. Wer konnte, fuhr aufs Land und tauschte bei Bauern Dinge gegen Essen. Das nannte man eine **Hamsterfahrt**. Die Bauern hatten Lebensmittel und bekamen dafür Sachen, die sie gebrauchen konnten.
+
+            **Schwarzmarkt.** Auf dem **Schwarzmarkt** handelten Menschen mit Waren, obwohl das verboten war. Sie taten es, weil sie anders nicht genug bekamen. Zigaretten galten dort fast wie Geld.
+
+            **Der kalte Winter.** Der Winter 1946/47 war außergewöhnlich kalt. Weil Kohle fehlte, konnten viele kaum heizen.
+
+            **Die Familie Brandt.** Die Brandts überstehen den Winter. Danach gibt es für Konrad, Lottes Großvater, eine gute Nachricht: Er wird als „Mitläufer“ eingestuft, also als jemand, der nur mitgemacht hat. Deshalb darf er ab 1947 wieder unterrichten.
           en: |
-            In many cities large parts of the housing were destroyed in 1945. In addition came millions of refugees and expellees. The authorities assigned them rooms in other people's flats. Such **billeting** was often cramped and led to quarrels.
+            **Destroyed homes.** In 1945 large parts of the housing in many cities were destroyed. At the same time millions of refugees and expellees arrived. They had lost their homes and needed a roof over their heads.
 
-            Food came only on **ration cards**. They gave each person a fixed amount. In many cities in 1946 and 1947 this was often only 1,000 to 1,500 calories a day, less than an adult needs. Factories and railways lay in ruins. Germany lacked the farmland of the lost eastern areas, and there were more people to feed. Those who could made a **foraging trip**: they went to the countryside and swapped belongings for food. On the **black market** forbidden trade went on. A cigarette counted almost like money there. The winter of 1946/47 was exceptionally cold, and coal was missing.
+            **Billeting.** So the authorities gave them rooms in other people's flats. This is called **billeting**. The people already living there had to move closer together. Because space was tight, there were often quarrels.
 
-            The Brandt family gets through. Konrad, Lotte's grandfather, is classified as a “follower”, someone who only went along. From 1947 he teaches again.
+            **Ration cards.** Food was scarce. So that everyone got something, food was only available on **ration cards**. They allowed each person a fixed amount. In 1946 and 1947 this was often only 1,000 to 1,500 calories a day in many cities. An adult needs more.
+
+            **Why food was missing.** Factories and railways lay in ruins. So little could be produced and little could be transported. No more food came from the farmland east of the Oder and Neisse, because Poland and the Soviet Union were now in charge there. At the same time more people in the rest of the country had to be fed.
+
+            **Foraging trips.** Because the cards were not enough, people helped themselves. Those who could went to the countryside and swapped things for food with farmers. This was called a **foraging trip**. The farmers had food and got things in return that they could use.
+
+            **Black market.** On the **black market** people traded goods although this was forbidden. They did it because they could not get enough in any other way. There cigarettes counted almost like money.
+
+            **The cold winter.** The winter of 1946/47 was exceptionally cold. Because there was no coal, many people could hardly heat their homes.
+
+            **The Brandt family.** The Brandts get through the winter. Then there is good news for Konrad, Lotte's grandfather: he is classed as a "follower", someone who only went along. So from 1947 he may teach again.
       - type: figure
         image: images/lebensmittelkarten-wien-1947.jpg
         alt:
           de: "Foto eines Holzrahmens, hinter Glas viele aufgeklebte Papierkarten: Tabellen für Lebensmittelaufrufe, eine Lebensmittelkarte für Erwachsene, eine orangefarbene Reichskleiderkarte."
           en: "Photo of a wooden frame with many paper cards stuck behind glass: tables for food calls, an adult ration card, an orange clothing card."
         caption:
-          de: "Lebensmittelkarten und Bezugskarten aus Wien, 1946 bis 1948. Es sind Karten aus Österreich, das ebenfalls besetzt war. Das Prinzip war in Deutschland gleich: Essen gab es nur gegen Karte."
-          en: "Ration cards and entitlement cards from Vienna, 1946 to 1948. These are cards from Austria, which was also occupied. The principle was the same in Germany: food only against a card."
+          de: "Lebensmittelkarten und andere Bezugskarten aus Wien, 1946 bis 1948. Auch Österreich war damals besetzt. Wie in Deutschland gab es Essen nur mit Karte."
+          en: "Ration cards and other entitlement cards from Vienna, 1946 to 1948. Austria was also occupied then. As in Germany, food was only available with a card."
         source: https://www.noemuseen.at/objekt-detail/catalog/201669/
         author: "Landesernährungsamt Wien; Foto: MuseumORTH / Niederösterreichische Museen"
         licence: CC0-1.0
       - type: definition
         term: { de: "Schwarzmarkt", en: "Black market" }
         explanation:
-          de: Verbotener Handel, bei dem Waren gegen Tauschgüter oder zu hohen Preisen den Besitzer wechseln.
-          en: Forbidden trade in which goods change hands for barter items or at high prices.
+          de: Verbotener Handel, bei dem man Waren tauscht oder sehr teuer verkauft.
+          en: Forbidden trade in which goods are swapped or sold at very high prices.
   - type: section
     id: uebung
     title: { de: "Übung", en: "Practice" }
@@ -119,41 +151,42 @@ blocks:
       - type: matching
         id: alltag-begriffe
         text:
-          de: Ordne jedem Begriff aus dem Alltag nach 1945 die passende Erklärung zu.
-          en: Match each term of everyday life after 1945 to the right explanation.
+          de: Was bedeuten die Wörter aus dem Alltag nach 1945? Ordne zu.
+          en: What do these words from everyday life after 1945 mean? Match them.
         pairs:
           - {
               left: { de: "Lebensmittelkarte", en: "Ration card" },
-              right: { de: "Berechtigt zu einer festgelegten Menge Essen", en: "Entitles to a fixed amount of food" },
+              right:
+                { de: "Erlaubt, eine feste Menge Essen zu bekommen", en: "Allows you to get a fixed amount of food" },
             }
           - {
               left: { de: "Schwarzmarkt", en: "Black market" },
-              right: { de: "Verbotener Handel mit Tauschware", en: "Forbidden trade with barter goods" },
+              right: { de: "Verbotener Handel, auch durch Tauschen", en: "Forbidden trade, also by swapping" },
             }
           - {
               left: { de: "Einquartierung", en: "Billeting" },
               right:
                 {
-                  de: "Zuweisung eines Zimmers in einer fremden Wohnung",
-                  en: "Assignment of a room in someone else's flat",
+                  de: "Die Behörde gibt jemandem ein Zimmer in fremder Wohnung",
+                  en: "The authorities give someone a room in another's flat",
                 },
             }
           - {
               left: { de: "Hamsterfahrt", en: "Foraging trip" },
               right:
                 {
-                  de: "Fahrt aufs Land, um Besitz gegen Essen zu tauschen",
-                  en: "Trip to the countryside to swap belongings for food",
+                  de: "Fahrt aufs Land, um Dinge gegen Essen zu tauschen",
+                  en: "Trip to the countryside to swap things for food",
                 },
             }
         explanation:
-          de: Alle vier Wörter beschreiben, wie Menschen den Mangel bewältigten.
-          en: All four words describe how people coped with the shortage.
+          de: Alle vier Wörter zeigen, wie die Menschen mit dem Mangel an Essen und Wohnungen zurechtkamen.
+          en: All four words show how people coped with the lack of food and housing.
       - type: number
         id: alltag-hunger
         text:
-          de: Ein Erwachsener braucht etwa 2.400 Kalorien am Tag. Auf den Karten stehen in einer Stadt 1.200 Kalorien. Wie viel Prozent seines Bedarfs deckt die Karte?
-          en: An adult needs about 2,400 calories a day. In one city the cards give 1,200 calories. What percentage of the need does the card cover?
+          de: Ein Erwachsener braucht etwa 2.400 Kalorien am Tag. In einer Stadt gibt es auf die Karte nur 1.200 Kalorien. Wie viel Prozent von dem, was er braucht, bekommt er?
+          en: An adult needs about 2,400 calories a day. In one city the card gives only 1,200 calories. What percentage of what they need does an adult get?
         answer: 50
         tolerance: 0
         unit: { de: "%", en: "%" }
@@ -161,12 +194,12 @@ blocks:
           - answer: 200
             message:
               {
-                de: "Du hast den Bedarf durch die Karte geteilt. Gefragt ist, welcher Teil des Bedarfs gedeckt ist.",
-                en: "You divided the need by the card. The question asks which part of the need is covered.",
+                de: "Du hast den Bedarf durch die Menge auf der Karte geteilt. Gefragt ist, welchen Teil des Bedarfs man bekommt.",
+                en: "You divided the need by the amount on the card. The question asks which part of the need you get.",
               }
         explanation:
-          de: Die Karte deckt die Hälfte. Die Lücke entstand aus mehreren Folgen des Krieges, nämlich zerstörte Verkehrswege, verlorene Äcker im Osten und mehr Menschen.
-          en: The card covers half. The gap arose from several consequences of the war, namely destroyed transport routes, lost fields in the east and more people.
+          de: "Er bekommt nur die Hälfte. Schuld waren mehrere Folgen des Krieges: Bahnen waren zerstört, Äcker im Osten fehlten, und mehr Menschen mussten satt werden."
+          en: "An adult gets only half. Several results of the war were to blame: railways were destroyed, fields in the east were missing, and more people had to be fed."
   - type: section
     id: urteil
     title:
@@ -176,36 +209,40 @@ blocks:
       - type: text
         text:
           de: |
-            **Leitfrage: War 1945 wirklich eine „Stunde Null“?** Das Wort sagt: Alles beginnt neu, bei null. Prüfe an den Belegen des Kapitels, ob das stimmt.
+            **Leitfrage: War 1945 wirklich eine „Stunde Null“?** Das Wort sagt: Alles beginnt neu, bei null.
+
+            Zwei Begriffe helfen dir beim Urteil. Ein **Bruch** heißt: Etwas ist plötzlich anders. **Kontinuität** heißt: Etwas geht weiter wie vorher. Prüfe mit den Belegen des Kapitels, was davon überwiegt.
           en: |
-            **Key question: was 1945 really a “zero hour”?** The phrase says: everything begins anew, from zero. Test this against the evidence of the chapter.
+            **Key question: was 1945 really a “zero hour”?** The phrase says: everything begins anew, from zero.
+
+            Two terms help you judge. A **break** means: something is suddenly different. **Continuity** means: something goes on as before. Use the evidence of the chapter to weigh them up.
       - type: multiple-choice
         id: urteil-belege
         text:
-          de: Welche Belege des Kapitels sprechen dagegen, dass 1945 alles bei null begann?
-          en: Which pieces of evidence from the chapter speak against everything beginning from zero in 1945?
+          de: Was aus diesem Kapitel spricht dagegen, dass 1945 alles bei null begann?
+          en: What in this chapter speaks against everything starting from zero in 1945?
         options:
           - text:
               {
-                de: "Viele Lehrer und Beamte arbeiteten nach der Einstufung als Mitläufer weiter.",
-                en: "Many teachers and officials went on working after being classified as followers.",
+                de: "Wer „Mitläufer“ war, durfte oft weiter arbeiten.",
+                en: "Those classed as “followers” often kept working.",
               }
             correct: true
             info:
               {
-                de: "Auch im Neuen waren Menschen aus der Zeit davor tätig.",
-                en: "People from the time before were also active in the new.",
+                de: "Menschen aus der Zeit vorher arbeiteten also auch danach, etwa als Lehrer.",
+                en: "So people from the time before went on working afterwards, for example as teachers.",
               }
           - text:
               {
-                de: "Hunger und Wohnungsnot waren Folgen des Krieges und dauerten an.",
-                en: "Hunger and housing shortage were consequences of the war and continued.",
+                de: "Hunger und Wohnungsnot hörten 1945 nicht auf.",
+                en: "Hunger and lack of housing did not end in 1945.",
               }
             correct: true
             info:
               {
-                de: "Die Not entstand nicht erst 1945 und endete nicht an einem Tag.",
-                en: "The hardship did not begin in 1945 and did not end on one day.",
+                de: "Die Not war eine Folge des Krieges und ging noch Jahre weiter.",
+                en: "The hardship came from the war and went on for years.",
               }
           - text:
               {
@@ -215,33 +252,36 @@ blocks:
             correct: false
             info:
               {
-                de: "Das ist ein Bruch. Er spricht für einen Neubeginn.",
-                en: "That is a break. It speaks for a new beginning.",
+                de: "Das ist ein Bruch: Er spricht für einen Neubeginn, nicht dagegen.",
+                en: "That is a break: it speaks for a new beginning, not against it.",
               }
           - text:
               {
-                de: "Die Wehrmacht hatte bedingungslos kapituliert.",
-                en: "The armed forces had surrendered unconditionally.",
+                de: "Die Wehrmacht hatte ohne Bedingungen aufgegeben.",
+                en: "The military had surrendered without conditions.",
               }
             correct: false
-            info: { de: "Auch das ist ein Bruch mit der Zeit davor.", en: "That too is a break with the time before." }
+            info: { de: "Auch das ist ein Bruch mit der Zeit vorher.", en: "That too is a break with the time before." }
         explanation:
-          de: Es gab Brüche und Kontinuitäten. Ein Urteil wägt beides ab.
-          en: There were breaks and continuities. A verdict weighs both.
+          de: 1945 gab es beides, Bruch und Kontinuität. Ein Urteil muss deshalb beides abwägen.
+          en: In 1945 there were both breaks and continuity. So a verdict has to weigh both.
       - type: single-choice
         id: urteil-urteil
         text:
-          de: "Welches Urteil über die Stunde Null lassen die Belege am besten zu?"
-          en: "Which verdict on the zero hour do the pieces of evidence support best?"
+          de: "Welches Urteil über die „Stunde Null“ passt am besten zu den Belegen?"
+          en: "Which verdict on the “zero hour” fits the evidence best?"
         options:
           - text:
               {
-                de: "Die Staatsgewalt wechselte, doch viele Menschen und Nöte blieben dieselben.",
-                en: "State authority changed, but many people and hardships stayed the same.",
+                de: "Die Regierung wechselte, doch viele Menschen und Nöte blieben.",
+                en: "The government changed, but many people and hardships remained.",
               }
             correct: true
             info:
-              { de: "Das berücksichtigt Bruch und Kontinuität.", en: "This takes break and continuity into account." }
+              {
+                de: "Ja, dieses Urteil berücksichtigt Bruch und Kontinuität.",
+                en: "Yes, this verdict takes both break and continuity into account.",
+              }
           - text:
               {
                 de: "Die Siegermächte beseitigten alle Spuren des Nationalsozialismus sofort.",
@@ -250,8 +290,8 @@ blocks:
             correct: false
             info:
               {
-                de: "Die Entnazifizierung dauerte Jahre und blieb lückenhaft.",
-                en: "Denazification took years and stayed patchy.",
+                de: "Nein, die Entnazifizierung dauerte Jahre und ließ viele unbehelligt.",
+                en: "No, denazification took years and left many people untouched.",
               }
           - text:
               {
@@ -261,8 +301,8 @@ blocks:
             correct: false
             info:
               {
-                de: "Auch im Osten blieben viele Menschen im Amt.",
-                en: "In the East too many people stayed in office.",
+                de: "Nein, auch im Osten fanden viele frühere Mitglieder der NSDAP einen Platz.",
+                en: "No, in the East too many former Nazi Party members found a place.",
               }
           - text:
               {
@@ -272,9 +312,50 @@ blocks:
             correct: false
             info:
               {
-                de: "Zonen, Währungsreform und Flucht veränderten den Alltag stark.",
-                en: "Zones, currency reform and flight changed daily life greatly.",
+                de: "Nein, die Zonen, die Flucht und die Einquartierung veränderten den Alltag stark.",
+                en: "No, the zones, the flight and billeting changed daily life greatly.",
               }
         explanation:
-          de: "Ein begründetes Urteil nennt Belege für beide Seiten. Damit beantwortest du die Leitfrage des Kapitels."
-          en: "A reasoned verdict names evidence for both sides. This answers the key question of the chapter."
+          de: "Ein gutes Urteil begründet sich mit Belegen für beide Seiten. So beantwortest du die Leitfrage."
+          en: "A good verdict gives evidence for both sides. That is how you answer the key question."
+      - type: open-task
+        id: urteil-schwarzmarkt
+        task:
+          de: |
+            Beschreibe in eigenen Worten, wie die Lage der Menschen in den Städten im Winter 1946/47 war und was die Menschen dazu brachte, auf Hamsterfahrten und auf dem Schwarzmarkt zu tauschen.
+
+            Was hätte sich von außen ändern müssen, damit die Menschen anders gehandelt hätten?
+          en: |
+            Describe in your own words what the situation of people in the cities was like in the winter of 1946/47 and what made them swap things on foraging trips and on the black market.
+
+            What would have had to change from outside for people to act differently?
+        points:
+          - text:
+              de: "Die Lage: zerstörte Wohnungen, Einquartierung, ein sehr kalter Winter ohne genug Kohle und zu wenig Essen."
+              en: "The situation: destroyed homes, billeting, a very cold winter without enough coal and too little food."
+            source: /stunde-null/alltag/#erklaerung
+          - text:
+              de: "Der Grund zu handeln: Die Lebensmittelkarten reichten nicht, um satt zu werden."
+              en: "The reason to act: the ration cards did not give enough to fill people up."
+            source: /stunde-null/alltag/#erklaerung
+          - text:
+              de: "Von außen: mehr Essen und Kohle, zum Beispiel durch wieder aufgebaute Bahnen und Fabriken."
+              en: "From outside: more food and coal, for example through rebuilt railways and factories."
+            source: /stunde-null/alltag/#erklaerung
+          - text:
+              de: "Ganze Sätze, die Gründe mit „weil“ oder „deshalb“ verbinden."
+              en: "Full sentences that link reasons with “because” or “so”."
+            kind: form
+        solution:
+          de: |
+            Im Winter 1946/47 war es außergewöhnlich kalt, und Kohle fehlte. Viele Wohnungen waren zerstört, deshalb lebten Familien eng zusammen. Auf die Lebensmittelkarten gab es oft weniger, als ein Erwachsener braucht.
+
+            Weil sie nicht verhungern wollten, tauschten die Menschen Dinge gegen Essen: auf Hamsterfahrten bei Bauern und auf dem Schwarzmarkt, obwohl der verboten war.
+
+            Anders hätten sie handeln können, wenn es genug Essen und Kohle gegeben hätte. Dafür hätten vor allem Bahnen und Fabriken wieder arbeiten müssen, oder es hätte Hilfe von außen kommen müssen. Dann hätten die Karten gereicht.
+          en: |
+            The winter of 1946/47 was exceptionally cold, and there was no coal. Many homes were destroyed, so families lived crowded together. The ration cards often gave less than an adult needs.
+
+            Because they did not want to starve, people swapped things for food: on foraging trips to farmers and on the black market, although that was forbidden.
+
+            They could have acted differently if there had been enough food and coal. For that, above all railways and factories would have had to work again, or help would have had to come from outside. Then the cards would have been enough.

@@ -3,22 +3,26 @@ title:
   de: Eine Karte, zwei Staaten
   en: One map, two states
 description:
-  de: Wie es 1949 zur Gründung der Bundesrepublik und der DDR kam, und wie West und Ost den Weg erklärten.
-  en: How the Federal Republic and the GDR were founded in 1949, and how West and East explained the road there.
+  de: Wie es 1949 zur Gründung der Bundesrepublik und der DDR kam und wie beide Seiten das erklärten.
+  en: How the Federal Republic and the GDR came to be founded in 1949, and how both sides explained it.
 competencies: [doppelte-staatsgruendung]
 blocks:
   - type: section
     id: einstieg
     title:
-      de: Die Karte teilt sich
-      en: The map divides
+      de: Aus vier Zonen werden zwei Staaten
+      en: Four zones become two states
     blocks:
       - type: text
         text:
           de: |
-            Auf dieser Seite findest du heraus, wie aus vier Zonen zwei Staaten wurden. Danach kannst du erklären, wie es 1949 zur doppelten Staatsgründung kam. Schalte die Karte durch und vergleiche die drei Stände.
+            Die westlichen Zonen und die sowjetische Zone entfernten sich immer weiter voneinander. Auf dieser Seite findest du heraus, wie daraus zwei Staaten wurden. Danach kannst du erklären, wie es 1949 zur Gründung von zwei deutschen Staaten kam.
+
+            Die Karte beantwortet die Frage: Welche Gebiete gehörten 1946, 1947 und 1949 zusammen? Schalte die drei Stände durch und vergleiche sie.
           en: |
-            On this page you find out how four zones became two states. After that you can explain how the double founding of states came about in 1949. Switch through the map and compare the three stages.
+            The western zones and the Soviet zone drifted further and further apart. On this page you find out how they became two states. After that you can explain how two German states came to be founded in 1949.
+
+            The map answers this question: which areas belonged together in 1946, 1947 and 1949? Switch through the three stages and compare them.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -32,24 +36,24 @@ blocks:
               gebiete: [amerikanisch, britisch, franzoesisch, sowjetisch, ostgebiete]
               orte: [berlin]
               satz:
-                de: "1946: vier Besatzungszonen. Berlin ist in vier Sektoren geteilt."
-                en: "1946: four occupation zones. Berlin is divided into four sectors."
+                de: "1946: Es gibt vier Besatzungszonen. Berlin ist in vier Teile geteilt, die man Sektoren nennt."
+                en: "1946: there are four occupation zones. Berlin is divided into four parts, called sectors."
               ausschnitt: { west: 5.5, ost: 23.5, sued: 47.0, nord: 55.6 }
             - id: bizone-1947
               name: { de: "1947", en: "1947" }
               gebiete: [bizone, franzoesisch, sowjetisch, ostgebiete]
               orte: [berlin]
               satz:
-                de: "1947: Die amerikanische und die britische Zone bilden die Bizone, ein gemeinsames Wirtschaftsgebiet."
-                en: "1947: the American and British zones form the Bizone, a joint economic area."
+                de: "1947: Die amerikanische und die britische Zone haben jetzt eine gemeinsame Wirtschaft. Dieses Gebiet heißt Bizone."
+                en: "1947: the American and British zones now have a joint economy. This area is called the Bizone."
               ausschnitt: { west: 5.5, ost: 23.5, sued: 47.0, nord: 55.6 }
             - id: staaten-1949
               name: { de: "1949", en: "1949" }
               gebiete: [bundesrepublik, ddr, ostgebiete]
               orte: [bonn, berlin]
               satz:
-                de: "1949: die Bundesrepublik Deutschland mit der vorläufigen Hauptstadt Bonn und die DDR mit Ost-Berlin als Hauptstadt. Die Gebiete östlich von Oder und Neiße gehören nicht dazu. Die Grenzen sind vereinfacht gezeichnet; Saarland und West-Berlin gehörten nicht zur Bundesrepublik."
-                en: "1949: the Federal Republic of Germany with Bonn as its provisional capital and the GDR with East Berlin as its capital. The areas east of the Oder and Neisse are not part of either. The borders are drawn in a simplified way; the Saar and West Berlin were not part of the Federal Republic."
+                de: "1949: die Bundesrepublik Deutschland mit der vorläufigen Hauptstadt Bonn und die DDR mit Ost-Berlin als Hauptstadt. Die Gebiete östlich von Oder und Neiße gehören nicht dazu. Für das Saarland und West-Berlin galten eigene Regeln, sie gehörten nicht zur Bundesrepublik. Die Grenzen sind vereinfacht gezeichnet."
+                en: "1949: the Federal Republic of Germany with Bonn as its provisional capital and the GDR with East Berlin as its capital. The areas east of the Oder and Neisse are not part of either. Special rules applied to the Saar and West Berlin, and they were not part of the Federal Republic. The borders are drawn in a simplified way."
               ausschnitt: { west: 5.5, ost: 23.5, sued: 47.0, nord: 55.6 }
           texte:
             staende: { de: "Stand der Karte", en: "Stage of the map" }
@@ -75,33 +79,45 @@ blocks:
       - type: text
         text:
           de: |
-            **Im Westen:** Am 1. Juli 1948 übergaben die Westmächte den Ministerpräsidenten der Länder die „Frankfurter Dokumente“. Sie baten die Deutschen, eine Verfassung für einen westdeutschen Staat vorzubereiten. Am 1. September 1948 trat der **Parlamentarische Rat** in Bonn zusammen. Am 23. Mai 1949 wurde das Grundgesetz verkündet und trat in Kraft, im August wählten die Menschen den ersten Bundestag. Konrad Adenauer wurde Kanzler. Die Gründer wollten den neuen Staat als **Provisorium** verstehen, bis Deutschland wieder vereint wäre.
+            **Die Lage.** Die Siegermächte konnten sich nicht einigen, wie ganz Deutschland regiert werden sollte. Die Westmächte wollten in ihren Zonen nicht länger warten: Die Wirtschaft sollte wachsen, und die Menschen dort sollten nicht in den Einfluss der Sowjetunion geraten.
 
-            **Im Osten:** Dort bereitete die SED mit einem Volkskongress eine Verfassung vor. Am 7. Oktober 1949 wurde die Deutsche Demokratische Republik gegründet. Ihre Führung sah sich als Antwort auf den westlichen Staat.
+            **Im Westen: der Auftrag.** Am 1. Juli 1948 baten die Westmächte die Ministerpräsidenten, eine Verfassung für einen Staat im Westen vorzubereiten. Das waren die Regierungschefs der Länder. So heißen die Teilgebiete innerhalb der Zonen. Diese Schreiben heißen „Frankfurter Dokumente“.
 
-            **Zwei Sichten:** Der Westen sagte: Die Sowjetunion hat durch Druck und Blockade eine gemeinsame Lösung verhindert. Der Osten sagte: Der Westen hat mit Währungsreform und Weststaat die Spaltung begonnen. Beide erhoben den Anspruch, für ganz Deutschland zu sprechen.
+            **Im Westen: die Sorge der Deutschen.** Viele deutsche Politiker wollten Freiheit, Demokratie und Wiederaufbau. Zugleich fürchteten sie, ein eigener Staat im Westen würde die Teilung festigen. Deshalb sollte er nur vorläufig sein, ein **Provisorium**, bis Deutschland wieder vereint wäre.
+
+            **Im Westen: der neue Staat.** Am 1. September 1948 trat in Bonn der **Parlamentarische Rat** zusammen. Er schrieb das Grundgesetz, das am 23. Mai 1949 verkündet wurde und in Kraft trat. Über den Text stimmten nicht die Menschen selbst ab, sondern die Parlamente der Länder, die Landtage. Im August wählten die Menschen den ersten Bundestag, ihr neues Parlament. Konrad Adenauer wurde Kanzler.
+
+            **Im Osten.** Dort bestimmte vor allem die SED, die Sozialistische Einheitspartei Deutschlands. Sie folgte der Sowjetunion und wollte einen sozialistischen Staat. Mit einer Versammlung, dem Volkskongress, bereitete sie eine Verfassung vor. Frei mitentscheiden konnten die Menschen dort nicht. Am 7. Oktober 1949 wurde die Deutsche Demokratische Republik (DDR) gegründet. Ihre Führung stellte sie als Antwort auf den Staat im Westen dar.
+
+            **Zwei Sichten.** Die Westmächte und die Regierung der Bundesrepublik sagten: Die Sowjetunion hat mit Druck und Blockade eine gemeinsame Lösung verhindert. Die Sowjetunion und die Führung der DDR sagten: Der Westen hat mit dem neuen Geld und dem eigenen Staat die Spaltung begonnen. Beide deutschen Staaten behaupteten, für ganz Deutschland zu sprechen.
           en: |
-            **In the West:** On 1 July 1948 the western powers handed the minister-presidents of the states the “Frankfurt Documents”. They asked the Germans to prepare a constitution for a West German state. On 1 September 1948 the **Parliamentary Council** met in Bonn. On 23 May 1949 the Basic Law came into force, and in August people elected the first Bundestag. Konrad Adenauer became chancellor. The founders wanted to see the new state as a **provisional arrangement** until Germany was united again.
+            **The situation.** The victorious powers could not agree on how the whole of Germany should be governed. The western powers did not want to wait any longer in their zones: the economy was to grow, and the people there were not to come under the influence of the Soviet Union.
 
-            **In the East:** There the SED prepared a constitution with a People's Congress. On 7 October 1949 the German Democratic Republic was founded. Its leadership saw itself as the answer to the western state.
+            **In the West: the task.** On 1 July 1948 the western powers asked the minister-presidents to prepare a constitution for a state in the West. These were the heads of government of the Länder, the regions within the zones. These papers are called the “Frankfurt Documents”.
 
-            **Two views:** The West said: the Soviet Union prevented a joint solution through pressure and blockade. The East said: the West began the division with the currency reform and a western state. Both claimed to speak for the whole of Germany.
+            **In the West: the worry of the Germans.** Many German politicians wanted freedom, democracy and reconstruction. At the same time they feared that a separate state in the West would cement the division. So it was to be only temporary, a **provisional arrangement**, until Germany was united again.
+
+            **In the West: the new state.** On 1 September 1948 the **Parliamentary Council** met in Bonn. It wrote the Basic Law, which was proclaimed and came into force on 23 May 1949. The people did not vote on the text themselves; the parliaments of the Länder, the Landtage, did. In August people elected the first Bundestag, their new parliament. Konrad Adenauer became chancellor.
+
+            **In the East.** There the SED, the Socialist Unity Party of Germany, was mainly in charge. It followed the Soviet Union and wanted a socialist state. With an assembly, the People's Congress, it prepared a constitution. The people there could not take part in the decision freely. On 7 October 1949 the German Democratic Republic (GDR) was founded. Its leadership presented it as the answer to the state in the West.
+
+            **Two views.** The western powers and the government of the Federal Republic said: the Soviet Union prevented a joint solution with pressure and blockade. The Soviet Union and the leadership of the GDR said: the West began the division with the new money and a state of its own. Both German states claimed to speak for the whole of Germany.
       - type: figure
         image: images/fuenf-deutsche-mark-1948.jpg
         alt:
           de: "Eine abgegriffene Banknote Fünf Deutsche Mark, Serie 1948, in Braun und Grün. Rechts sitzt eine Figur mit Zirkel auf einem Globus vor einem Schiff."
           en: "A worn banknote of five Deutschmark, series 1948, in brown and green. On the right a figure with a pair of compasses sits on a globe in front of a ship."
         caption:
-          de: "Fünf Deutsche Mark, Serie 1948. Die neue Währung der Westzonen galt ab 20. Juni 1948. Die Sowjetunion sah darin einen Schritt zur Spaltung. Erklärung des Streits: siehe Text."
-          en: "Five Deutschmark, series 1948. The new currency of the western zones applied from 20 June 1948. The Soviet Union saw it as a step towards division. Explanation of the dispute: see text."
+          de: "Fünf Deutsche Mark, Serie 1948. Diese neue Währung galt ab dem 20. Juni 1948 in den westlichen Zonen. Die Sowjetunion sah darin einen Schritt zur Spaltung."
+          en: "Five Deutschmark, series 1948. This new currency applied in the western zones from 20 June 1948. The Soviet Union saw it as a step towards division."
         source: https://ku-ni.de/record_kuniweb_1389195
         author: "Bank deutscher Länder; Foto: Stadtmuseum Einbeck, SME A 17175"
         licence: CC-BY-SA-4.0
       - type: definition
         term: { de: "Parlamentarischer Rat", en: "Parliamentary Council" }
         explanation:
-          de: Die Versammlung von 65 Abgeordneten der Länder, die 1948 und 1949 in Bonn das Grundgesetz schrieb.
-          en: The assembly of 65 delegates of the states that wrote the Basic Law in Bonn in 1948 and 1949.
+          de: Die Versammlung von 65 Abgeordneten aus den westlichen Ländern, die 1948 und 1949 in Bonn das Grundgesetz schrieb.
+          en: The assembly of 65 delegates from the western federal states that wrote the Basic Law in Bonn in 1948 and 1949.
   - type: section
     id: uebung
     title: { de: "Übung", en: "Practice" }
@@ -109,11 +125,11 @@ blocks:
       - type: ordering
         id: staat-reihenfolge
         text:
-          de: Bring die Schritte zur Gründung der beiden Staaten in die richtige Reihenfolge.
-          en: Put the steps towards the founding of the two states in the right order.
+          de: Wie entstanden die beiden Staaten? Bring die Schritte in die richtige Reihenfolge.
+          en: How did the two states come about? Put the steps in the right order.
         items:
           - {
-              de: "Die Westmächte übergeben die Frankfurter Dokumente",
+              de: "Die Westmächte überreichen die Frankfurter Dokumente",
               en: "The western powers hand over the Frankfurt Documents",
             }
           - { de: "Der Parlamentarische Rat tritt in Bonn zusammen", en: "The Parliamentary Council meets in Bonn" }
@@ -124,8 +140,8 @@ blocks:
             }
           - { de: "Die DDR wird gegründet", en: "The GDR is founded" }
         explanation:
-          de: Juli 1948, September 1948, Mai 1949, August 1949 und Oktober 1949.
-          en: July 1948, September 1948, May 1949, August 1949 and October 1949.
+          de: "Der Auftrag der Westmächte kam im Juli 1948, der Parlamentarische Rat im September 1948. Grundgesetz (Mai 1949) und Wahl (August 1949) folgten. Die DDR entstand im Oktober 1949, nach dem Staat im Westen."
+          en: "The task from the western powers came in July 1948, the Parliamentary Council in September 1948. The Basic Law (May 1949) and the election (August 1949) followed. The GDR came in October 1949, after the state in the West."
       - type: single-choice
         id: staat-zonen
         text:
@@ -134,40 +150,48 @@ blocks:
         options:
           - text:
               {
-                de: "Die drei Westzonen, ohne Saarland und West-Berlin",
-                en: "The three western zones, without the Saar and West Berlin",
+                de: "Die amerikanische, die britische und die französische Zone",
+                en: "The American, British and French zones",
               }
             correct: true
-            info: { de: "Die Westzonen schlossen sich zusammen.", en: "The western zones joined together." }
+            info:
+              {
+                de: "Richtig. Diese drei Zonen schlossen sich zusammen. Das Saarland und West-Berlin gehörten noch nicht dazu.",
+                en: "Correct. These three zones joined together. The Saar and West Berlin were not yet part of it.",
+              }
           - text: { de: "Die amerikanische und die britische Zone allein", en: "The American and British zones alone" }
             correct: false
             info:
               {
-                de: "Diese bildeten 1947 die Bizone, die Franzosen kamen 1948 und 1949 dazu.",
-                en: "These formed the Bizone in 1947; the French joined in 1948 and 1949.",
+                de: "Diese beiden bildeten 1947 die Bizone. Die französische Zone kam später dazu.",
+                en: "These two formed the Bizone in 1947. The French zone joined later.",
               }
           - text:
               {
-                de: "Die britische und die französische Zone zusammen mit Berlin",
-                en: "The British and French zones together with Berlin",
+                de: "Die britische und die französische Zone zusammen mit ganz Berlin",
+                en: "The British and French zones together with the whole of Berlin",
               }
             correct: false
             info:
               {
-                de: "Die amerikanische Zone gehörte dazu, ganz Berlin nicht.",
-                en: "The American zone belonged to it, all of Berlin did not.",
+                de: "Die amerikanische Zone gehörte auch dazu, Berlin dagegen nicht.",
+                en: "The American zone belonged to it too, but Berlin did not.",
               }
-          - text: { de: "Alle vier Zonen, mit der sowjetischen Zone", en: "All four zones, including the Soviet zone" }
+          - text:
+              {
+                de: "Alle vier Zonen, also auch die sowjetische Zone",
+                en: "All four zones, so the Soviet zone as well",
+              }
             correct: false
             info: { de: "Aus der sowjetischen Zone wurde die DDR.", en: "The Soviet zone became the GDR." }
         explanation:
-          de: "Aus drei Zonen im Westen wurde die Bundesrepublik, aus der sowjetischen Zone die DDR."
-          en: "The Federal Republic came from three zones in the West, the GDR from the Soviet zone."
+          de: "Aus den drei westlichen Zonen wurde die Bundesrepublik, aus der sowjetischen Zone die DDR."
+          en: "The three western zones became the Federal Republic, the Soviet zone became the GDR."
       - type: number
         id: staat-blockade
         text:
-          de: Die Sperre der Wege nach West-Berlin begann am 24. Juni 1948 und endete am 12. Mai 1949. Wie viele Monate dauerte sie ungefähr?
-          en: The blockade of the routes to West Berlin began on 24 June 1948 and ended on 12 May 1949. About how many months did it last?
+          de: Die Berlin-Blockade begann am 24. Juni 1948 und endete am 12. Mai 1949. Wie viele Monate dauerte sie ungefähr?
+          en: The Berlin blockade began on 24 June 1948 and ended on 12 May 1949. About how many months did it last?
         answer: 11
         tolerance: 0.5
         unit: { de: "Monate", en: "months" }
@@ -189,18 +213,26 @@ blocks:
         options:
           - text:
               {
-                de: "Die Westmächte baten die Ministerpräsidenten der Länder, eine Verfassung vorzubereiten.",
-                en: "The western powers asked the minister-presidents of the states to prepare a constitution.",
+                de: "Die Westmächte baten die Ministerpräsidenten, eine Verfassung vorzubereiten.",
+                en: "The western powers asked the minister-presidents to prepare a constitution.",
               }
             correct: true
-            info: { de: "Das waren die Frankfurter Dokumente.", en: "These were the Frankfurt Documents." }
+            info:
+              {
+                de: "Richtig. Diese Bitte steht in den Frankfurter Dokumenten.",
+                en: "Correct. This request is in the Frankfurt Documents.",
+              }
           - text:
               {
-                de: "Die Gründer sahen den neuen Staat als Provisorium bis zur Einheit.",
-                en: "The founders saw the new state as provisional until unity.",
+                de: "Die Gründer sahen den neuen Staat als vorläufig an, bis zur Einheit.",
+                en: "The founders saw the new state as temporary, until unity.",
               }
             correct: true
-            info: { de: "Darum hieß der Text Grundgesetz.", en: "That is why the text was called Basic Law." }
+            info:
+              {
+                de: "Richtig. Deshalb nannten sie den Text Grundgesetz und nicht Verfassung.",
+                en: "Correct. That is why they called the text Basic Law and not constitution.",
+              }
           - text:
               {
                 de: "Das Volk stimmte 1949 in einer Volksabstimmung über das Grundgesetz ab.",
@@ -209,8 +241,8 @@ blocks:
             correct: false
             info:
               {
-                de: "Die Landtage der Länder stimmten zu, nicht das Volk.",
-                en: "The state parliaments agreed, not the people.",
+                de: "Nicht das Volk stimmte ab, sondern die Parlamente der Länder, die Landtage.",
+                en: "It was not the people who voted but the parliaments of the federal states.",
               }
           - text:
               {
@@ -220,9 +252,9 @@ blocks:
             correct: false
             info:
               {
-                de: "Er bestand aus Abgeordneten der Westländer.",
-                en: "It consisted of delegates from the western states.",
+                de: "Seine Abgeordneten kamen nur aus den Ländern der westlichen Zonen.",
+                en: "Its delegates came only from the federal states of the western zones.",
               }
         explanation:
-          de: "Der Staat sollte nach dem Willen seiner Gründer vorläufig sein, bis Deutschland vereint wäre."
-          en: "According to its founders the state was to be provisional until Germany was united."
+          de: "Die Gründer wollten die Teilung nicht für immer festschreiben. Deshalb sollte der Staat nur vorläufig sein, bis Deutschland wieder vereint wäre."
+          en: "The founders did not want to fix the division for ever. So the state was to be only temporary, until Germany was united again."

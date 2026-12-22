@@ -3,8 +3,8 @@ title:
   de: Vier Zonen für ein Land
   en: Four zones for one country
 description:
-  de: Was die Siegermächte 1945 in Potsdam beschlossen und wie sie Deutschland in Besatzungszonen teilten.
-  en: What the victorious powers decided at Potsdam in 1945 and how they divided Germany into occupation zones.
+  de: Wie die Siegermächte Deutschland 1945 in Besatzungszonen teilten und was sie in Potsdam beschlossen.
+  en: How the victorious powers divided Germany into occupation zones in 1945 and what they decided at Potsdam.
 competencies: [potsdamer-konferenz]
 blocks:
   - type: section
@@ -16,9 +16,17 @@ blocks:
       - type: text
         text:
           de: |
-            **Leitfrage des Kapitels: War 1945 wirklich eine „Stunde Null“?** Zuerst klärst du, wer im Mai 1945 in Deutschland das Sagen hat. Danach kannst du erklären, wie die Siegermächte das Land aufteilten und was sie in Potsdam beschlossen.
+            **Leitfrage des Kapitels: War 1945 wirklich eine „Stunde Null“?** Mit „Stunde Null“ ist gemeint: Alles fängt ganz neu an.
+
+            Deutschland hat 1945 den Krieg verloren. Wer regiert das Land jetzt? Das klärst du auf dieser Seite. Danach kannst du erklären, wie die Siegermächte, also die Länder, die den Krieg gewonnen hatten, Deutschland aufteilten und was sie in Potsdam beschlossen.
           en: |
-            **Key question of the chapter: was 1945 really a "zero hour"?** First you find out who is in charge in Germany in May 1945. After that you can explain how the victorious powers divided the country and what they decided at Potsdam.
+            **Key question of the chapter: was 1945 really a "zero hour"?** A "zero hour" means: everything starts completely new.
+
+            In 1945 Germany has lost the war. Who governs the country now? You find out on this page. After that you can explain how the victorious powers, the countries that had won the war, divided Germany and what they decided at Potsdam.
+      - type: text
+        text:
+          de: "Wann spielt das, worum es hier geht? Das zeigt dir der Zeitstrahl."
+          en: "When does this story take place? The timeline shows you."
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -29,10 +37,11 @@ blocks:
             - { name: { de: "Kriegsende", en: "End of the war" }, jahr: 1945 }
           ereignisse:
             - { name: { de: "Potsdamer Konferenz", en: "Potsdam Conference" }, jahr: 1945 }
-            - { name: { de: "Währungsreform", en: "Currency reform" }, jahr: 1948 }
+            - { name: { de: "Neues Geld", en: "New money" }, jahr: 1948 }
             - { name: { de: "Zwei Staaten", en: "Two states" }, jahr: 1949 }
           texte:
             massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: large timeline" }
+            ausschnitt: { de: "Ausschnitt", en: "Close-up" }
             kaestchen: { de: "Ein Kästchen ist ein Jahr.", en: "One box is one year." }
             satz:
               de: "Große Zeitleiste von der Urgeschichte bis heute. Hervorgehoben sind die Jahre 1945 bis 1949 am Ende der Neuzeit. Davor liegen die Weimarer Republik 1919 und das Kriegsende 1945."
@@ -48,12 +57,12 @@ blocks:
             ereignisse: { de: "Eingetragen:", en: "Marked:" }
             davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
         nojs:
-          de: "Große Zeitleiste mit den Jahren 1945 bis 1949. Eingetragen sind die Potsdamer Konferenz 1945, die Währungsreform 1948 und die Gründung zweier Staaten 1949."
-          en: "Large timeline with the years 1945 to 1949. Marked are the Potsdam Conference in 1945, the currency reform in 1948 and the founding of two states in 1949."
+          de: "Große Zeitleiste mit den Jahren 1945 bis 1949. Eingetragen sind die Potsdamer Konferenz 1945, das neue Geld 1948 und die Gründung zweier Staaten 1949."
+          en: "Large timeline with the years 1945 to 1949. Marked are the Potsdam Conference in 1945, the new money in 1948 and the founding of two states in 1949."
       - type: text
         text:
-          de: "Auf der Karte siehst du zwei Stände. Schalte um und achte darauf, wo die Grenzen verlaufen."
-          en: "The map shows two stages. Switch between them and watch where the borders run."
+          de: "Wie änderte sich die Karte Deutschlands von Mai bis Sommer 1945? Die Karte zeigt beide Zeitpunkte. Schalte zwischen ihnen um und achte darauf, wo die Grenzen verlaufen."
+          en: "How did the map of Germany change from May to summer 1945? The map shows both points in time. Switch between them and watch where the borders run."
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -67,16 +76,16 @@ blocks:
               gebiete: [reich]
               orte: [berlin, hamburg, koeln, frankfurt, dresden, muenchen, breslau, koenigsberg]
               satz:
-                de: "Mai 1945: Das Deutsche Reich in den Grenzen von 1937, ohne Österreich. Fremde Armeen stehen im ganzen Land. Viele Städte sind zerstört."
-                en: "May 1945: the German Reich within its borders of 1937, without Austria. Foreign armies stand all over the country. Many cities are destroyed."
+                de: "Mai 1945: Die Karte zeigt das Deutsche Reich in den Grenzen von 1937, also noch ohne Österreich. Die Armeen der Siegermächte stehen im ganzen Land. Viele Städte sind zerstört."
+                en: "May 1945: the map shows the German Reich within its borders of 1937, so still without Austria. The armies of the victorious powers are all over the country. Many cities are destroyed."
               ausschnitt: { west: 5.5, ost: 23.5, sued: 47.0, nord: 55.6 }
             - id: zonen
               name: { de: "Sommer 1945", en: "Summer 1945" }
               gebiete: [amerikanisch, britisch, franzoesisch, sowjetisch, ostgebiete]
               orte: [berlin, hamburg, koeln, frankfurt, freiburg, dresden, breslau, koenigsberg]
               satz:
-                de: "Sommer 1945: vier Besatzungszonen. Die Gebiete östlich von Oder und Neiße stehen unter polnischer und sowjetischer Verwaltung. Berlin liegt mitten in der sowjetischen Zone und ist in vier Sektoren geteilt."
-                en: "Summer 1945: four occupation zones. The areas east of the Oder and Neisse are under Polish and Soviet administration. Berlin lies in the middle of the Soviet zone and is divided into four sectors."
+                de: "Sommer 1945: Deutschland hat vier Besatzungszonen. Die Gebiete östlich von Oder und Neiße verwalten Polen und die Sowjetunion. Berlin liegt mitten in der sowjetischen Zone und ist in vier Sektoren geteilt."
+                en: "Summer 1945: Germany has four occupation zones. Poland and the Soviet Union administer the areas east of the Oder and Neisse. Berlin lies in the middle of the Soviet zone and is divided into four sectors."
               ausschnitt: { west: 5.5, ost: 23.5, sued: 47.0, nord: 55.6 }
           texte:
             staende: { de: "Stand der Karte", en: "Stage of the map" }
@@ -91,8 +100,8 @@ blocks:
               }
             karte: { de: "Karte von Deutschland 1945.", en: "Map of Germany in 1945." }
         nojs:
-          de: "Karte von Deutschland 1945. Im Mai gehört das ganze Land zum Deutschen Reich. Im Sommer teilen es die Siegermächte in eine amerikanische (Süden), britische (Nordwesten), französische (Südwesten) und sowjetische Zone (Osten). Östlich von Oder und Neiße verwalten Polen und die Sowjetunion die früheren deutschen Gebiete."
-          en: "Map of Germany in 1945. In May the whole country belongs to the German Reich. In summer the victorious powers divide it into an American (south), British (north-west), French (south-west) and Soviet zone (east). East of the Oder and Neisse, Poland and the Soviet Union administer the former German areas."
+          de: "Karte von Deutschland 1945. Im Mai gehört das ganze Land zum Deutschen Reich. Im Sommer teilen es die Siegermächte in eine amerikanische (Süden), britische (Nordwesten), französische (Südwesten) und sowjetische Zone (Osten). Die Gebiete östlich von Oder und Neiße verwalten Polen und die Sowjetunion."
+          en: "Map of Germany in 1945. In May the whole country belongs to the German Reich. In summer the victorious powers divide it into an American (south), British (north-west), French (south-west) and Soviet zone (east). Poland and the Soviet Union administer the areas east of the Oder and Neisse."
   - type: section
     id: erklaerung
     title:
@@ -102,37 +111,77 @@ blocks:
       - type: text
         text:
           de: |
-            Am 8. Mai 1945 hat Deutschland keine handlungsfähige Regierung mehr. Am 5. Juni 1945 übernehmen die USA, die Sowjetunion, Großbritannien und Frankreich die oberste Regierungsgewalt. Sie teilen das Land in vier **Besatzungszonen**: Gebiete, in denen jeweils eine Siegermacht regiert. Berlin liegt in der sowjetischen Zone und wird in vier Sektoren geteilt. Gemeinsame Fragen entscheidet der **Alliierte Kontrollrat** in Berlin, aber nur einstimmig.
+            **Keine Regierung mehr.** Am 8. Mai 1945 kapituliert die Wehrmacht, das deutsche Militär: Sie gibt auf. Deutschland hat den Krieg verloren und keine Regierung mehr, die handeln kann. Deshalb übernehmen am 5. Juni 1945 die vier Siegermächte die Regierung: die USA, die Sowjetunion, Großbritannien und Frankreich.
 
-            Vom 17. Juli bis 2. August 1945 treffen sich Truman, Stalin und Churchill, später sein Nachfolger Attlee, in Potsdam. Das Ergebnis heißt **Potsdamer Abkommen**. Die Sieger wollen Deutschland entmilitarisieren, entnazifizieren und demokratisieren. Sie wollen auch Reparationen: Deutschland soll Schäden des Krieges ausgleichen, indem jede Macht Güter aus ihrer eigenen Zone nimmt. Die Gebiete östlich von Oder und Neiße verwalten vorläufig Polen und die Sowjetunion. Deutsche aus Polen, der Tschechoslowakei und Ungarn sollen geordnet und menschlich in die Zonen umgesiedelt werden. In Wirklichkeit geschah das oft mit Gewalt.
+            **Warum die Siegermächte selbst regieren.** Deutschland hatte den Krieg begonnen und viele Länder überfallen. Das sollte nie wieder geschehen. Deshalb wollten die Siegermächte selbst bestimmen, was in Deutschland passiert.
+
+            **Vier Zonen.** Die Siegermächte teilen das Land in vier **Besatzungszonen**. In jeder Zone regiert eine von ihnen. Die Hauptstadt Berlin liegt mitten in der sowjetischen Zone. Trotzdem wird sie eigens geteilt, in vier Teile, die Sektoren heißen.
+
+            **Gemeinsame Fragen.** Was ganz Deutschland betrifft, soll der **Alliierte Kontrollrat** in Berlin entscheiden. „Alliierte“ heißt Verbündete: Gemeint sind die vier Siegermächte. Der Kontrollrat kann nur etwas beschließen, wenn alle vier zustimmen.
+
+            **Das Treffen in Potsdam.** Vom 17. Juli bis 2. August 1945 treffen sich die Regierungschefs von drei Siegermächten in Potsdam bei Berlin: Truman (USA), Stalin (Sowjetunion) und Churchill (Großbritannien). Während des Treffens wird Attlee Churchills Nachfolger. Frankreich ist nicht dabei. Die Beschlüsse der drei heißen **Potsdamer Abkommen**.
+
+            **Die Ziele.** Von Deutschland soll kein Krieg mehr ausgehen. Deshalb wollen die Siegermächte das Land entmilitarisieren, also ihm Militär und Waffen nehmen. Sie wollen es entnazifizieren, also den Nationalsozialismus beseitigen. Und sie wollen es demokratisieren: Deutschland soll eine Demokratie werden.
+
+            **Der Prozess in Nürnberg.** Die Siegermächte wollen auch die wichtigsten Täter bestrafen. Ab November 1945 läuft deshalb in Nürnberg der Prozess gegen die Hauptkriegsverbrecher.
+
+            **Reparationen.** Der Krieg hatte riesige Schäden angerichtet, besonders in der Sowjetunion. Deshalb verlangen die Siegermächte **Reparationen**: Deutschland soll die Schäden ausgleichen. Dazu nimmt jede Siegermacht Güter, zum Beispiel Maschinen, aus ihrer eigenen Zone. Die Sowjetunion bekommt zusätzlich einen Anteil aus den westlichen Zonen, also den Zonen der drei anderen Siegermächte.
+
+            **Die Gebiete im Osten.** Oder und Neiße sind zwei Flüsse. Die deutschen Gebiete östlich davon verwalten nun Polen und die Sowjetunion. Stalin will den Osten Polens für die Sowjetunion behalten. Dafür soll Polen deutsche Gebiete bekommen. Die USA und Großbritannien wollen die neue Grenze noch nicht festschreiben. Deshalb gilt die Verwaltung nur vorläufig, bis zu einem Friedensvertrag.
+
+            **Umsiedlung der Deutschen.** In Polen, der Tschechoslowakei und Ungarn leben viele Deutsche. Diese Staaten wollen, dass sie gehen. Besonders in Polen und der Tschechoslowakei hatten die Menschen unter der deutschen Herrschaft schwer gelitten. Die drei Siegermächte stimmen zu, verlangen aber, dass die Umsiedlung geordnet und menschlich abläuft. In Wirklichkeit geschah sie oft mit Gewalt. Die Betroffenen wurden nicht gefragt. Diese Umsiedlung, im Abkommen „Überführung“ genannt, gehört zur Vertreibung, die du schon kennst.
+
+            **Zonen, aber keine Staaten.** Die vier Zonen sind keine eigenen Staaten. In der Wirtschaft sollten die Siegermächte Deutschland weiter als ein Ganzes behandeln.
           en: |
-            On 8 May 1945 Germany no longer has a government able to act. On 5 June 1945 the USA, the Soviet Union, Great Britain and France take over supreme authority. They divide the country into four **occupation zones**: areas in which one victorious power governs each. Berlin lies in the Soviet zone and is divided into four sectors. Common questions are decided by the **Allied Control Council** in Berlin, but only unanimously.
+            **No government any more.** On 8 May 1945 the Wehrmacht, the German military, surrenders: it gives up. Germany has lost the war and no longer has a government that can act. That is why the four victorious powers take over the government on 5 June 1945: the USA, the Soviet Union, Great Britain and France.
 
-            From 17 July to 2 August 1945 Truman, Stalin and Churchill, later his successor Attlee, meet at Potsdam. The result is called the **Potsdam Agreement**. The victors want to demilitarise, denazify and democratise Germany. They also want reparations: Germany is to make up for war damage, with each power taking goods from its own zone. Poland and the Soviet Union administer the areas east of the Oder and Neisse for the time being. Germans from Poland, Czechoslovakia and Hungary are to be moved to the zones in an orderly and humane way. In reality this often happened with violence.
+            **Why the victorious powers govern themselves.** Germany had started the war and attacked many countries. This was never to happen again. So the victorious powers wanted to decide for themselves what happens in Germany.
+
+            **Four zones.** The victorious powers divide the country into four **occupation zones**. One of them governs in each zone. The capital Berlin lies in the middle of the Soviet zone. Even so, it is divided separately, into four parts called sectors.
+
+            **Common questions.** Matters that concern the whole of Germany are to be decided by the **Allied Control Council** in Berlin. "Allied" means partners in the war: here, the four victorious powers. The Council can only decide something if all four agree.
+
+            **The meeting at Potsdam.** From 17 July to 2 August 1945 the heads of government of three victorious powers meet at Potsdam near Berlin: Truman (USA), Stalin (Soviet Union) and Churchill (Great Britain). During the meeting Attlee becomes Churchill's successor. France is not there. The decisions of the three are called the **Potsdam Agreement**.
+
+            **The aims.** Germany is never to start a war again. That is why the victorious powers want to demilitarise the country, that is, take away its military and weapons. They want to denazify it, that is, get rid of National Socialism. And they want to democratise it: Germany is to become a democracy.
+
+            **The trial at Nuremberg.** The victorious powers also want to punish the most important perpetrators. So from November 1945 the trial of the main war criminals is held at Nuremberg.
+
+            **Reparations.** The war had caused huge damage, especially in the Soviet Union. So the victorious powers demand **reparations**: Germany is to make up for the damage. To do this, each victorious power takes goods, for example machines, from its own zone. The Soviet Union also gets a share from the western zones, the zones of the other three victorious powers.
+
+            **The areas in the east.** The Oder and the Neisse are two rivers. Poland and the Soviet Union now administer the German areas east of them. Stalin wants to keep the east of Poland for the Soviet Union. In return, Poland is to get German areas. The USA and Great Britain do not want to fix the new border yet. So the administration is only provisional, until there is a peace treaty.
+
+            **Moving the Germans.** Many Germans live in Poland, Czechoslovakia and Hungary. These states want them to leave. People in Poland and Czechoslovakia in particular had suffered badly under German rule. The three victorious powers agree, but demand that the move is orderly and humane. In reality it often happened with violence. The people affected were not asked. This move, called a “transfer” in the agreement, is part of the expulsion you already know about.
+
+            **Zones, but not states.** The four zones are not states of their own. In economic matters the victorious powers were to go on treating Germany as one whole.
       - type: figure
         image: images/grosse-drei-potsdam-1945.jpg
         alt:
           de: "Schwarzweißfoto: Stalin in Uniform, Truman im Anzug mit Fliege und Churchill in Uniform stehen nebeneinander, dahinter weitere Männer."
           en: "Black-and-white photo: Stalin in uniform, Truman in a suit with a bow tie and Churchill in uniform stand side by side, with more men behind them."
         caption:
-          de: "Stalin, Truman und Churchill (von links) kurz vor Beginn der Potsdamer Konferenz am 17. Juli 1945. Das Foto zeigt, wer entschied: drei Regierungschefs, kein Deutscher."
-          en: "Stalin, Truman and Churchill (from left) shortly before the start of the Potsdam Conference on 17 July 1945. The photo shows who decided: three heads of government, no German."
+          de: "Stalin, Truman und Churchill (von links) kurz vor Beginn der Potsdamer Konferenz am 17. Juli 1945. Das Foto zeigt, wer in Potsdam entschied: die Regierungschefs von drei Siegermächten. Kein Deutscher war dabei."
+          en: "Stalin, Truman and Churchill (from left) shortly before the start of the Potsdam Conference on 17 July 1945. The photo shows who decided at Potsdam: the heads of government of three victorious powers. No German was there."
         source: https://www.trumanlibrary.gov/photograph-records/96-21
         author: "U.S. Army Signal Corps, Harry S. Truman Library"
         licence: gemeinfrei
       - type: definition
         term: { de: "Besatzungszone", en: "Occupation zone" }
         explanation:
-          de: Ein Gebiet Deutschlands, in dem 1945 eine Siegermacht die Regierungsgewalt hatte.
-          en: An area of Germany in which one victorious power held governing authority in 1945.
+          de: Ein Teil Deutschlands, in dem seit 1945 eine der vier Siegermächte regierte.
+          en: A part of Germany that one of the four victorious powers governed from 1945.
       - type: definition
         term: { de: "Potsdamer Abkommen", en: "Potsdam Agreement" }
         explanation:
-          de: Der Beschluss der USA, der Sowjetunion und Großbritanniens vom 2. August 1945, wie Deutschland verwaltet und neu geordnet werden sollte.
-          en: The decision of the USA, the Soviet Union and Great Britain of 2 August 1945 on how Germany was to be administered and reorganised.
+          de: Die Beschlüsse der USA, der Sowjetunion und Großbritanniens vom 2. August 1945 darüber, wie Deutschland verwaltet und neu geordnet werden sollte.
+          en: The decisions of the USA, the Soviet Union and Great Britain of 2 August 1945 on how Germany was to be run and rebuilt.
+      - type: text
+        text:
+          de: "Was genau haben die drei Siegermächte zur Umsiedlung und zur Grenze Polens beschlossen? Das liest du hier im Wortlaut."
+          en: "What exactly did the three victorious powers decide about moving the Germans and about Poland's border? Read the original words here."
       - type: quote
         text:
-          de: "Die drei Regierungen erkennen an, dass die Überführung der in Polen, der Tschechoslowakei und Ungarn verbliebenen Deutschen nach Deutschland durchgeführt werden muss. Sie sind sich einig, dass jede Überführung in ordnungsgemäßer und humaner Weise erfolgen soll."
+          de: "Die drei Regierungen […] erkennen an, dass die Überführung der […] in Polen, der Tschechoslowakei und Ungarn verbliebenen Deutschen nach Deutschland durchgeführt werden muss. Sie sind sich einig, dass jede Überführung in ordnungsgemäßer und humaner Weise erfolgen soll."
           en: "The Three Governments, having considered the question in all its aspects, recognize that the transfer to Germany of German populations, or elements thereof, remaining in Poland, Czechoslovakia and Hungary, will have to be undertaken. They agree that any transfers that take place should be effected in an orderly and humane manner."
         origin:
           author: "Truman, Stalin, Attlee"
@@ -166,6 +215,10 @@ blocks:
             en: "Foreign Relations of the United States 1945, vol. II (history.state.gov)",
           }
         licence: "gemeinfrei"
+      - type: text
+        text:
+          de: "Wer hat diese Quelle geschrieben, wann, für wen und warum? Das fasst die Tabelle zusammen. Ein **Überrest** ist eine Quelle, die direkt aus dem Geschehen stammt. Eine **Tradition** wurde geschrieben, um später Lebenden etwas zu berichten."
+          en: "Who wrote this source, when, for whom and why? The table sums this up. A **remnant** is a source that comes directly from the events themselves. A **tradition** was written to tell people later on about something."
       - type: table
         caption: { de: "Quellenkärtchen zum Potsdamer Abkommen", en: "Source card for the Potsdam Agreement" }
         header:
@@ -175,8 +228,8 @@ blocks:
         rows:
           - - { de: "Was?", en: "What?" }
             - {
-                de: "Das Abschlussprotokoll der Konferenz von Potsdam",
-                en: "The final protocol of the Potsdam Conference",
+                de: "Das Schlussdokument der Konferenz von Potsdam (das Abschlussprotokoll)",
+                en: "The closing document of the Potsdam Conference (the final protocol)",
               }
           - - { de: "Wer?", en: "Who?" }
             - {
@@ -187,26 +240,26 @@ blocks:
             - { de: "2. August 1945", en: "2 August 1945" }
           - - { de: "Für wen?", en: "For whom?" }
             - {
-                de: "Für die Besatzungsbehörden und die Regierungen der Sieger",
-                en: "For the occupation authorities and the governments of the victors",
+                de: "Für die Regierungen der Siegermächte und ihre Verwaltungen in den Zonen",
+                en: "For the governments of the victorious powers and their administrations in the zones",
               }
           - - { de: "Warum?", en: "Why?" }
             - {
-                de: "Die Sieger wollten festlegen, wie sie Deutschland gemeinsam verwalten",
-                en: "The victors wanted to set out how to administer Germany together",
+                de: "Die Siegermächte wollten festlegen, wie sie Deutschland gemeinsam regieren",
+                en: "The victorious powers wanted to set out how to govern Germany together",
               }
           - - { de: "Überrest oder Tradition?", en: "Remnant or tradition?" }
             - {
-                de: "Überrest: ein Dokument aus der Zeit selbst (Auszüge, englisches Original)",
-                en: "Remnant: a document from the time itself (excerpts, English original)",
+                de: "Überrest: Das Dokument ist aus der Zeit selbst übrig (hier Auszüge, das Original ist englisch)",
+                en: "Remnant: the document has survived from the time itself (here excerpts, the original is English)",
               }
       - type: note
         title: { de: "Merke", en: "Note" }
         blocks:
           - type: text
             text:
-              de: Die Zonen sind noch keine Staaten. Deutschland sollte nach dem Abkommen wirtschaftlich als Einheit behandelt werden.
-              en: The zones are not states yet. According to the agreement Germany was to be treated as one economic unit.
+              de: Die vier Zonen sind keine Staaten. In der Wirtschaft sollte Deutschland ein Ganzes bleiben.
+              en: The four zones are not states. In economic matters Germany was to stay one whole.
   - type: section
     id: uebung
     title: { de: "Übung", en: "Practice" }
@@ -214,8 +267,8 @@ blocks:
       - type: matching
         id: zonen-staedte
         text:
-          de: Ordne die Stadt der Besatzungszone zu, in der sie im Sommer 1945 lag.
-          en: Match each city to the occupation zone it lay in during summer 1945.
+          de: In welcher Besatzungszone lag die Stadt im Sommer 1945? Ordne zu.
+          en: Which occupation zone was each city in during summer 1945? Match them.
         pairs:
           - { left: { de: "Köln", en: "Cologne" }, right: { de: "britische Zone", en: "British zone" } }
           - {
@@ -227,18 +280,21 @@ blocks:
         distractors:
           - { de: "polnisch verwaltetes Gebiet", en: "Polish-administered area" }
         explanation:
-          de: Köln lag im Nordwesten, Frankfurt im Süden, Freiburg im Südwesten und Dresden im Osten.
-          en: Cologne lay in the north-west, Frankfurt in the south, Freiburg in the south-west and Dresden in the east.
+          de: Köln lag im Nordwesten, also in der britischen Zone. Frankfurt gehörte zur amerikanischen Zone im Süden, Freiburg zur französischen im Südwesten und Dresden zur sowjetischen im Osten.
+          en: Cologne was in the north-west, so in the British zone. Frankfurt belonged to the American zone in the south, Freiburg to the French zone in the south-west and Dresden to the Soviet zone in the east.
       - type: ordering
         id: zonen-reihenfolge
         text:
           de: Bring die Ereignisse des Jahres 1945 in die richtige Reihenfolge.
           en: Put the events of 1945 in the right order.
         items:
-          - { de: "Die Wehrmacht kapituliert bedingungslos", en: "The German armed forces surrender unconditionally" }
           - {
-              de: "Die vier Siegermächte übernehmen die Regierungsgewalt",
-              en: "The four victorious powers take over governing authority",
+              de: "Die Wehrmacht gibt ohne Bedingungen auf",
+              en: "The German military surrenders without any conditions",
+            }
+          - {
+              de: "Die vier Siegermächte übernehmen die Regierung",
+              en: "The four victorious powers take over the government",
             }
           - { de: "Die Regierungschefs treffen sich in Potsdam", en: "The heads of government meet at Potsdam" }
           - {
@@ -246,13 +302,13 @@ blocks:
               en: "The trial of the main war criminals begins at Nuremberg",
             }
         explanation:
-          de: Kapitulation am 8. Mai, Übernahme der Regierungsgewalt am 5. Juni, Potsdam ab 17. Juli und der Prozess in Nürnberg ab 20. November.
-          en: Surrender on 8 May, takeover on 5 June, Potsdam from 17 July and the trial at Nuremberg from 20 November.
+          de: Die Wehrmacht gab am 8. Mai auf. Weil es keine Regierung mehr gab, übernahmen die Siegermächte am 5. Juni. Ab 17. Juli berieten sie in Potsdam, ab 20. November lief der Prozess in Nürnberg.
+          en: The military gave up on 8 May. Because there was no government any more, the victorious powers took over on 5 June. From 17 July they met at Potsdam, and from 20 November the trial at Nuremberg was held.
       - type: multiple-choice
         id: zonen-beschluesse
         text:
-          de: Welche Beschlüsse fassten die Sieger 1945 in Potsdam?
-          en: Which decisions did the victors take at Potsdam in 1945?
+          de: Was haben die Siegermächte 1945 in Potsdam beschlossen?
+          en: What did the victorious powers decide at Potsdam in 1945?
         options:
           - text:
               {
@@ -260,40 +316,47 @@ blocks:
                 en: "Germany is to be demilitarised and denazified.",
               }
             correct: true
-            info: { de: "Das war ein gemeinsames Ziel der Sieger.", en: "That was a shared aim of the victors." }
+            info:
+              {
+                de: "Ja, denn von Deutschland sollte kein Krieg mehr ausgehen.",
+                en: "Yes, because Germany was never to start a war again.",
+              }
           - text:
               {
-                de: "Jede Macht nimmt Reparationen aus ihrer eigenen Zone.",
-                en: "Each power takes reparations from its own zone.",
+                de: "Jede Siegermacht nimmt Reparationen aus ihrer eigenen Zone.",
+                en: "Each victorious power takes reparations from its own zone.",
               }
             correct: true
             info:
               {
-                de: "So regelte es das Abkommen. Die Sowjetunion bekam zusätzlich einen Anteil aus den Westzonen.",
-                en: "That is how the agreement arranged it. The Soviet Union also got a share from the western zones.",
-              }
-          - text:
-              { de: "Die Grenze an Oder und Neiße gilt endgültig.", en: "The border on the Oder and Neisse is final." }
-            correct: false
-            info:
-              {
-                de: "Sie sollte erst in einem Friedensvertrag endgültig werden.",
-                en: "It was to become final only in a peace treaty.",
+                de: "Ja, so steht es im Abkommen. Die Sowjetunion bekam zusätzlich einen Anteil aus den westlichen Zonen.",
+                en: "Yes, that is what the agreement says. The Soviet Union also got a share from the western zones.",
               }
           - text:
               {
-                de: "Aus den vier Zonen werden vier eigene Staaten.",
-                en: "The four zones become four states of their own.",
+                de: "Die neue Grenze an Oder und Neiße gilt ab jetzt endgültig.",
+                en: "The new border on the Oder and Neisse is final from now on.",
               }
             correct: false
             info:
               {
-                de: "Deutschland sollte als wirtschaftliche Einheit behandelt werden.",
-                en: "Germany was to be treated as one economic unit.",
+                de: "Über die Grenze sollte erst ein Friedensvertrag endgültig entscheiden.",
+                en: "Only a peace treaty was to decide the border for good.",
+              }
+          - text:
+              {
+                de: "Aus den vier Zonen sollen vier eigene deutsche Staaten werden.",
+                en: "The four zones are to become four German states of their own.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Zonen sind keine Staaten. In der Wirtschaft sollte Deutschland ein Ganzes bleiben.",
+                en: "The zones are not states. In economic matters Germany was to stay one whole.",
               }
         explanation:
-          de: Potsdam regelte die Verwaltung, nicht die Teilung in Staaten. Die endgültige Ordnung blieb offen.
-          en: Potsdam regulated the administration, not a division into states. The final order stayed open.
+          de: In Potsdam ging es darum, wie die Siegermächte Deutschland regieren, nicht um neue Staaten. Wie es auf Dauer aussehen sollte, blieb offen.
+          en: Potsdam was about how the victorious powers would run Germany, not about new states. What Germany would look like in the long run stayed open.
       - type: single-choice
         id: zonen-grenze
         text:
@@ -306,7 +369,11 @@ blocks:
                 en: "Only a peace treaty was to fix the final border.",
               }
             correct: true
-            info: { de: "Genau, die Sieger schoben die Frage auf.", en: "Right, the victors put the question off." }
+            info:
+              {
+                de: "Genau, die Siegermächte verschoben die Entscheidung auf später.",
+                en: "Right, the victorious powers put the decision off until later.",
+              }
           - text:
               {
                 de: "Polen musste die Gebiete nach einigen Jahren an Deutschland zurückgeben.",
@@ -337,5 +404,5 @@ blocks:
                 en: "The agreement provided for a joint settlement.",
               }
         explanation:
-          de: „Vorläufig“ heißt, dass die Frage offen blieb. Tatsächlich erkannte die Bundesrepublik die Grenze erst später an.
-          en: “Provisional” means the question stayed open. In fact the Federal Republic recognised the border only later.
+          de: "„Vorläufig“ heißt: Das gilt erst einmal, ist aber noch nicht endgültig. Die Bundesrepublik, der spätere Staat im Westen, erkannte die Grenze erst viele Jahre danach an."
+          en: "“Provisional” means: it applies for now but is not yet final. The Federal Republic, the later state in the west, recognised the border only many years afterwards."

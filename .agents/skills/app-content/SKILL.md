@@ -16,10 +16,18 @@ Kapitel `zwei-staaten` „Zwei Staaten entstehen“: `recap` (weimarer-verfassun
 
 ## Content structure
 
-Dateien: `src/<kapitel>/<seite>.yaml`, Seitenliste in `chapter.yaml`. Fest: Abschnitte `einstieg` (Leitfrage, Komponente), `erklaerung`, `quellen` (nur kalter-krieg), `uebung`, `urteil` (am Ende jedes Kapitels). Jede Seite 4–5 Übungen in verschiedenen Arten, Text unter 350 Wörtern. Zweisprachig: jeder Text `{ de, en }`. Erste Seite jedes Kapitels (nach der Wiederholung) beginnt mit `ZeitstrahlAnzeige`. Die Familie Brandt (Frankfurt, Großvater Konrad, Lotte, Karl; Flüchtlinge Sommer) ist **erfunden** und als erfunden gekennzeichnet.
+Dateien: `src/<kapitel>/<seite>.yaml`, Seitenliste in `chapter.yaml`. Fest: Abschnitte `einstieg` (Leitfrage, Komponente), `erklaerung`, `quellen` (nur kalter-krieg), `uebung`, `urteil` (am Ende jedes Kapitels). Jede Seite 4–6 Übungen in verschiedenen Arten. Text möglichst unter 350 Wörtern, Verständlichkeit geht vor. Zweisprachig: jeder Text `{ de, en }`. Erste Seite jedes Kapitels (nach der Wiederholung) beginnt mit `ZeitstrahlAnzeige`. Die Familie Brandt (Frankfurt, Großvater Konrad, Lotte, Karl; Flüchtlinge Sommer) ist **erfunden** und als erfunden gekennzeichnet.
 YAML-Falle: In Flow-Maps `{ de: …, en: … }` Texte mit Komma oder Doppelpunkt in Anführungszeichen setzen. `.vibe/sketches/quote-flow.py` tut das, setzt aber nur dort an, wo noch keine Anführungszeichen stehen; nach dem Lauf `npx vp check --fix`.
 
+Am Ende jedes Kapitels (Abschnitt `urteil` der letzten Seite) steht eine `open-task` mit beiden Fragen: „Beschreibe in eigenen Worten, wie die Lage … war und was die Menschen dazu brachte, …“ und „Was hätte sich von außen ändern müssen, damit die Menschen anders gehandelt hätten?“, mit Musterantwort aus den Gründen des Kapitels.
+
+## Language
+
+Deutsch nach Wolf Schneider, Englisch plain English: kurze Sätze, starke Verben, konkrete Wörter. Verständlichkeit und Konsistenz gehen vor Kürze; ein Kind versteht den Text ohne Vorwissen. Zusammenhänge ausschreiben (weil, deshalb, trotzdem). Wo mehrere handeln, Lage und Motive jeder Seite zeigen. Ein Gedanke je Absatz. Vor Tabelle, Karte, Zeitstrahl und Schaubild ein Satz, welche Frage sie beantworten. Merksätze fassen nur zusammen, was vorher erklärt wurde. „Darstellung“ steht nur neben einer Quelle. Begriffe erklären, bevor eine Übung sie braucht. Wörtliche Zitate bleiben unverändert; Auslassungen mit […] zeigen.
+
 ## Terminology
+
+Feste Begriffe beider Kapitel: „Siegermächte“ (victorious powers, nicht „Sieger“, „Mächte“, „Besatzungsmächte“); „Westmächte“ = USA, Großbritannien, Frankreich; „westliche Zonen“ (nicht „Westzonen“); „sowjetische Zone“; „Sowjetunion“; „neues Geld“ / „D-Mark“ (new money); „Staaten“ für Deutschland, Polen, Bundesrepublik, DDR; „Länder“ (EN „Länder“) nur für die Teilgebiete innerhalb der Zonen und der Bundesrepublik.
 
 Du-Form. Begriffe: Besatzungszone, Potsdamer Abkommen, Entnazifizierung, Spruchkammer, Persilschein, Schwarzmarkt, Kalter Krieg, Marshallplan, Luftbrücke, Parlamentarischer Rat, Grundgesetz, Konstruktives Misstrauensvotum (je einmal als `definition`). Täterbegriffe wie „Mitläufer“ in Anführungszeichen oder erklärt. In `ordering` keine Zahl in den Optionen; Zahlen stehen in der Erklärung.
 
