@@ -6,6 +6,11 @@ description:
   de: Wie aus den Verbündeten USA und Sowjetunion nach 1945 Gegner wurden und was das für Deutschland bedeutete.
   en: How the allies USA and Soviet Union became opponents after 1945, and what this meant for Germany.
 competencies: [kalter-krieg]
+scope:
+  de: |
+    Die Seite erklärt, wie aus den Verbündeten USA und Sowjetunion Gegner wurden. Gemeinsam hatten sie mit Großbritannien gegen Hitler gekämpft; nach dem Sieg zeigten sich die verschiedenen Ziele. Die Sowjetunion war überfallen worden, hatte Millionen Tote und wollte zum Schutz einen Gürtel befreundeter, kommunistisch regierter Staaten (eine Partei hat die Macht, Fabriken und Land gehören nicht Einzelnen). Die USA und Großbritannien wollten Demokratie und freie Wirtschaft, auch für den Handel, und fürchteten die Ausdehnung der sowjetischen Macht. Misstrauen führte zum Kalten Krieg, zwei Lagern ohne offenen Krieg gegeneinander (Churchills „Eiserner Vorhang“ 1946). Quellen: Trumans Rede 1947 (Hilfe für freie Völker, Geld für Griechenland und die Türkei, Truman-Doktrin), Marshalls Rede 1947 (Aufbauhilfe gegen Hunger und Not), Schdanows Bericht 1947 (zwei Lager, die USA als imperialistisch). Marshallplan ab 1948: über 12 Milliarden Dollar, auch für die Westzonen, aus Sorge vor dem Kommunismus bei Not und für Absatzmärkte; die Sowjetunion lehnte ab, weil sie darin eine Bindung Europas an die USA sah. 1947 legten die USA und Großbritannien ihre Zonen wirtschaftlich zusammen, um Versorgungskosten zu sparen; Frankreich zögerte aus Furcht vor einem starken Deutschland und machte später mit. Am 20. Juni 1948 kam im Westen die D-Mark, weil das alte Geld fast wertlos war; die Sowjetunion sah darin Spaltung und gab am 23. Juni eigenes neues Geld aus. Ab 24. Juni 1948 sperrte sie die Landwege nach West-Berlin, um die Westmächte zur Aufgabe ihrer Pläne oder Berlins zu zwingen; diese versorgten die Stadt fast ein Jahr über die Luftbrücke, um die Menschen nicht im Stich zu lassen und glaubwürdig zu bleiben. Im Mai 1949 endete die Blockade.
+  en: |
+    The page explains how the allies USA and Soviet Union became opponents. Together with Britain they had fought Hitler; after victory their different aims showed. The Soviet Union had been invaded, had millions of dead and wanted a belt of friendly, communist-ruled states for protection (one party holds power, factories and land do not belong to individuals). The USA and Britain wanted democracy and a free economy, also for trade, and feared the spread of Soviet power. Mistrust led to the Cold War, two camps without open war against each other (Churchill's “Iron Curtain”, 1946). Sources: Truman's speech of 1947 (help for free peoples, money for Greece and Turkey, Truman Doctrine), Marshall's speech of 1947 (reconstruction aid against hunger and misery), Zhdanov's report of 1947 (two camps, the USA as imperialist). Marshall Plan from 1948: over 12 billion dollars, also for the western zones, out of concern that hardship would lead people to communism and to have buyers for American goods; the Soviet Union refused because it saw this as tying Europe to the USA. In 1947 the USA and Britain merged their zones economically to save supply costs; France hesitated for fear of a strong Germany and joined later. On 20 June 1948 the D-Mark came in the West because the old money was nearly worthless; the Soviet Union saw this as division and issued its own new money on 23 June. From 24 June 1948 it blocked the land routes to West Berlin to force the Western powers to give up their plans or Berlin; they supplied the city by airlift for almost a year so as not to abandon its people or lose credibility. The blockade ended in May 1949.
 blocks:
   - type: section
     id: einstieg
@@ -255,17 +260,6 @@ blocks:
         options:
           - text:
               {
-                de: "Er wollte die Zustimmung für Hilfe an bedrohte Länder gewinnen.",
-                en: "He wanted to win approval for aid to threatened countries.",
-              }
-            correct: true
-            info:
-              {
-                de: "Richtig. Er brauchte das Ja des Kongresses, um Griechenland und der Türkei Geld zu geben.",
-                en: "Correct. He needed Congress to agree before he could give money to Greece and Turkey.",
-              }
-          - text:
-              {
                 de: "Er wollte Verhandlungen mit Stalin über einen Frieden anbieten.",
                 en: "He wanted to offer Stalin negotiations about peace.",
               }
@@ -285,6 +279,17 @@ blocks:
               {
                 de: "Im Gegenteil: Die USA wollten sich in Europa stärker einsetzen.",
                 en: "On the contrary: the USA wanted to do more in Europe.",
+              }
+          - text:
+              {
+                de: "Er wollte die Zustimmung für Hilfe an bedrohte Länder gewinnen.",
+                en: "He wanted to win approval for aid to threatened countries.",
+              }
+            correct: true
+            info:
+              {
+                de: "Richtig. Er brauchte das Ja des Kongresses, um Griechenland und der Türkei Geld zu geben.",
+                en: "Correct. He needed Congress to agree before he could give money to Greece and Turkey.",
               }
           - text:
               {
@@ -359,24 +364,6 @@ blocks:
         options:
           - text:
               {
-                de: "Der Marshallplan soll Europa an die USA binden.",
-                en: "The Marshall Plan is meant to tie Europe to the USA.",
-              }
-            correct: true
-            info: { de: "Richtig. Deshalb lehnte sie die Hilfe ab.", en: "Correct. That is why it refused the aid." }
-          - text:
-              {
-                de: "Das neue Geld im Westen treibt die Spaltung Deutschlands voran.",
-                en: "The new money in the West drives the division of Germany.",
-              }
-            correct: true
-            info:
-              {
-                de: "Richtig. Das warf sie den Westmächten vor.",
-                en: "Correct. It accused the western powers of this.",
-              }
-          - text:
-              {
                 de: "Der Marshallplan will nur helfen und hat keine politischen Ziele.",
                 en: "The Marshall Plan only wants to help and has no political aims.",
               }
@@ -388,6 +375,13 @@ blocks:
               }
           - text:
               {
+                de: "Der Marshallplan soll Europa an die USA binden.",
+                en: "The Marshall Plan is meant to tie Europe to the USA.",
+              }
+            correct: true
+            info: { de: "Richtig. Deshalb lehnte sie die Hilfe ab.", en: "Correct. That is why it refused the aid." }
+          - text:
+              {
                 de: "Das neue Geld im Westen hilft dabei, Deutschland zu einigen.",
                 en: "The new money in the West helps to unite Germany.",
               }
@@ -396,6 +390,17 @@ blocks:
               {
                 de: "Sie sah darin das Gegenteil, nämlich einen Schritt zur Spaltung.",
                 en: "It saw the opposite, namely a step towards division.",
+              }
+          - text:
+              {
+                de: "Das neue Geld im Westen treibt die Spaltung Deutschlands voran.",
+                en: "The new money in the West drives the division of Germany.",
+              }
+            correct: true
+            info:
+              {
+                de: "Richtig. Das warf sie den Westmächten vor.",
+                en: "Correct. It accused the western powers of this.",
               }
         explanation:
           de: Jede Seite warf der anderen vor, Deutschland zu spalten. Wenn du wie eine Historikerin oder ein Historiker arbeitest, prüfst du die Belege für beide Sichten.

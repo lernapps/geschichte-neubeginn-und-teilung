@@ -4,7 +4,7 @@
 archetype: explainer
 phase: commit
 prePushFailures: 0
-failedChecks: { app-content-guide: 1, checks-pass: 6, explainer-readable-without-js: 1, plan-file: 2 }
+failedChecks: { app-content-guide: 1, checks-pass: 9, explainer-readable-without-js: 1, plan-file: 2 }
 ---
 
 # Plan: geschichte-neubeginn-und-teilung, first version

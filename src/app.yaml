@@ -15,3 +15,31 @@ intro:
     You follow the **Brandt family from Frankfurt am Main**. The family is **invented**, but what they go through is based on reports and figures from the time. You also read real sources and see how the map of Germany changes.
 languages: [de, en]
 chapters: [stunde-null, zwei-staaten]
+scope:
+  text:
+    de: |
+      Geschichte der Jahre 1945 bis 1949 in Deutschland: Besatzungszonen und Potsdamer Abkommen, Entnazifizierung, Alltag in der Nachkriegszeit, Beginn des Kalten Krieges mit Marshallplan und Berlin-Blockade, Gründung von Bundesrepublik und DDR sowie das Grundgesetz als Lehre aus Weimar. Die Familie Brandt ist erfunden.
+    en: |
+      History of Germany from 1945 to 1949: occupation zones and the Potsdam Agreement, denazification, everyday life after the war, the start of the Cold War with the Marshall Plan and the Berlin Blockade, the founding of the Federal Republic and the GDR, and the Basic Law as a lesson from Weimar. The Brandt family is invented.
+  out:
+    - {
+        de: "Verlauf des Zweiten Weltkriegs, NS-Herrschaft und Holocaust im Einzelnen",
+        en: "The course of the Second World War, Nazi rule and the Holocaust in detail",
+      }
+    - {
+        de: "Ursachen und Ablauf von Flucht und Vertreibung im Einzelnen",
+        en: "Causes and course of flight and expulsion in detail",
+      }
+    - {
+        de: "Die Weimarer Republik über den Vergleich mit dem Grundgesetz hinaus",
+        en: "The Weimar Republic beyond the comparison with the Basic Law",
+      }
+    - {
+        de: "Die Geschichte von Bundesrepublik und DDR nach 1949, etwa Wirtschaftswunder, Mauerbau und Wiedervereinigung",
+        en: "The history of the Federal Republic and the GDR after 1949, such as the economic miracle, the building of the Wall and reunification",
+      }
+    - { de: "Der Kalte Krieg nach 1949 und außerhalb Europas", en: "The Cold War after 1949 and outside Europe" }
+    - {
+        de: "Die Nachkriegszeit in Österreich und anderen Ländern",
+        en: "The post-war period in Austria and other countries",
+      }

@@ -6,6 +6,11 @@ description:
   de: Wie es 1949 zur Gründung der Bundesrepublik und der DDR kam und wie beide Seiten das erklärten.
   en: How the Federal Republic and the GDR came to be founded in 1949, and how both sides explained it.
 competencies: [doppelte-staatsgruendung]
+scope:
+  de: |
+    Die Seite erklärt, wie 1949 zwei deutsche Staaten entstanden, mit Karten von 1946 (vier Zonen), 1947 (Bizone) und 1949. Die Siegermächte konnten sich über eine Regierung für ganz Deutschland nicht einigen. Die Westmächte wollten nicht länger warten: Die Wirtschaft sollte wachsen und ihre Zonen sollten nicht unter sowjetischen Einfluss geraten. Am 1. Juli 1948 baten sie mit den Frankfurter Dokumenten die Ministerpräsidenten der Länder, eine Verfassung vorzubereiten. Viele deutsche Politiker wollten Freiheit, Demokratie und Wiederaufbau, fürchteten aber eine Festigung der Teilung; deshalb sollte der Weststaat ein Provisorium sein und der Text Grundgesetz heißen. Der Parlamentarische Rat (65 Abgeordnete nur aus den westlichen Ländern) trat am 1. September 1948 in Bonn zusammen; die Landtage, nicht das Volk, stimmten ab; das Grundgesetz trat am 23. Mai 1949 in Kraft, im August wurde der Bundestag gewählt, Adenauer wurde Kanzler. Im Osten bestimmte die SED, die der Sowjetunion folgte und einen sozialistischen Staat wollte, ohne freie Mitentscheidung; der Volkskongress bereitete eine Verfassung vor, am 7. Oktober 1949 entstand die DDR, dargestellt als Antwort auf den Westen. Beide Seiten gaben der anderen die Schuld und beide Staaten wollten für ganz Deutschland sprechen. Die Bundesrepublik entstand aus der amerikanischen, britischen und französischen Zone; das Saarland und West-Berlin gehörten nicht dazu. Die Berlin-Blockade dauerte knapp elf Monate.
+  en: |
+    The page explains how two German states came about in 1949, with maps of 1946 (four zones), 1947 (Bizone) and 1949. The victorious powers could not agree on a government for all Germany. The Western powers did not want to wait any longer: the economy was to grow and their zones were not to fall under Soviet influence. On 1 July 1948, with the Frankfurt Documents, they asked the minister presidents of the states to prepare a constitution. Many German politicians wanted freedom, democracy and reconstruction but feared cementing the division; so the western state was to be provisional and the text was called Basic Law. The Parliamentary Council (65 delegates from the western states only) met in Bonn on 1 September 1948; the state parliaments, not the people, voted on it; the Basic Law took effect on 23 May 1949, the Bundestag was elected in August, Adenauer became chancellor. In the East the SED, which followed the Soviet Union and wanted a socialist state, was in charge, without free participation; the People's Congress prepared a constitution, and on 7 October 1949 the GDR was founded, presented as the answer to the West. Each side blamed the other and both states claimed to speak for all Germany. The Federal Republic was formed from the American, British and French zones; the Saarland and West Berlin were not part of it. The Berlin Blockade lasted just under eleven months.
 blocks:
   - type: section
     id: einstieg
@@ -213,28 +218,6 @@ blocks:
         options:
           - text:
               {
-                de: "Die Westmächte baten die Ministerpräsidenten, eine Verfassung vorzubereiten.",
-                en: "The western powers asked the minister-presidents to prepare a constitution.",
-              }
-            correct: true
-            info:
-              {
-                de: "Richtig. Diese Bitte steht in den Frankfurter Dokumenten.",
-                en: "Correct. This request is in the Frankfurt Documents.",
-              }
-          - text:
-              {
-                de: "Die Gründer sahen den neuen Staat als vorläufig an, bis zur Einheit.",
-                en: "The founders saw the new state as temporary, until unity.",
-              }
-            correct: true
-            info:
-              {
-                de: "Richtig. Deshalb nannten sie den Text Grundgesetz und nicht Verfassung.",
-                en: "Correct. That is why they called the text Basic Law and not constitution.",
-              }
-          - text:
-              {
                 de: "Das Volk stimmte 1949 in einer Volksabstimmung über das Grundgesetz ab.",
                 en: "The people voted on the Basic Law in a referendum in 1949.",
               }
@@ -254,6 +237,28 @@ blocks:
               {
                 de: "Seine Abgeordneten kamen nur aus den Ländern der westlichen Zonen.",
                 en: "Its delegates came only from the federal states of the western zones.",
+              }
+          - text:
+              {
+                de: "Die Westmächte baten die Ministerpräsidenten, eine Verfassung vorzubereiten.",
+                en: "The western powers asked the minister-presidents to prepare a constitution.",
+              }
+            correct: true
+            info:
+              {
+                de: "Richtig. Diese Bitte steht in den Frankfurter Dokumenten.",
+                en: "Correct. This request is in the Frankfurt Documents.",
+              }
+          - text:
+              {
+                de: "Die Gründer sahen den neuen Staat als vorläufig an, bis zur Einheit.",
+                en: "The founders saw the new state as temporary, until unity.",
+              }
+            correct: true
+            info:
+              {
+                de: "Richtig. Deshalb nannten sie den Text Grundgesetz und nicht Verfassung.",
+                en: "Correct. That is why they called the text Basic Law and not constitution.",
               }
         explanation:
           de: "Die Gründer wollten die Teilung nicht für immer festschreiben. Deshalb sollte der Staat nur vorläufig sein, bis Deutschland wieder vereint wäre."

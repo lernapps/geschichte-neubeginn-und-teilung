@@ -6,6 +6,15 @@ description:
   de: Wichtige Grundsätze des Grundgesetzes von 1949 und was man dafür aus der Weimarer Republik gelernt hat.
   en: Important principles of the Basic Law of 1949 and what its authors learned from the Weimar Republic.
 competencies: [grundgesetz]
+scope:
+  de: |
+    Die Seite vergleicht die Weimarer Verfassung mit dem Grundgesetz von 1949 in zwei Schaubildern und erklärt die Lehren daraus. Die Westmächte verlangten Demokratie mit Grundrechten, die Deutschen im Parlamentarischen Rat wollten das auch und Weimars Fehler vermeiden; „Grundgesetz“ hieß der Text, weil der Staat vorläufig sein sollte. Lehren: Der Bundespräsident hat wenig Macht, keine Notverordnungen wie nach Artikel 48, wird von der Bundesversammlung statt vom Volk gewählt und kann den Bundestag nur selten auflösen, etwa nach verlorener Vertrauensfrage. Der Bundestag wählt den Kanzler, der Präsident ernennt ihn; stürzen kann ihn der Bundestag nur durch Wahl eines Nachfolgers (konstruktives Misstrauensvotum), damit Regierungen stabil sind. Grundrechte binden Parlament, Regierung und Gerichte, das Bundesverfassungsgericht wacht darüber. Die Ewigkeitsklausel schützt Artikel 1 und die Grundsätze von Artikel 20. Artikel 1 (Menschenwürde) antwortet auf die Entrechtung und Ermordung im NS-Staat.
+
+    Am Ende urteilt die Seite über die Teilung: Die Siegermächte regierten, die USA und die Sowjetunion misstrauten einander (Marshallplan, neues Geld, Berlin-Blockade), und in Potsdam war keine Teilung in Staaten beschlossen worden. Die Westmächte wollten Wiederaufbau und keinen sowjetischen Einfluss im Westen, Frankreich fürchtete ein starkes Deutschland und machte doch mit; die überfallene Sowjetunion wollte Schutz und Einfluss. Im Westen wollten viele Freiheit und ein besseres Leben und bauten den Staat trotz Furcht vor der Teilung, deshalb vorläufig; im Osten bestimmte die SED. Ein abgewogenes Urteil gibt nicht einer Seite allein die Schuld. Von außen hätte vielleicht Vertrauen zwischen USA und Sowjetunion mit gemeinsamer Regierung und Währung die zwei Staaten verhindert. Gegenwartsbezug: Das Grundgesetz gilt seit 1990 für ganz Deutschland, Artikel 1 und Artikel 3 Absatz 1.
+  en: |
+    The page compares the Weimar constitution with the Basic Law of 1949 in two diagrams and explains the lessons. The Western powers demanded democracy with basic rights; the Germans in the Parliamentary Council wanted this too and wanted to avoid Weimar's mistakes; the text was called Basic Law because the state was to be provisional. Lessons: the Federal President has little power, no emergency decrees like Article 48, is elected by the Federal Convention instead of the people and can only rarely dissolve the Bundestag, for instance after a lost vote of confidence. The Bundestag elects the chancellor and the President appoints them; the Bundestag can only remove the chancellor by electing a successor (constructive vote of no confidence), so that governments are stable. Basic rights bind parliament, government and courts, and the Federal Constitutional Court watches over them. The eternity clause protects Article 1 and the principles of Article 20. Article 1 (human dignity) responds to people being stripped of rights and murdered in the Nazi state.
+
+    At the end the page judges the division: the victorious powers governed, the USA and the Soviet Union mistrusted each other (Marshall Plan, new money, Berlin Blockade), and no division into states had been decided at Potsdam. The Western powers wanted reconstruction and no Soviet influence in the West; France feared a strong Germany but went along; the invaded Soviet Union wanted protection and influence. In the West many wanted freedom and a better life and built the state despite fearing division, hence provisional; in the East the SED was in charge. A balanced judgement does not blame one side alone. From outside, trust between the USA and the Soviet Union with a joint government and currency might have prevented two states. Link to today: the Basic Law has applied to all Germany since 1990, Article 1 and Article 3 paragraph 1.
 blocks:
   - type: section
     id: einstieg
@@ -209,17 +218,6 @@ blocks:
         options:
           - text:
               {
-                de: "Der Bundestag wählt ihn, der Bundespräsident ernennt ihn.",
-                en: "The Bundestag elects him, the Federal President appoints him.",
-              }
-            correct: true
-            info:
-              {
-                de: "Richtig. Der Bundestag entscheidet, der Präsident führt die Entscheidung aus.",
-                en: "Correct. The Bundestag decides, and the President carries out the decision.",
-              }
-          - text:
-              {
                 de: "Das Volk wählt ihn in einer Direktwahl neben der Bundestagswahl.",
                 en: "The people elect him in a direct election alongside the Bundestag election.",
               }
@@ -235,6 +233,17 @@ blocks:
               {
                 de: "So war es in Weimar, wo der Präsident sehr mächtig war.",
                 en: "That was how it was in Weimar, where the president was very powerful.",
+              }
+          - text:
+              {
+                de: "Der Bundestag wählt ihn, der Bundespräsident ernennt ihn.",
+                en: "The Bundestag elects him, the Federal President appoints him.",
+              }
+            correct: true
+            info:
+              {
+                de: "Richtig. Der Bundestag entscheidet, der Präsident führt die Entscheidung aus.",
+                en: "Correct. The Bundestag decides, and the President carries out the decision.",
               }
           - text:
               {
@@ -330,13 +339,6 @@ blocks:
               }
           - text:
               {
-                de: "Neues Geld im Westen und die Berlin-Blockade vertieften den Bruch.",
-                en: "New money in the West and the Berlin blockade deepened the rift.",
-              }
-            correct: true
-            info: { de: "Richtig. Jede Seite gab der anderen die Schuld.", en: "Correct. Each side blamed the other." }
-          - text:
-              {
                 de: "In Potsdam beschlossen die Sieger, vier getrennte Staaten zu gründen.",
                 en: "At Potsdam the victors decided to found four separate states.",
               }
@@ -357,6 +359,13 @@ blocks:
                 de: "Dafür gibt es im Kapitel keinen Beleg. Viele Deutsche fürchteten die Teilung sogar.",
                 en: "There is no evidence for that in the chapter. Many Germans even feared the division.",
               }
+          - text:
+              {
+                de: "Neues Geld im Westen und die Berlin-Blockade vertieften den Bruch.",
+                en: "New money in the West and the Berlin blockade deepened the rift.",
+              }
+            correct: true
+            info: { de: "Richtig. Jede Seite gab der anderen die Schuld.", en: "Correct. Each side blamed the other." }
         explanation:
           de: Die Teilung entstand aus dem Streit der Siegermächte. Die Deutschen in West und Ost machten dabei mit, aber den Rahmen setzten die Siegermächte.
           en: The division grew out of the dispute among the victorious powers. Germans in West and East took part, but the victorious powers set the framework.
@@ -368,17 +377,6 @@ blocks:
         options:
           - text:
               {
-                de: "Die Siegermächte stritten, und West und Ost trieben die Teilung voran.",
-                en: "The victorious powers quarrelled, and West and East pushed the division on.",
-              }
-            correct: true
-            info:
-              {
-                de: "Richtig. Dieses Urteil berücksichtigt, was beide Seiten getan haben.",
-                en: "Correct. This verdict takes into account what both sides did.",
-              }
-          - text:
-              {
                 de: "Die Sowjetunion plante die Teilung von Beginn an und setzte sie durch.",
                 en: "The Soviet Union planned the division from the start and carried it out.",
               }
@@ -387,6 +385,17 @@ blocks:
               {
                 de: "So sahen es die Westmächte. Aber kein Beleg im Kapitel zeigt einen frühen Plan.",
                 en: "That is how the western powers saw it. But no evidence in the chapter shows an early plan.",
+              }
+          - text:
+              {
+                de: "Die Siegermächte stritten, und West und Ost trieben die Teilung voran.",
+                en: "The victorious powers quarrelled, and West and East pushed the division on.",
+              }
+            correct: true
+            info:
+              {
+                de: "Richtig. Dieses Urteil berücksichtigt, was beide Seiten getan haben.",
+                en: "Correct. This verdict takes into account what both sides did.",
               }
           - text:
               {

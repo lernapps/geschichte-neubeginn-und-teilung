@@ -6,6 +6,11 @@ description:
   de: Was Entnazifizierung bedeutete und wie die Siegermächte sie durchführten, am Beispiel eines Fragebogens.
   en: What denazification meant and how the victorious powers carried it out, using a questionnaire.
 competencies: [entnazifizierung]
+scope:
+  de: |
+    Die Seite erklärt die Entnazifizierung: Nationalsozialisten sollten aus Staat, Schulen und Wirtschaft verschwinden und nie wieder Macht bekommen, wie in Potsdam beschlossen. Die Hauptkriegsverbrecher standen ab November 1945 in Nürnberg vor einem Gericht der vier Mächte. In der amerikanischen Zone füllten Millionen Erwachsene einen Fragebogen aus (Beispiel: der erfundene Lehrer Konrad Brandt, NSDAP-Mitglied ohne Amt); ab März 1946 ordneten deutsche Spruchkammern, Gerichte aus Laien, jeden anhand von Angaben und Zeugen ein: Hauptschuldige, Belastete, Minderbelastete, Mitläufer, Entlastete. Davon hing ab, ob jemand weiter arbeiten durfte, deshalb konnte man in Fragebögen etwas verschweigen und viele besorgten sich Persilscheine. Die meisten galten am Ende als Mitläufer. Im Westen wurden die Verfahren milder, weil man im Kalten Krieg die Deutschen als Partner gewinnen wollte und beim Wiederaufbau Fachleute fehlten; Ende der 1940er-Jahre waren sie abgeschlossen. In der sowjetischen Zone gab es Entlassungen und Enteignungen von Großgrundbesitzern und Unternehmern, weil die Sowjetunion die Gesellschaft nach ihrem Vorbild umbauen wollte und diese als Mitverursacher des Nationalsozialismus sah, sowie Speziallager für Verdächtige, auch ohne schwere Schuld. 1948 wurde die Entnazifizierung dort beendet; viele frühere NSDAP-Mitglieder fanden Platz in der SED, weil diese Mitglieder und Fachleute brauchte.
+  en: |
+    The page explains denazification: National Socialists were to disappear from the state, schools and the economy and never hold power again, as decided at Potsdam. The major war criminals stood trial before a court of the four powers in Nuremberg from November 1945. In the American zone millions of adults filled in a questionnaire (example: the invented teacher Konrad Brandt, a Nazi Party member without office); from March 1946 German denazification tribunals made up of lay people classified each person using their statements and witnesses: major offenders, offenders, lesser offenders, followers, exonerated. The group decided whether someone could keep working, so people had reason to leave things out of the questionnaire and many obtained “Persil certificates”. In the end most counted as followers. In the West the proceedings became milder because in the Cold War the Western powers wanted the Germans as partners and specialists were missing for reconstruction; they were finished by the end of the 1940s. In the Soviet zone there were dismissals and expropriation of large landowners and business owners, because the Soviet Union wanted to reshape society on its own model and saw them as having helped make National Socialism possible, as well as special camps for suspects, including people without serious guilt. Denazification was ended there in 1948; many former Nazi Party members found a place in the SED because it needed members and specialists.
 blocks:
   - type: section
     id: einstieg
@@ -65,13 +70,6 @@ blocks:
           de: "Konrad Brandt war nur Mitglied und hatte kein Amt in der Partei. Ein Gesetz von 1946 teilte die Menschen in fünf Gruppen ein: Hauptschuldige, Belastete (schwer beteiligt), Minderbelastete (weniger schwer beteiligt), Mitläufer (nur mitgemacht) und Entlastete (nicht schuldig). Welche passte am ehesten zu ihm?"
           en: "Konrad Brandt was only a member and held no office in the party. A law of 1946 sorted people into five groups: major offenders, offenders (heavily involved), lesser offenders (less heavily involved), followers (only went along) and exonerated persons (not guilty). Which one fitted him best?"
         options:
-          - text: { de: "Mitläufer", en: "Follower" }
-            correct: true
-            info:
-              {
-                de: "So hießen Menschen, die nur mitgemacht hatten, ohne selbst Täter zu sein.",
-                en: "This was the name for people who had only gone along without being perpetrators themselves.",
-              }
           - text: { de: "Belasteter", en: "Offender" }
             correct: false
             info:
@@ -85,6 +83,13 @@ blocks:
               {
                 de: "Dafür hätte er nachweisen müssen, dass er sich gegen die Nationalsozialisten gewehrt hatte.",
                 en: "For that he would have had to prove that he had resisted the National Socialists.",
+              }
+          - text: { de: "Mitläufer", en: "Follower" }
+            correct: true
+            info:
+              {
+                de: "So hießen Menschen, die nur mitgemacht hatten, ohne selbst Täter zu sein.",
+                en: "This was the name for people who had only gone along without being perpetrators themselves.",
               }
           - text: { de: "Hauptschuldiger", en: "Major offender" }
             correct: false
@@ -272,17 +277,6 @@ blocks:
               }
           - text:
               {
-                de: "Fachleute für Verwaltung und Wirtschaft wurden gebraucht.",
-                en: "Experts for administration and business were needed.",
-              }
-            correct: true
-            info:
-              {
-                de: "Ja, denn wer entlassen war, fehlte beim Wiederaufbau.",
-                en: "Yes, because anyone dismissed was missing when the country was rebuilt.",
-              }
-          - text:
-              {
                 de: "Die Siegermächte fanden die Verbrechen nun nicht mehr schlimm.",
                 en: "The victorious powers no longer found the crimes serious.",
               }
@@ -291,6 +285,17 @@ blocks:
               {
                 de: "Nein, die Verbrechen blieben Verbrechen. Das zeigen die Urteile von Nürnberg.",
                 en: "No, the crimes remained crimes. The Nuremberg verdicts show this.",
+              }
+          - text:
+              {
+                de: "Fachleute für Verwaltung und Wirtschaft wurden gebraucht.",
+                en: "Experts for administration and business were needed.",
+              }
+            correct: true
+            info:
+              {
+                de: "Ja, denn wer entlassen war, fehlte beim Wiederaufbau.",
+                en: "Yes, because anyone dismissed was missing when the country was rebuilt.",
               }
           - text:
               {
@@ -313,14 +318,6 @@ blocks:
           en: The American and the Soviet zones proceeded differently. What applied only to the Soviet zone?
         options:
           - text:
-              { de: "Großen Landbesitzern nahm man ihr Eigentum.", en: "Large landowners had their property taken." }
-            correct: true
-            info:
-              {
-                de: "Ja, die Sowjetunion wollte damit zugleich die Gesellschaft umbauen.",
-                en: "Yes, the Soviet Union wanted to remodel society at the same time.",
-              }
-          - text:
               { de: "Spruchkammern mit deutschen Laien entschieden.", en: "Tribunals of German lay people decided." }
             correct: false
             info: { de: "So lief es in der amerikanischen Zone.", en: "That is how it worked in the American zone." }
@@ -331,6 +328,14 @@ blocks:
               {
                 de: "Persilscheine gab es in der amerikanischen Zone.",
                 en: "Persilscheine were used in the American zone.",
+              }
+          - text:
+              { de: "Großen Landbesitzern nahm man ihr Eigentum.", en: "Large landowners had their property taken." }
+            correct: true
+            info:
+              {
+                de: "Ja, die Sowjetunion wollte damit zugleich die Gesellschaft umbauen.",
+                en: "Yes, the Soviet Union wanted to remodel society at the same time.",
               }
           - text:
               {

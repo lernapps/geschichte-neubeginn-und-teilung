@@ -6,6 +6,11 @@ description:
   de: Wie die Siegermächte Deutschland 1945 in Besatzungszonen teilten und was sie in Potsdam beschlossen.
   en: How the victorious powers divided Germany into occupation zones in 1945 and what they decided at Potsdam.
 competencies: [potsdamer-konferenz]
+scope:
+  de: |
+    Die Seite erklärt, wer Deutschland nach dem Krieg regierte. Nach der Kapitulation der Wehrmacht am 8. Mai 1945 gab es keine handlungsfähige Regierung, deshalb übernahmen am 5. Juni die USA, die Sowjetunion, Großbritannien und Frankreich die Regierung. Sie wollten selbst bestimmen, weil Deutschland den Krieg begonnen und viele Länder überfallen hatte. Es entstanden vier Besatzungszonen (Nordwesten britisch, Süden amerikanisch, Südwesten französisch, Osten sowjetisch); Berlin, mitten in der sowjetischen Zone, wurde in vier Sektoren geteilt. Über Fragen für ganz Deutschland sollte der Alliierte Kontrollrat einstimmig entscheiden. In Potsdam (17. Juli bis 2. August 1945) trafen sich Truman, Stalin und Churchill, dann Attlee, ohne Frankreich und ohne Deutsche. Beschlossen wurden: Entmilitarisierung, Entnazifizierung und Demokratisierung; Bestrafung der Hauptkriegsverbrecher (Prozess in Nürnberg ab November 1945); Reparationen, weil der Krieg riesige Schäden angerichtet hatte, jede Macht aus ihrer Zone und die Sowjetunion zusätzlich aus den westlichen Zonen; die Gebiete östlich von Oder und Neiße unter polnischer und sowjetischer Verwaltung, nur vorläufig bis zu einem Friedensvertrag, weil Stalin Ostpolen behalten und Polen dafür deutsche Gebiete bekommen sollte, die USA und Großbritannien die Grenze aber noch nicht festschreiben wollten; die Umsiedlung der Deutschen aus Polen, der Tschechoslowakei und Ungarn, die geordnet und menschlich sein sollte, oft aber gewaltsam war. Die Zonen waren keine Staaten, wirtschaftlich sollte Deutschland ein Ganzes bleiben. Dazu kommen Auszüge aus dem Abkommen, ein Quellenkärtchen (Überrest und Tradition) und die Leitfrage, ob 1945 eine „Stunde Null“ war.
+  en: |
+    The page explains who governed Germany after the war. After the Wehrmacht surrendered on 8 May 1945 there was no government able to act, so on 5 June the USA, the Soviet Union, Britain and France took over government. They wanted to decide themselves because Germany had started the war and attacked many countries. Four occupation zones were created (British in the north-west, American in the south, French in the south-west, Soviet in the east); Berlin, inside the Soviet zone, was divided into four sectors. The Allied Control Council was to decide questions concerning all Germany, unanimously. At Potsdam (17 July to 2 August 1945) Truman, Stalin and Churchill, later Attlee, met, without France and without Germans. They decided on demilitarisation, denazification and democratisation; punishment of the major war criminals (Nuremberg trial from November 1945); reparations because the war had caused enormous damage, each power from its own zone and the Soviet Union additionally from the western zones; the areas east of the Oder and Neisse under Polish and Soviet administration, only provisionally until a peace treaty, because Stalin wanted to keep eastern Poland and Poland was to receive German areas in return, while the USA and Britain did not yet want to fix the border; the resettlement of the Germans from Poland, Czechoslovakia and Hungary, which was to be orderly and humane but was often violent. The zones were not states, and economically Germany was to remain one whole. The page also has extracts from the agreement, a source card (remains and tradition) and the guiding question whether 1945 was a “zero hour”.
 blocks:
   - type: section
     id: einstieg
@@ -312,6 +317,17 @@ blocks:
         options:
           - text:
               {
+                de: "Die neue Grenze an Oder und Neiße gilt ab jetzt endgültig.",
+                en: "The new border on the Oder and Neisse is final from now on.",
+              }
+            correct: false
+            info:
+              {
+                de: "Über die Grenze sollte erst ein Friedensvertrag endgültig entscheiden.",
+                en: "Only a peace treaty was to decide the border for good.",
+              }
+          - text:
+              {
                 de: "Deutschland soll entmilitarisiert und entnazifiziert werden.",
                 en: "Germany is to be demilitarised and denazified.",
               }
@@ -331,17 +347,6 @@ blocks:
               {
                 de: "Ja, so steht es im Abkommen. Die Sowjetunion bekam zusätzlich einen Anteil aus den westlichen Zonen.",
                 en: "Yes, that is what the agreement says. The Soviet Union also got a share from the western zones.",
-              }
-          - text:
-              {
-                de: "Die neue Grenze an Oder und Neiße gilt ab jetzt endgültig.",
-                en: "The new border on the Oder and Neisse is final from now on.",
-              }
-            correct: false
-            info:
-              {
-                de: "Über die Grenze sollte erst ein Friedensvertrag endgültig entscheiden.",
-                en: "Only a peace treaty was to decide the border for good.",
               }
           - text:
               {
@@ -365,6 +370,13 @@ blocks:
         options:
           - text:
               {
+                de: "Polen musste die Gebiete nach einigen Jahren an Deutschland zurückgeben.",
+                en: "Poland had to give the areas back to Germany after a few years.",
+              }
+            correct: false
+            info: { de: "Davon steht nichts im Abkommen.", en: "The agreement says nothing about that." }
+          - text:
+              {
                 de: "Die endgültige Grenze sollte erst ein Friedensvertrag festlegen.",
                 en: "Only a peace treaty was to fix the final border.",
               }
@@ -374,13 +386,6 @@ blocks:
                 de: "Genau, die Siegermächte verschoben die Entscheidung auf später.",
                 en: "Right, the victorious powers put the decision off until later.",
               }
-          - text:
-              {
-                de: "Polen musste die Gebiete nach einigen Jahren an Deutschland zurückgeben.",
-                en: "Poland had to give the areas back to Germany after a few years.",
-              }
-            correct: false
-            info: { de: "Davon steht nichts im Abkommen.", en: "The agreement says nothing about that." }
           - text:
               {
                 de: "Deutsche Behörden verwalteten die Gebiete weiter.",

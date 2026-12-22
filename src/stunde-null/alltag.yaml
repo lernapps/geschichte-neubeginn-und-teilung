@@ -6,6 +6,11 @@ description:
   de: Wie die Menschen nach 1945 lebten und ob 1945 eine „Stunde Null“ war.
   en: How people lived after 1945 and whether 1945 was a “zero hour”.
 competencies: [nachkriegsalltag]
+scope:
+  de: |
+    Die Seite beschreibt den Alltag nach 1945 am Beispiel des Winters 1946/47, mit einem erfundenen Brief von Lotte Brandt. Viele Wohnungen waren zerstört und zugleich kamen Millionen Flüchtlinge und Vertriebene, deshalb wiesen die Behörden Zimmer in fremden Wohnungen zu (Einquartierung), was eng war und Streit brachte. Essen gab es auf Lebensmittelkarten, 1946/47 oft nur 1.000 bis 1.500 Kalorien am Tag, weniger als ein Erwachsener braucht. Es fehlte, weil Fabriken und Bahnen zerstört waren, die Äcker östlich von Oder und Neiße ausfielen und mehr Menschen satt werden mussten. Der Winter war außergewöhnlich kalt und Kohle fehlte. Weil die Karten nicht reichten, um satt zu werden, fuhren Menschen auf Hamsterfahrten zu Bauern und handelten auf dem verbotenen Schwarzmarkt, wo Zigaretten fast wie Geld galten. Anders handeln hätten sie erst bei genug Essen und Kohle können, etwa durch wieder arbeitende Bahnen und Fabriken oder Hilfe von außen. Außerdem beurteilt die Seite die „Stunde Null“: Bruch (Kriegsniederlage, vier Siegermächte regieren, Zonen) und Kontinuität (Mitläufer arbeiten weiter, Hunger und Wohnungsnot dauern an) sind abzuwägen.
+  en: |
+    The page describes everyday life after 1945 using the winter of 1946/47 and an invented letter by Lotte Brandt. Many homes were destroyed while millions of refugees and expellees arrived, so the authorities assigned them rooms in other people's homes (billeting), which was cramped and led to quarrels. Food was rationed by ration cards, in 1946/47 often only 1,000 to 1,500 calories a day, less than an adult needs. It was scarce because factories and railways were destroyed, the fields east of the Oder and Neisse no longer supplied food and more people had to be fed. The winter was exceptionally cold and coal was lacking. Because the rations were not enough, people went on foraging trips to farmers and traded on the illegal black market, where cigarettes counted almost as money. They could only have acted differently with enough food and coal, for instance through working railways and factories or help from outside. The page also judges the “zero hour”: break (defeat, rule by four victorious powers, zones) and continuity (followers keep working, hunger and housing shortage go on) have to be weighed.
 blocks:
   - type: section
     id: einstieg
@@ -68,6 +73,9 @@ blocks:
                 de: "Im dritten Zimmer wohnen Frau Sommer und Paul, die aus Breslau kommen.",
                 en: "Mrs Sommer and Paul, who came from Breslau, live in the third room.",
               }
+          - text: { de: "Das Bezahlen von Reparationen", en: "The payment of reparations" }
+            correct: false
+            info: { de: "Davon steht nichts im Brief.", en: "The letter says nothing about that." }
           - text: { de: "Zu wenig Brennstoff im Haus", en: "Too little fuel to heat" }
             correct: true
             info:
@@ -82,9 +90,6 @@ blocks:
                 de: "Die Mutter gibt die Uhr her, weil Kartoffeln gerade mehr wert sind.",
                 en: "Mother gives up the watch because potatoes matter more just now.",
               }
-          - text: { de: "Das Bezahlen von Reparationen", en: "The payment of reparations" }
-            correct: false
-            info: { de: "Davon steht nichts im Brief.", en: "The letter says nothing about that." }
         explanation:
           de: Viele Familien hatten dieselben drei Sorgen wie Lotte, nämlich Wohnen, Heizen und Essen.
           en: "Many families had the same three worries as Lotte: housing, heating and food."
@@ -224,28 +229,6 @@ blocks:
         options:
           - text:
               {
-                de: "Wer „Mitläufer“ war, durfte oft weiter arbeiten.",
-                en: "Those classed as “followers” often kept working.",
-              }
-            correct: true
-            info:
-              {
-                de: "Menschen aus der Zeit vorher arbeiteten also auch danach, etwa als Lehrer.",
-                en: "So people from the time before went on working afterwards, for example as teachers.",
-              }
-          - text:
-              {
-                de: "Hunger und Wohnungsnot hörten 1945 nicht auf.",
-                en: "Hunger and lack of housing did not end in 1945.",
-              }
-            correct: true
-            info:
-              {
-                de: "Die Not war eine Folge des Krieges und ging noch Jahre weiter.",
-                en: "The hardship came from the war and went on for years.",
-              }
-          - text:
-              {
                 de: "Vier Siegermächte regierten jetzt das Land.",
                 en: "Four victorious powers now governed the country.",
               }
@@ -257,11 +240,33 @@ blocks:
               }
           - text:
               {
+                de: "Wer „Mitläufer“ war, durfte oft weiter arbeiten.",
+                en: "Those classed as “followers” often kept working.",
+              }
+            correct: true
+            info:
+              {
+                de: "Menschen aus der Zeit vorher arbeiteten also auch danach, etwa als Lehrer.",
+                en: "So people from the time before went on working afterwards, for example as teachers.",
+              }
+          - text:
+              {
                 de: "Die Wehrmacht hatte ohne Bedingungen aufgegeben.",
                 en: "The military had surrendered without conditions.",
               }
             correct: false
-            info: { de: "Auch das ist ein Bruch mit der Zeit vorher.", en: "That too is a break with the time before." }
+            info: { de: "Das ist ein Bruch mit der Zeit vorher.", en: "That is a break with the time before." }
+          - text:
+              {
+                de: "Hunger und Wohnungsnot hörten 1945 nicht auf.",
+                en: "Hunger and lack of housing did not end in 1945.",
+              }
+            correct: true
+            info:
+              {
+                de: "Die Not war eine Folge des Krieges und ging noch Jahre weiter.",
+                en: "The hardship came from the war and went on for years.",
+              }
         explanation:
           de: 1945 gab es beides, Bruch und Kontinuität. Ein Urteil muss deshalb beides abwägen.
           en: In 1945 there were both breaks and continuity. So a verdict has to weigh both.
@@ -273,17 +278,6 @@ blocks:
         options:
           - text:
               {
-                de: "Die Regierung wechselte, doch viele Menschen und Nöte blieben.",
-                en: "The government changed, but many people and hardships remained.",
-              }
-            correct: true
-            info:
-              {
-                de: "Ja, dieses Urteil berücksichtigt Bruch und Kontinuität.",
-                en: "Yes, this verdict takes both break and continuity into account.",
-              }
-          - text:
-              {
                 de: "Die Siegermächte beseitigten alle Spuren des Nationalsozialismus sofort.",
                 en: "The victorious powers removed all traces of National Socialism at once.",
               }
@@ -292,6 +286,17 @@ blocks:
               {
                 de: "Nein, die Entnazifizierung dauerte Jahre und ließ viele unbehelligt.",
                 en: "No, denazification took years and left many people untouched.",
+              }
+          - text:
+              {
+                de: "Die Regierung wechselte, doch viele Menschen und Nöte blieben.",
+                en: "The government changed, but many people and hardships remained.",
+              }
+            correct: true
+            info:
+              {
+                de: "Ja, dieses Urteil berücksichtigt Bruch und Kontinuität.",
+                en: "Yes, this verdict takes both break and continuity into account.",
               }
           - text:
               {

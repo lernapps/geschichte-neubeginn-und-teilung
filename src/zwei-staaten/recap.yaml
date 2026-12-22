@@ -3,6 +3,11 @@ title:
   de: Das brauchst du hier
   en: What you need here
 recap: [geschichte/weimarer-verfassung]
+scope:
+  de: |
+    Die Seite wiederholt Vorwissen zur Weimarer Verfassung: Das Volk wählte Reichstag und Reichspräsident. Der Präsident konnte den Kanzler ernennen und entlassen, den Reichstag auflösen und nach Artikel 48 Notverordnungen erlassen, die ohne Beschluss des Parlaments wie Gesetze galten. Seine große Macht war eine Schwäche.
+  en: |
+    The page revises prior knowledge about the Weimar constitution: the people elected the Reichstag and the Reich President. The President could appoint and dismiss the chancellor, dissolve the Reichstag and, under Article 48, issue emergency decrees that applied like laws without a vote by parliament. His great power was a weakness.
 blocks:
   - type: text
     text:

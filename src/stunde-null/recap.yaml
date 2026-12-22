@@ -3,6 +3,11 @@ title:
   de: Das brauchst du hier
   en: What you need here
 recap: [geschichte/kriegsende-1945, geschichte/flucht-und-vertreibung]
+scope:
+  de: |
+    Die Seite wiederholt zwei Dinge als Vorwissen. Der Krieg in Europa endete am 8. Mai 1945 damit, dass die Wehrmacht ohne Bedingungen kapitulierte; einen Friedensvertrag gab es 1945 nicht. Die Bilanz: zerstörte Städte, Millionen Tote, Verwundete und Heimatlose. Etwa 12 bis 14 Millionen Deutsche flohen vor der Front oder wurden vertrieben, weil die Staaten im Osten sie nicht mehr im Land haben wollten. Sie verloren Haus und Besitz und kamen oft mit wenig in Gebiete, die selbst zerstört waren.
+  en: |
+    The page revises two things learners should already know. The war in Europe ended on 8 May 1945 with the Wehrmacht surrendering unconditionally; there was no peace treaty in 1945. The toll: destroyed cities, millions dead, wounded or homeless. About 12 to 14 million Germans fled from the front or were expelled because the states in the east no longer wanted them in their countries. They lost homes and property and often arrived with little in areas that were themselves destroyed.
 blocks:
   - type: text
     text:
