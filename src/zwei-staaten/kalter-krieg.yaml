@@ -15,8 +15,8 @@ blocks:
   - type: section
     id: einstieg
     title:
-      de: Zwei Sieger, zwei Ziele
-      en: Two victors, two aims
+      de: Zwei Siegermächte, zwei Ziele
+      en: Two victorious powers, two aims
     blocks:
       - type: text
         text:
@@ -36,7 +36,7 @@ blocks:
         component: ZeitstrahlAnzeige
         props:
           massstab: gross
-          abschnitt: { von: 1945, bis: 1949, name: { de: "Zwei Staaten", en: "Two states" } }
+          abschnitt: { von: 1945, bis: 1949, name: { de: "Neubeginn und Teilung", en: "New beginning and division" } }
           frueher:
             - { name: { de: "Kriegsende", en: "End of the war" }, jahr: 1945 }
           ereignisse:
@@ -68,11 +68,11 @@ blocks:
           de: |
             **Gemeinsam gegen Hitler.** Im Zweiten Weltkrieg kämpften die USA, Großbritannien und die Sowjetunion zusammen, weil alle drei Hitler besiegen wollten. Nach dem Sieg fehlte dieser gemeinsame Gegner. Jetzt zeigte sich, wie verschieden ihre Ziele waren.
 
-            **Was die Sowjetunion wollte.** Deutschland hatte die Sowjetunion überfallen. Millionen Menschen dort waren gestorben, und viele Städte lagen in Trümmern. So etwas sollte nie wieder geschehen. Deshalb wollte die Sowjetunion einen Gürtel befreundeter Staaten als Schutz. In den Ländern, die ihre Armee besetzt hielt, sorgte sie für kommunistische Regierungen.
+            **Was die Sowjetunion wollte.** Deutschland hatte die Sowjetunion überfallen. Millionen Menschen dort waren gestorben, und viele Städte lagen in Trümmern. So etwas sollte nie wieder geschehen. Deshalb wollte die Sowjetunion einen Gürtel befreundeter Staaten als Schutz. In den Staaten, die ihre Armee besetzt hielt, sorgte sie für kommunistische Regierungen.
 
             **Was heißt kommunistisch?** Kommunisten wollen, dass Fabriken und Land nicht einzelnen Besitzern gehören. In den Staaten, die sie damals regierten, hatte nur eine Partei die Macht. Solche Staaten nennt man auch sozialistisch.
 
-            **Was die USA und Großbritannien wollten.** Sie wollten Länder mit Demokratie und freier Wirtschaft. Mit solchen Ländern konnten sie auch Handel treiben. Deshalb fürchteten sie, die Sowjetunion werde ihre Macht immer weiter in Europa ausdehnen.
+            **Was die USA und Großbritannien wollten.** Sie wollten Staaten mit Demokratie und freier Wirtschaft. Mit solchen Staaten konnten sie auch Handel treiben. Deshalb fürchteten sie, die Sowjetunion werde ihre Macht immer weiter in Europa ausdehnen.
 
             **Aus Misstrauen wird Gegnerschaft.** Jede Seite sah in den Schritten der anderen eine Gefahr. Im März 1946 sagte der britische Politiker Churchill, ein „Eiserner Vorhang“ teile Europa. Er meinte eine Grenze, hinter der die Sowjetunion bestimmte. Aus dem Misstrauen wurde der **Kalte Krieg**: Die Gegner bildeten zwei Lager und bekämpften sich, aber ohne offenen Krieg gegeneinander.
           en: |
@@ -98,7 +98,7 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Wie erklärten die Gegner selbst, was sie taten? Zuerst liest du zwei Reden aus den USA. Präsident Truman wollte Geld für Griechenland und die Türkei, weil er dort den Einfluss der Kommunisten stoppen wollte. Sein Versprechen, bedrohten Ländern zu helfen, nennt man die **Truman-Doktrin**. Außenminister Marshall wollte Europa beim Wiederaufbau helfen."
+          de: "Wie erklärten die Gegner selbst, was sie taten? Zuerst liest du zwei Reden aus den USA. Präsident Truman wollte Geld für Griechenland und die Türkei, weil er dort den Einfluss der Kommunisten stoppen wollte. Sein Versprechen, bedrohten Staaten zu helfen, nennt man die **Truman-Doktrin**. Außenminister Marshall wollte Europa beim Wiederaufbau helfen."
           en: "How did the opponents themselves explain what they did? First you read two speeches from the USA. President Truman wanted money for Greece and Turkey because he wanted to stop the influence of the communists there. His promise to help threatened countries is called the **Truman Doctrine**. Secretary of State Marshall wanted to help Europe to rebuild."
       - type: quote
         text:
@@ -127,33 +127,45 @@ blocks:
         licence: "gemeinfrei"
       - type: text
         text:
-          de: "Die Tabelle beantwortet die Frage: Wer sprach wann zu wem, und warum? Ein **Überrest** ist eine Quelle, die direkt aus dem Geschehen stammt. Eine **Tradition** wurde geschrieben, um später Lebenden etwas zu berichten."
-          en: "The table answers this question: who spoke to whom, when and why? A **remnant** is a source that comes directly from the events themselves. A **tradition** was written to tell people later on about something."
+          de: "Die beiden Tabellen beantworten die Frage: Wer sprach wann zu wem, und warum? Ein **Überrest** ist eine Quelle, die direkt aus dem Geschehen stammt. Eine **Tradition** wurde geschrieben, um später Lebenden etwas zu berichten."
+          en: "The two tables answer this question: who spoke to whom, when and why? A **remnant** is a source that comes directly from the events themselves. A **tradition** was written to tell people later on about something."
       - type: table
-        caption: { de: "Quellenkärtchen zu beiden Reden", en: "Source card for both speeches" }
+        caption: { de: "Quellenkärtchen zur Rede von Truman", en: "Source card for Truman's speech" }
         header:
           - { de: "Frage", en: "Question" }
-          - { de: "Truman", en: "Truman" }
-          - { de: "Marshall", en: "Marshall" }
+          - { de: "Antwort", en: "Answer" }
         rowHeaders: true
         rows:
           - - { de: "Was?", en: "What?" }
             - { de: "Rede", en: "Speech" }
-            - { de: "Rede", en: "Speech" }
           - - { de: "Wer?", en: "Who?" }
             - { de: "US-Präsident", en: "US President" }
-            - { de: "US-Außenminister", en: "US Secretary of State" }
           - - { de: "Wann?", en: "When?" }
             - { de: "März 1947", en: "March 1947" }
-            - { de: "Juni 1947", en: "June 1947" }
           - - { de: "Für wen?", en: "For whom?" }
             - { de: "Den Kongress", en: "Congress" }
-            - { de: "Studierende und die Öffentlichkeit", en: "Students and the public" }
           - - { de: "Warum?", en: "Why?" }
             - { de: "Geld für Griechenland und die Türkei gewinnen", en: "To win money for Greece and Turkey" }
-            - { de: "Ein Hilfsprogramm für Europa anstoßen", en: "To start an aid programme for Europe" }
           - - { de: "Überrest oder Tradition?", en: "Remnant or tradition?" }
             - { de: "Überrest", en: "Remnant" }
+      - type: table
+        caption: { de: "Quellenkärtchen zur Rede von Marshall", en: "Source card for Marshall's speech" }
+        header:
+          - { de: "Frage", en: "Question" }
+          - { de: "Antwort", en: "Answer" }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Rede", en: "Speech" }
+          - - { de: "Wer?", en: "Who?" }
+            - { de: "US-Außenminister", en: "US Secretary of State" }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "Juni 1947", en: "June 1947" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Studierende und die Öffentlichkeit", en: "Students and the public" }
+          - - { de: "Warum?", en: "Why?" }
+            - { de: "Ein Hilfsprogramm für Europa anstoßen", en: "To start an aid programme for Europe" }
+          - - { de: "Überrest oder Tradition?", en: "Remnant or tradition?" }
             - { de: "Überrest", en: "Remnant" }
       - type: text
         text:
@@ -180,7 +192,7 @@ blocks:
       - type: text
         text:
           de: |
-            **Der Marshallplan.** Aus Marshalls Vorschlag wurde der **Marshallplan**: Ab 1948 gaben die USA den Ländern Westeuropas Hilfe im Wert von mehr als 12 Milliarden Dollar. Auch die westlichen Zonen Deutschlands bekamen davon. Die USA halfen, weil sie fürchteten, dass Menschen in Hunger und Not dem Kommunismus folgen. Außerdem brauchten sie ein Europa, das wieder bei ihnen einkaufen konnte.
+            **Der Marshallplan.** Aus Marshalls Vorschlag wurde der **Marshallplan**: Ab 1948 gaben die USA den Staaten Westeuropas Hilfe im Wert von mehr als 12 Milliarden Dollar. Auch die westlichen Zonen Deutschlands bekamen davon. Die USA halfen, weil sie fürchteten, dass Menschen in Hunger und Not dem Kommunismus folgen. Außerdem brauchten sie ein Europa, das wieder bei ihnen einkaufen konnte.
 
             Die Sowjetunion lehnte die Hilfe ab. Sie glaubte, die USA wollten Europa damit an sich binden.
           en: |
@@ -206,7 +218,7 @@ blocks:
       - type: text
         text:
           de: |
-            **Die Zonen rücken auseinander.** Die USA, Großbritannien und Frankreich nennt man zusammen die **Westmächte**. Die USA und Großbritannien legten 1947 ihre Zonen wirtschaftlich zusammen. Die Wirtschaft dort sollte wieder laufen, damit beide Länder weniger für die Versorgung der Menschen zahlen mussten. Frankreich zögerte: Es war von Deutschland angegriffen worden und wollte kein starkes Deutschland. Erst später machte es mit, auch weil es im Kalten Krieg die USA an seiner Seite brauchte.
+            **Die Zonen rücken auseinander.** Die USA, Großbritannien und Frankreich nennt man zusammen die **Westmächte**. Die USA und Großbritannien legten 1947 ihre Zonen wirtschaftlich zusammen. Die Wirtschaft dort sollte wieder laufen, damit beide Staaten weniger für die Versorgung der Menschen zahlen mussten. Frankreich zögerte: Es war von Deutschland angegriffen worden und wollte kein starkes Deutschland. Erst später machte es mit, auch weil es im Kalten Krieg die USA an seiner Seite brauchte.
 
             **Neues Geld.** Das alte Geld war fast nichts mehr wert, deshalb blühte der Schwarzmarkt. Am 20. Juni 1948 führten die Westmächte in den westlichen Zonen eine neue Währung ein, die D-Mark. Damit galt im Westen anderes Geld als im Osten. Die Sowjetunion sah darin einen Schritt zur Spaltung Deutschlands. Am 23. Juni führte sie in ihrer Zone eigenes neues Geld ein.
 
@@ -266,7 +278,7 @@ blocks:
             correct: false
             info:
               {
-                de: "Truman bot in der Rede keine Verhandlungen an. Er wollte bedrohten Ländern helfen.",
+                de: "Truman bot in der Rede keine Verhandlungen an. Er wollte bedrohten Staaten helfen.",
                 en: "Truman offered no negotiations in the speech. He wanted to help threatened countries.",
               }
           - text:
@@ -293,7 +305,7 @@ blocks:
               }
           - text:
               {
-                de: "Er wollte die Zustimmung für Hilfe an bedrohte Länder gewinnen.",
+                de: "Er wollte die Zustimmung für Hilfe an bedrohte Staaten gewinnen.",
                 en: "He wanted to win approval for aid to threatened countries.",
               }
             correct: true

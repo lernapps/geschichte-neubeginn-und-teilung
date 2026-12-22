@@ -14,8 +14,8 @@
   mehr: { de: lösen, en: dissolve }
   partikel:
     {
-      de: "nur nach einer verlorenen Vertrauensfrage auf (Art. 68)",
-      en: "only after a lost vote of confidence (Art. 68)",
+      de: "nur selten auf, etwa nach einer verlorenen Vertrauensfrage (Art. 68)",
+      en: "only rarely, for example after a lost vote of confidence (Art. 68)",
     }
 - id: kontrolliert
   text: { de: kontrolliert, en: reviews }

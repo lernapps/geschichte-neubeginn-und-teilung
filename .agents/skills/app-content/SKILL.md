@@ -39,6 +39,12 @@ Quelle einordnen: `single-choice` mit `quote` als Material (`kalter-krieg`, `kk-
 
 Komponenten aus `vorgaben` (Herkunft im Dateikopf): `KarteAnzeige` (G-02) mit Daten `deutschland-grundkarte`, `zonen-gebiete`, `zonen-orte` (Gebiete per `.vibe/sketches/zonen.py` aus Näherungen erzeugt, vereinfacht), `SchaubildAnzeige` (G-03) mit `verfassung-weimar-*` (Herkunft geschichte-weimarer-republik) und `verfassung-gg-*` (eigen), `ZeitstrahlAnzeige` (G-01). Fotos in `src/images/` mit Nachweis aus `bilder/geschichte-neubeginn-und-teilung/nachweis.yaml`; fehlende Originale (Fragebogen, DDR-Gründung, Grundgesetz-Unterzeichnung) werden beschrieben und verlinkt.
 
+Eine Zeile je Komponente (Name · eingeführt auf · Bedienung · Begriffe · Beschriftungen). Nur die Einführungsseite erklärt die Komponente, spätere Seiten nennen die Aufgabe.
+
+- `ZeitstrahlAnzeige` · `stunde-null/zonen` · keine Bedienung · „Zeitleiste“, „Ausschnitt“ · „Maßstab: große Zeitleiste“, Abschnitt „Neubeginn und Teilung“, „Eingetragen:“, „Davor schon eingetragen:“ (nur „Kriegsende“).
+- `KarteAnzeige` · `stunde-null/zonen` · Knöpfe über der Karte schalten den Zeitpunkt um (Pfeiltasten) · „Gebiet“, „Zone“, „neu“ · „Gebiete:“, „Orte:“, `neuLegende` = „neu“; kurze Namen in der Karte („Östlich von Oder und Neiße“, „Bundesrepublik“, „DDR“, Kürzel „BR“, nicht „BRD“).
+- `SchaubildAnzeige` · `zwei-staaten/grundgesetz` · keine Bedienung, schmal ohne Pfeile · „Schaubild“, „Kasten“ · „Schaubild 1/2: …“, „Die Pfeile als Sätze:“, „Volk“, „Amt“, „Versammlung“, „Staatsoberhaupt“; Artikelnummer im Satz unter dem Bild; Kastentexte kurz, sonst laufen sie über.
+
 ## Sources
 
 Lernlandkarte Geschichte; Fachliteratur zu Potsdamer Abkommen, Entnazifizierung, Truman-Doktrin, Marshallplan, Währungsreform, Berlin-Blockade, Grundgesetz. Wörtliche Zitate nur kurz und amtlich (Truman 12.3.1947, Marshall 5.6.1947, Grundgesetz Art. 1); Potsdam und Fragebogen als Nacherzählung bzw. Nachbildung gekennzeichnet. Zahlen mit Spanne (Flüchtlinge 12–14 Millionen, Kalorien 1.000–1.500). Ungeprüft: Internetzugang war eingeschränkt, Fakten aus Fachwissen.

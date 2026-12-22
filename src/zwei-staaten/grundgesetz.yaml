@@ -30,12 +30,16 @@ blocks:
             Die Weimarer Demokratie hatte 1933 ein Ende gefunden, und danach herrschten die Nationalsozialisten. Wer 1949 neue Regeln schrieb, wollte das nicht noch einmal erleben. Auf dieser Seite lernst du Grundsätze des Grundgesetzes kennen und die Lehren, die darin stecken.
 
             Die beiden Schaubilder beantworten die Frage: Wer hat in Weimar und wer im Grundgesetz wie viel Macht? Achte darauf, wer wen wählt, wer wen entlassen oder stürzen kann und wer wen auflösen darf.
+
+            So liest du ein Schaubild: Jeder Kasten ist ein Amt oder eine Gruppe, die Legende erklärt die Farben. Reichstag und Bundestag sind die Parlamente. Die Sätze darunter sagen, wer was mit wem tut. Auf breiten Bildschirmen zeigen Pfeile dasselbe. Zu bedienen gibt es nichts.
           en: |
             **Key question: what did the Basic Law learn from the Weimar Republic?**
 
             The Weimar democracy had come to an end in 1933, and after that the Nazis ruled. Those who wrote new rules in 1949 did not want to go through that again. On this page you get to know principles of the Basic Law and the lessons behind them.
 
             The two diagrams answer this question: who has how much power in Weimar and who under the Basic Law? Watch who elects whom, who can dismiss or topple whom and who may dissolve whom.
+
+            How to read a diagram: each box is an office or a group, and the key explains the colours. Reichstag and Bundestag are the parliaments. The sentences below say who does what to whom. On wide screens arrows show the same. There is nothing to operate.
       - type: vue-component
         component: SchaubildAnzeige
         props:
@@ -72,8 +76,8 @@ blocks:
             weg: { de: "bis", en: "until" }
             wegSatz: { de: "{satz} (Nicht mehr seit {datum}.)", en: "{satz} (No longer since {datum}.)" }
         nojs:
-          de: "Schaubild des Grundgesetzes: Das Volk wählt den Bundestag. Der Bundestag wählt den Bundeskanzler, und der Bundespräsident ernennt ihn. Der Bundestag kann den Kanzler nur durch die Wahl eines Nachfolgers stürzen. Der Bundespräsident kann den Bundestag nur nach einer verlorenen Vertrauensfrage auflösen. Das Bundesverfassungsgericht kontrolliert den Bundestag."
-          en: "Diagram of the Basic Law: the people elect the Bundestag. The Bundestag elects the Chancellor and the Federal President appoints him. The Bundestag can topple the Chancellor only by electing a successor. The Federal President can dissolve the Bundestag only after a lost vote of confidence. The Federal Constitutional Court reviews the Bundestag."
+          de: "Schaubild des Grundgesetzes: Das Volk wählt den Bundestag. Der Bundestag wählt den Bundeskanzler, und der Bundespräsident ernennt ihn. Der Bundestag kann den Kanzler nur durch die Wahl eines Nachfolgers stürzen. Der Bundespräsident kann den Bundestag nur selten auflösen, etwa nach einer verlorenen Vertrauensfrage. Das Bundesverfassungsgericht kontrolliert den Bundestag."
+          en: "Diagram of the Basic Law: the people elect the Bundestag. The Bundestag elects the Chancellor and the Federal President appoints him. The Bundestag can topple the Chancellor only by electing a successor. The Federal President can dissolve the Bundestag only rarely, for example after a lost vote of confidence. The Federal Constitutional Court reviews the Bundestag."
   - type: section
     id: erklaerung
     title:
@@ -203,8 +207,8 @@ blocks:
                 },
               right:
                 {
-                  de: "Die Auflösung ist nur nach einer verlorenen Vertrauensfrage möglich",
-                  en: "Dissolution is possible only after a lost vote of confidence",
+                  de: "Die Auflösung ist nur selten möglich, etwa nach einer verlorenen Vertrauensfrage",
+                  en: "Dissolution is possible only rarely, for example after a lost vote of confidence",
                 },
             }
         explanation:
@@ -339,14 +343,14 @@ blocks:
               }
           - text:
               {
-                de: "In Potsdam beschlossen die Sieger, vier getrennte Staaten zu gründen.",
-                en: "At Potsdam the victors decided to found four separate states.",
+                de: "In Potsdam beschlossen die Siegermächte, vier getrennte Staaten zu gründen.",
+                en: "At Potsdam the victorious powers decided to found four separate states.",
               }
             correct: false
             info:
               {
-                de: "In Potsdam ging es um Besatzungszonen, nicht um eigene Staaten. Gemeinsame Fragen sollten die Sieger zusammen entscheiden.",
-                en: "Potsdam was about occupation zones, not separate states. The victors were to decide common questions together.",
+                de: "In Potsdam ging es um Besatzungszonen, nicht um eigene Staaten. Gemeinsame Fragen sollten die Siegermächte zusammen entscheiden.",
+                en: "Potsdam was about occupation zones, not separate states. The victorious powers were to decide common questions together.",
               }
           - text:
               {

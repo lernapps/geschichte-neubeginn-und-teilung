@@ -2,13 +2,13 @@
 # Angelegt in lernapps/geschichte-weimarer-republik (#520); #521 und #524 übernehmen die drei Dateien verfassung-weimar-*.yaml.
 - id: volk
   art: volk
-  platz: unten
+  platz: unten-links
   name:
     de: Wahlberechtigte
     en: Voters
   zeile:
-    de: Männer und Frauen ab 20 Jahren
-    en: men and women from age 20
+    de: alle ab 20 Jahren
+    en: everyone from age 20
   satzVon:
     de: Die Wahlberechtigten
     en: The voters
@@ -23,8 +23,8 @@
     de: Reichstag
     en: Reichstag
   zeile:
-    de: Parlament, Wahl alle 4 Jahre
-    en: parliament, elected every 4 years
+    de: Wahl alle 4 Jahre
+    en: elected every 4 years
   satzVon:
     de: Der Reichstag
     en: The Reichstag
@@ -63,7 +63,7 @@
     en: the Chancellor
 - id: notverordnung
   art: amt
-  platz: mitte
+  platz: unten-rechts
   name:
     de: Notverordnungen
     en: Emergency decrees
