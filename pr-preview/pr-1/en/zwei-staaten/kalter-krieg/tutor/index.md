@@ -43,7 +43,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 How the allies USA and Soviet Union became opponents after 1945, and what this meant for Germany.
 
-### Two victors, two aims
+### Two victorious powers, two aims
 
 **Key question of the chapter: how did two German states come about in 1949?**
 
@@ -77,16 +77,25 @@ How did the opponents themselves explain what they did? First you read two speec
 >
 > – George C. Marshall, Speech at Harvard University, 5 June 1947, 1947
 
-The table answers this question: who spoke to whom, when and why? A **remnant** is a source that comes directly from the events themselves. A **tradition** was written to tell people later on about something.
+The two tables answer this question: who spoke to whom, when and why? A **remnant** is a source that comes directly from the events themselves. A **tradition** was written to tell people later on about something.
 
-Source card for both speeches:
-- Question | Truman | Marshall
-- What? | Speech | Speech
-- Who? | US President | US Secretary of State
-- When? | March 1947 | June 1947
-- For whom? | Congress | Students and the public
-- Why? | To win money for Greece and Turkey | To start an aid programme for Europe
-- Remnant or tradition? | Remnant | Remnant
+Source card for Truman's speech:
+- Question | Answer
+- What? | Speech
+- Who? | US President
+- When? | March 1947
+- For whom? | Congress
+- Why? | To win money for Greece and Turkey
+- Remnant or tradition? | Remnant
+
+Source card for Marshall's speech:
+- Question | Answer
+- What? | Speech
+- Who? | US Secretary of State
+- When? | June 1947
+- For whom? | Students and the public
+- Why? | To start an aid programme for Europe
+- Remnant or tradition? | Remnant
 
 **The view of the Soviet Union:** The Soviet Union saw the plans of the USA as an attack on its influence. The third source shows this. The Soviet politician Zhdanov gave this report to communist parties of Europe in September 1947. It is a remnant too. Zhdanov divides the world into two camps, that is, two groups of states. He calls states “imperialist” if they want to rule over others.
 

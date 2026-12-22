@@ -47,13 +47,13 @@ Wie die Siegermächte Deutschland 1945 in Besatzungszonen teilten und was sie in
 
 **Leitfrage des Kapitels: War 1945 wirklich eine „Stunde Null“?** Mit „Stunde Null“ ist gemeint: Alles fängt ganz neu an.
 
-Deutschland hat 1945 den Krieg verloren. Wer regiert das Land jetzt? Das klärst du auf dieser Seite. Danach kannst du erklären, wie die Siegermächte, also die Länder, die den Krieg gewonnen hatten, Deutschland aufteilten und was sie in Potsdam beschlossen.
+Deutschland hat 1945 den Krieg verloren. Wer regiert das Land jetzt? Das klärst du auf dieser Seite. Danach kannst du erklären, wie die Siegermächte, also die Staaten, die den Krieg gewonnen hatten, Deutschland aufteilten und was sie in Potsdam beschlossen.
 
-Wann spielt das, worum es hier geht? Das zeigt dir der Zeitstrahl.
+Wann spielt das, worum es hier geht? Das zeigt dir die Zeitleiste. Oben reicht sie von der Urgeschichte bis heute, ein dunkler Balken markiert unsere Jahre. Darunter vergrößert der Ausschnitt diese Jahre: Die Nummern findest du in der Liste darunter wieder. Zu bedienen gibt es hier nichts.
 
 Interaktiv: Große Zeitleiste mit den Jahren 1945 bis 1949. Eingetragen sind die Potsdamer Konferenz 1945, das neue Geld 1948 und die Gründung zweier Staaten 1949.
 
-Wie änderte sich die Karte Deutschlands von Mai bis Sommer 1945? Die Karte zeigt beide Zeitpunkte. Schalte zwischen ihnen um und achte darauf, wo die Grenzen verlaufen.
+Wie änderte sich die Karte Deutschlands von Mai bis Sommer 1945? Mit den Knöpfen über der Karte schaltest du zwischen den beiden Zeitpunkten um. Jedes Gebiet hat eine Farbe und ein Muster, die Liste darunter nennt die Namen. Ein dicker Rand und das Wort „neu“ zeigen, was seit dem Zeitpunkt davor dazugekommen ist. Achte darauf, wo die Grenzen verlaufen.
 
 Interaktiv: Karte von Deutschland 1945. Im Mai gehört das ganze Land zum Deutschen Reich. Im Sommer teilen es die Siegermächte in eine amerikanische (Süden), britische (Nordwesten), französische (Südwesten) und sowjetische Zone (Osten). Die Gebiete östlich von Oder und Neiße verwalten Polen und die Sowjetunion.
 
@@ -61,7 +61,7 @@ Interaktiv: Karte von Deutschland 1945. Im Mai gehört das ganze Land zum Deutsc
 
 **Keine Regierung mehr.** Am 8. Mai 1945 kapituliert die Wehrmacht, das deutsche Militär: Sie gibt auf. Deutschland hat den Krieg verloren und keine Regierung mehr, die handeln kann. Deshalb übernehmen am 5. Juni 1945 die vier Siegermächte die Regierung: die USA, die Sowjetunion, Großbritannien und Frankreich.
 
-**Warum die Siegermächte selbst regieren.** Deutschland hatte den Krieg begonnen und viele Länder überfallen. Das sollte nie wieder geschehen. Deshalb wollten die Siegermächte selbst bestimmen, was in Deutschland passiert.
+**Warum die Siegermächte selbst regieren.** Deutschland hatte den Krieg begonnen und viele Staaten überfallen. Das sollte nie wieder geschehen. Deshalb wollten die Siegermächte selbst bestimmen, was in Deutschland passiert.
 
 **Vier Zonen.** Die Siegermächte teilen das Land in vier **Besatzungszonen**. In jeder Zone regiert eine von ihnen. Die Hauptstadt Berlin liegt mitten in der sowjetischen Zone. Trotzdem wird sie eigens geteilt, in vier Teile, die Sektoren heißen.
 

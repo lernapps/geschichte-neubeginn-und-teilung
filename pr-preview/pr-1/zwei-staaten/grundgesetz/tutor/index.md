@@ -51,9 +51,11 @@ Die Weimarer Demokratie hatte 1933 ein Ende gefunden, und danach herrschten die 
 
 Die beiden Schaubilder beantworten die Frage: Wer hat in Weimar und wer im Grundgesetz wie viel Macht? Achte darauf, wer wen wählt, wer wen entlassen oder stürzen kann und wer wen auflösen darf.
 
+So liest du ein Schaubild: Jeder Kasten ist ein Amt oder eine Gruppe, die Legende erklärt die Farben. Reichstag und Bundestag sind die Parlamente. Die Sätze darunter sagen, wer was mit wem tut. Auf breiten Bildschirmen zeigen Pfeile dasselbe. Zu bedienen gibt es nichts.
+
 Interaktiv: Schaubild der Weimarer Verfassung: Das Volk wählt Reichstag und Reichspräsident. Der Reichspräsident ernennt und entlässt den Reichskanzler, löst den Reichstag auf und erlässt Notverordnungen. Der Reichstag kann den Kanzler stürzen und Notverordnungen aufheben.
 
-Interaktiv: Schaubild des Grundgesetzes: Das Volk wählt den Bundestag. Der Bundestag wählt den Bundeskanzler, und der Bundespräsident ernennt ihn. Der Bundestag kann den Kanzler nur durch die Wahl eines Nachfolgers stürzen. Der Bundespräsident kann den Bundestag nur nach einer verlorenen Vertrauensfrage auflösen. Das Bundesverfassungsgericht kontrolliert den Bundestag.
+Interaktiv: Schaubild des Grundgesetzes: Das Volk wählt den Bundestag. Der Bundestag wählt den Bundeskanzler, und der Bundespräsident ernennt ihn. Der Bundestag kann den Kanzler nur durch die Wahl eines Nachfolgers stürzen. Der Bundespräsident kann den Bundestag nur selten auflösen, etwa nach einer verlorenen Vertrauensfrage. Das Bundesverfassungsgericht kontrolliert den Bundestag.
 
 ### Was sich geändert hat
 
@@ -113,7 +115,7 @@ Frag dich: Wo begegnet dir dieser Grundsatz in deinem Alltag?
 
 - Aufgabe: Welche Lehre zog das Grundgesetz aus welcher Schwäche der Weimarer Verfassung? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Der Reichspräsident konnte mit Notverordnungen ohne den Reichstag regieren – Der Bundespräsident hat keine Notverordnungen wie Artikel 48; Regierungen konnten leicht gestürzt werden – Wer den Kanzler stürzen will, muss zugleich einen Nachfolger wählen; Gesetze konnten Grundrechte leicht einschränken – Auch neue Gesetze müssen die Grundrechte achten, ein Gericht wacht darüber; Der Präsident konnte den Reichstag leicht auflösen – Die Auflösung ist nur nach einer verlorenen Vertrauensfrage möglich
+- Lösung: Der Reichspräsident konnte mit Notverordnungen ohne den Reichstag regieren – Der Bundespräsident hat keine Notverordnungen wie Artikel 48; Regierungen konnten leicht gestürzt werden – Wer den Kanzler stürzen will, muss zugleich einen Nachfolger wählen; Gesetze konnten Grundrechte leicht einschränken – Auch neue Gesetze müssen die Grundrechte achten, ein Gericht wacht darüber; Der Präsident konnte den Reichstag leicht auflösen – Die Auflösung ist nur selten möglich, etwa nach einer verlorenen Vertrauensfrage
 - Erklärung: Jede Lehre soll einen Fehler verhindern, der die Demokratie in Weimar geschwächt hatte.
 - Link: [../?via=tutor#gg-lehren](../?via=tutor#gg-lehren)
 
@@ -149,7 +151,7 @@ Frag dich: Wo begegnet dir dieser Grundsatz in deinem Alltag?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Der Streit um den Marshallplan trennte die Wirtschaft in West und Ost. – Richtig. Die westlichen Zonen bekamen die Hilfe, die Sowjetunion lehnte sie ab.
-  - ✗ In Potsdam beschlossen die Sieger, vier getrennte Staaten zu gründen. – In Potsdam ging es um Besatzungszonen, nicht um eigene Staaten. Gemeinsame Fragen sollten die Sieger zusammen entscheiden.
+  - ✗ In Potsdam beschlossen die Siegermächte, vier getrennte Staaten zu gründen. – In Potsdam ging es um Besatzungszonen, nicht um eigene Staaten. Gemeinsame Fragen sollten die Siegermächte zusammen entscheiden.
   - ✗ Schon 1945 forderten die meisten Deutschen zwei getrennte Staaten. – Dafür gibt es im Kapitel keinen Beleg. Viele Deutsche fürchteten die Teilung sogar.
   - ✓ Neues Geld im Westen und die Berlin-Blockade vertieften den Bruch. – Richtig. Jede Seite gab der anderen die Schuld.
 - Lösung: Der Streit um den Marshallplan trennte die Wirtschaft in West und Ost.; Neues Geld im Westen und die Berlin-Blockade vertieften den Bruch.

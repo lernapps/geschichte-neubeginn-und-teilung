@@ -57,7 +57,7 @@ Interactive: Map of Germany. In 1946 there are four occupation zones. In 1947 th
 
 **In the West: the task.** On 1 July 1948 the western powers asked the minister-presidents to prepare a constitution for a state in the West. These were the heads of government of the Länder, the regions within the zones. These papers are called the “Frankfurt Documents”.
 
-**In the West: the worry of the Germans.** Many German politicians wanted freedom, democracy and reconstruction. At the same time they feared that a separate state in the West would cement the division. So it was to be only temporary, a **provisional arrangement**, until Germany was united again.
+**In the West: the worry of the Germans.** Many German politicians wanted freedom, democracy and reconstruction. At the same time they feared that a separate state in the West would cement the division. So it was to be only temporary, a **provisional arrangement**, until Germany was united again. That is why the text was called not a constitution but the Basic Law.
 
 **In the West: the new state.** On 1 September 1948 the **Parliamentary Council** met in Bonn. It wrote the Basic Law, which was proclaimed and came into force on 23 May 1949. The people did not vote on the text themselves; the parliaments of the Länder, the Landtage, did. In August people elected the first Bundestag, their new parliament. Konrad Adenauer became chancellor.
 

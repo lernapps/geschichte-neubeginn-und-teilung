@@ -51,9 +51,11 @@ The Weimar democracy had come to an end in 1933, and after that the Nazis ruled.
 
 The two diagrams answer this question: who has how much power in Weimar and who under the Basic Law? Watch who elects whom, who can dismiss or topple whom and who may dissolve whom.
 
+How to read a diagram: each box is an office or a group, and the key explains the colours. Reichstag and Bundestag are the parliaments. The sentences below say who does what to whom. On wide screens arrows show the same. There is nothing to operate.
+
 Interactive: Diagram of the Weimar constitution: the people elect the Reichstag and the Reich President. The Reich President appoints and dismisses the Chancellor, dissolves the Reichstag and issues emergency decrees. The Reichstag can topple the Chancellor and cancel emergency decrees.
 
-Interactive: Diagram of the Basic Law: the people elect the Bundestag. The Bundestag elects the Chancellor and the Federal President appoints him. The Bundestag can topple the Chancellor only by electing a successor. The Federal President can dissolve the Bundestag only after a lost vote of confidence. The Federal Constitutional Court reviews the Bundestag.
+Interactive: Diagram of the Basic Law: the people elect the Bundestag. The Bundestag elects the Chancellor and the Federal President appoints him. The Bundestag can topple the Chancellor only by electing a successor. The Federal President can dissolve the Bundestag only rarely, for example after a lost vote of confidence. The Federal Constitutional Court reviews the Bundestag.
 
 ### What has changed
 
@@ -113,7 +115,7 @@ Ask yourself: where do you meet this principle in your daily life?
 
 - Task: Which lesson did the Basic Law draw from which weakness of the Weimar constitution? Match them.
 - Answer format: match each item on the left with one on the right
-- Solution: The Reich President could govern without the Reichstag by emergency decrees – The Federal President has no emergency decrees like Article 48; Governments could be toppled easily – To topple the Chancellor, one must elect a successor at the same time; Laws could easily restrict basic rights – New laws must respect basic rights too, and a court watches over this; The President could dissolve the Reichstag easily – Dissolution is possible only after a lost vote of confidence
+- Solution: The Reich President could govern without the Reichstag by emergency decrees – The Federal President has no emergency decrees like Article 48; Governments could be toppled easily – To topple the Chancellor, one must elect a successor at the same time; Laws could easily restrict basic rights – New laws must respect basic rights too, and a court watches over this; The President could dissolve the Reichstag easily – Dissolution is possible only rarely, for example after a lost vote of confidence
 - Explanation: Each lesson is meant to prevent a flaw that had weakened democracy in Weimar.
 - Link: [../?via=tutor#gg-lehren](../?via=tutor#gg-lehren)
 
@@ -149,7 +151,7 @@ Ask yourself: where do you meet this principle in your daily life?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ The dispute over the Marshall Plan split the economy between West and East. – Correct. The western zones received the aid, the Soviet Union refused it.
-  - ✗ At Potsdam the victors decided to found four separate states. – Potsdam was about occupation zones, not separate states. The victors were to decide common questions together.
+  - ✗ At Potsdam the victorious powers decided to found four separate states. – Potsdam was about occupation zones, not separate states. The victorious powers were to decide common questions together.
   - ✗ As early as 1945 most Germans demanded two separate states. – There is no evidence for that in the chapter. Many Germans even feared the division.
   - ✓ New money in the West and the Berlin blockade deepened the rift. – Correct. Each side blamed the other.
 - Solution: The dispute over the Marshall Plan split the economy between West and East.; New money in the West and the Berlin blockade deepened the rift.

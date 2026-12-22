@@ -43,7 +43,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Wie aus den Verbündeten USA und Sowjetunion nach 1945 Gegner wurden und was das für Deutschland bedeutete.
 
-### Zwei Sieger, zwei Ziele
+### Zwei Siegermächte, zwei Ziele
 
 **Leitfrage des Kapitels: Wie kam es 1949 zu zwei deutschen Staaten?**
 
@@ -55,11 +55,11 @@ Interaktiv: Große Zeitleiste mit den Jahren 1945 bis 1949. Eingetragen sind die
 
 **Gemeinsam gegen Hitler.** Im Zweiten Weltkrieg kämpften die USA, Großbritannien und die Sowjetunion zusammen, weil alle drei Hitler besiegen wollten. Nach dem Sieg fehlte dieser gemeinsame Gegner. Jetzt zeigte sich, wie verschieden ihre Ziele waren.
 
-**Was die Sowjetunion wollte.** Deutschland hatte die Sowjetunion überfallen. Millionen Menschen dort waren gestorben, und viele Städte lagen in Trümmern. So etwas sollte nie wieder geschehen. Deshalb wollte die Sowjetunion einen Gürtel befreundeter Staaten als Schutz. In den Ländern, die ihre Armee besetzt hielt, sorgte sie für kommunistische Regierungen.
+**Was die Sowjetunion wollte.** Deutschland hatte die Sowjetunion überfallen. Millionen Menschen dort waren gestorben, und viele Städte lagen in Trümmern. So etwas sollte nie wieder geschehen. Deshalb wollte die Sowjetunion einen Gürtel befreundeter Staaten als Schutz. In den Staaten, die ihre Armee besetzt hielt, sorgte sie für kommunistische Regierungen.
 
 **Was heißt kommunistisch?** Kommunisten wollen, dass Fabriken und Land nicht einzelnen Besitzern gehören. In den Staaten, die sie damals regierten, hatte nur eine Partei die Macht. Solche Staaten nennt man auch sozialistisch.
 
-**Was die USA und Großbritannien wollten.** Sie wollten Länder mit Demokratie und freier Wirtschaft. Mit solchen Ländern konnten sie auch Handel treiben. Deshalb fürchteten sie, die Sowjetunion werde ihre Macht immer weiter in Europa ausdehnen.
+**Was die USA und Großbritannien wollten.** Sie wollten Staaten mit Demokratie und freier Wirtschaft. Mit solchen Staaten konnten sie auch Handel treiben. Deshalb fürchteten sie, die Sowjetunion werde ihre Macht immer weiter in Europa ausdehnen.
 
 **Aus Misstrauen wird Gegnerschaft.** Jede Seite sah in den Schritten der anderen eine Gefahr. Im März 1946 sagte der britische Politiker Churchill, ein „Eiserner Vorhang“ teile Europa. Er meinte eine Grenze, hinter der die Sowjetunion bestimmte. Aus dem Misstrauen wurde der **Kalte Krieg**: Die Gegner bildeten zwei Lager und bekämpften sich, aber ohne offenen Krieg gegeneinander.
 
@@ -67,7 +67,7 @@ Interaktiv: Große Zeitleiste mit den Jahren 1945 bis 1949. Eingetragen sind die
 
 ### Stimmen aus West und Ost
 
-Wie erklärten die Gegner selbst, was sie taten? Zuerst liest du zwei Reden aus den USA. Präsident Truman wollte Geld für Griechenland und die Türkei, weil er dort den Einfluss der Kommunisten stoppen wollte. Sein Versprechen, bedrohten Ländern zu helfen, nennt man die **Truman-Doktrin**. Außenminister Marshall wollte Europa beim Wiederaufbau helfen.
+Wie erklärten die Gegner selbst, was sie taten? Zuerst liest du zwei Reden aus den USA. Präsident Truman wollte Geld für Griechenland und die Türkei, weil er dort den Einfluss der Kommunisten stoppen wollte. Sein Versprechen, bedrohten Staaten zu helfen, nennt man die **Truman-Doktrin**. Außenminister Marshall wollte Europa beim Wiederaufbau helfen.
 
 > Ich glaube, es muss die Politik der Vereinigten Staaten sein, freie Völker zu unterstützen, die sich einer versuchten Unterwerfung durch bewaffnete Minderheiten oder durch Druck von außen widersetzen.
 >
@@ -77,16 +77,25 @@ Wie erklärten die Gegner selbst, was sie taten? Zuerst liest du zwei Reden aus 
 >
 > – George C. Marshall, Rede an der Harvard-Universität, 5. Juni 1947, 1947
 
-Die Tabelle beantwortet die Frage: Wer sprach wann zu wem, und warum? Ein **Überrest** ist eine Quelle, die direkt aus dem Geschehen stammt. Eine **Tradition** wurde geschrieben, um später Lebenden etwas zu berichten.
+Die beiden Tabellen beantworten die Frage: Wer sprach wann zu wem, und warum? Ein **Überrest** ist eine Quelle, die direkt aus dem Geschehen stammt. Eine **Tradition** wurde geschrieben, um später Lebenden etwas zu berichten.
 
-Quellenkärtchen zu beiden Reden:
-- Frage | Truman | Marshall
-- Was? | Rede | Rede
-- Wer? | US-Präsident | US-Außenminister
-- Wann? | März 1947 | Juni 1947
-- Für wen? | Den Kongress | Studierende und die Öffentlichkeit
-- Warum? | Geld für Griechenland und die Türkei gewinnen | Ein Hilfsprogramm für Europa anstoßen
-- Überrest oder Tradition? | Überrest | Überrest
+Quellenkärtchen zur Rede von Truman:
+- Frage | Antwort
+- Was? | Rede
+- Wer? | US-Präsident
+- Wann? | März 1947
+- Für wen? | Den Kongress
+- Warum? | Geld für Griechenland und die Türkei gewinnen
+- Überrest oder Tradition? | Überrest
+
+Quellenkärtchen zur Rede von Marshall:
+- Frage | Antwort
+- Was? | Rede
+- Wer? | US-Außenminister
+- Wann? | Juni 1947
+- Für wen? | Studierende und die Öffentlichkeit
+- Warum? | Ein Hilfsprogramm für Europa anstoßen
+- Überrest oder Tradition? | Überrest
 
 **Die Sicht der Sowjetunion:** Die Sowjetunion sah in den Plänen der USA einen Angriff auf ihren Einfluss. Das zeigt die dritte Quelle. Der sowjetische Politiker Schdanow hielt diesen Bericht im September 1947 vor kommunistischen Parteien Europas. Auch er ist ein Überrest. Schdanow teilt die Welt in zwei Lager, also in zwei Gruppen von Staaten. „Imperialistisch“ nennt er Staaten, die über andere herrschen wollen.
 
@@ -94,7 +103,7 @@ Quellenkärtchen zu beiden Reden:
 >
 > – Andrei A. Schdanow, Bericht über die internationale Lage auf der Gründungskonferenz des Kominform, September 1947, 1947
 
-**Der Marshallplan.** Aus Marshalls Vorschlag wurde der **Marshallplan**: Ab 1948 gaben die USA den Ländern Westeuropas Hilfe im Wert von mehr als 12 Milliarden Dollar. Auch die westlichen Zonen Deutschlands bekamen davon. Die USA halfen, weil sie fürchteten, dass Menschen in Hunger und Not dem Kommunismus folgen. Außerdem brauchten sie ein Europa, das wieder bei ihnen einkaufen konnte.
+**Der Marshallplan.** Aus Marshalls Vorschlag wurde der **Marshallplan**: Ab 1948 gaben die USA den Staaten Westeuropas Hilfe im Wert von mehr als 12 Milliarden Dollar. Auch die westlichen Zonen Deutschlands bekamen davon. Die USA halfen, weil sie fürchteten, dass Menschen in Hunger und Not dem Kommunismus folgen. Außerdem brauchten sie ein Europa, das wieder bei ihnen einkaufen konnte.
 
 Die Sowjetunion lehnte die Hilfe ab. Sie glaubte, die USA wollten Europa damit an sich binden.
 
@@ -102,7 +111,7 @@ Bild: Plakat in Rot, Blau und Grau: ein großes rotes ERP, darunter der Text Eur
 
 - **Marshallplan**: Das Hilfsprogramm der USA ab 1948, mit dem sie beim Wiederaufbau in Westeuropa halfen.
 
-**Die Zonen rücken auseinander.** Die USA, Großbritannien und Frankreich nennt man zusammen die **Westmächte**. Die USA und Großbritannien legten 1947 ihre Zonen wirtschaftlich zusammen. Die Wirtschaft dort sollte wieder laufen, damit beide Länder weniger für die Versorgung der Menschen zahlen mussten. Frankreich zögerte: Es war von Deutschland angegriffen worden und wollte kein starkes Deutschland. Erst später machte es mit, auch weil es im Kalten Krieg die USA an seiner Seite brauchte.
+**Die Zonen rücken auseinander.** Die USA, Großbritannien und Frankreich nennt man zusammen die **Westmächte**. Die USA und Großbritannien legten 1947 ihre Zonen wirtschaftlich zusammen. Die Wirtschaft dort sollte wieder laufen, damit beide Staaten weniger für die Versorgung der Menschen zahlen mussten. Frankreich zögerte: Es war von Deutschland angegriffen worden und wollte kein starkes Deutschland. Erst später machte es mit, auch weil es im Kalten Krieg die USA an seiner Seite brauchte.
 
 **Neues Geld.** Das alte Geld war fast nichts mehr wert, deshalb blühte der Schwarzmarkt. Am 20. Juni 1948 führten die Westmächte in den westlichen Zonen eine neue Währung ein, die D-Mark. Damit galt im Westen anderes Geld als im Osten. Die Sowjetunion sah darin einen Schritt zur Spaltung Deutschlands. Am 23. Juni führte sie in ihrer Zone eigenes neues Geld ein.
 
@@ -127,11 +136,11 @@ Bild: Auf dem Rollfeld des Flughafens Tempelhof stehen mehrere Transportflugzeug
 - Aufgabe: Präsident Truman sprach 1947 vor dem Kongress, dem Parlament der USA. Was wollte er damit erreichen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Er wollte Verhandlungen mit Stalin über einen Frieden anbieten. – Truman bot in der Rede keine Verhandlungen an. Er wollte bedrohten Ländern helfen.
+  - ✗ Er wollte Verhandlungen mit Stalin über einen Frieden anbieten. – Truman bot in der Rede keine Verhandlungen an. Er wollte bedrohten Staaten helfen.
   - ✗ Er wollte den Abzug der US-Truppen aus Europa ankündigen. – Im Gegenteil: Die USA wollten sich in Europa stärker einsetzen.
   - ✗ Er wollte die Teilung Deutschlands in zwei Staaten verlangen. – Der Satz aus der Rede spricht von freien Völkern, nicht von zwei deutschen Staaten.
-  - ✓ Er wollte die Zustimmung für Hilfe an bedrohte Länder gewinnen. – Richtig. Er brauchte das Ja des Kongresses, um Griechenland und der Türkei Geld zu geben.
-- Lösung: Er wollte die Zustimmung für Hilfe an bedrohte Länder gewinnen.
+  - ✓ Er wollte die Zustimmung für Hilfe an bedrohte Staaten gewinnen. – Richtig. Er brauchte das Ja des Kongresses, um Griechenland und der Türkei Geld zu geben.
+- Lösung: Er wollte die Zustimmung für Hilfe an bedrohte Staaten gewinnen.
 - Erklärung: Truman versprach freien Völkern Hilfe gegen bewaffnete Minderheiten und Druck von außen. Er meinte vor allem die Sowjetunion und die Kommunisten, nannte sie in diesem Satz aber nicht.
 - Link: [../?via=tutor#kk-absicht](../?via=tutor#kk-absicht)
 

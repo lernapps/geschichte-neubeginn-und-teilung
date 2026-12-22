@@ -57,7 +57,7 @@ Interaktiv: Karte von Deutschland. 1946 gibt es vier Besatzungszonen. 1947 bilde
 
 **Im Westen: der Auftrag.** Am 1. Juli 1948 baten die Westmächte die Ministerpräsidenten, eine Verfassung für einen Staat im Westen vorzubereiten. Das waren die Regierungschefs der Länder. So heißen die Teilgebiete innerhalb der Zonen. Diese Schreiben heißen „Frankfurter Dokumente“.
 
-**Im Westen: die Sorge der Deutschen.** Viele deutsche Politiker wollten Freiheit, Demokratie und Wiederaufbau. Zugleich fürchteten sie, ein eigener Staat im Westen würde die Teilung festigen. Deshalb sollte er nur vorläufig sein, ein **Provisorium**, bis Deutschland wieder vereint wäre.
+**Im Westen: die Sorge der Deutschen.** Viele deutsche Politiker wollten Freiheit, Demokratie und Wiederaufbau. Zugleich fürchteten sie, ein eigener Staat im Westen würde die Teilung festigen. Deshalb sollte er nur vorläufig sein, ein **Provisorium**, bis Deutschland wieder vereint wäre. Deshalb nannte man den Text nicht Verfassung, sondern Grundgesetz.
 
 **Im Westen: der neue Staat.** Am 1. September 1948 trat in Bonn der **Parlamentarische Rat** zusammen. Er schrieb das Grundgesetz, das am 23. Mai 1949 verkündet wurde und in Kraft trat. Über den Text stimmten nicht die Menschen selbst ab, sondern die Parlamente der Länder, die Landtage. Im August wählten die Menschen den ersten Bundestag, ihr neues Parlament. Konrad Adenauer wurde Kanzler.
 

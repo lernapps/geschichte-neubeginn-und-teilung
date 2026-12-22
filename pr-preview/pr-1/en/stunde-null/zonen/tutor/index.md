@@ -49,11 +49,11 @@ How the victorious powers divided Germany into occupation zones in 1945 and what
 
 In 1945 Germany has lost the war. Who governs the country now? You find out on this page. After that you can explain how the victorious powers, the countries that had won the war, divided Germany and what they decided at Potsdam.
 
-When does this story take place? The timeline shows you.
+When does this story take place? The timeline shows you. At the top it runs from prehistory to today, and a dark bar marks our years. Below, the close-up enlarges these years: you find the numbers again in the list underneath. There is nothing to operate here.
 
 Interactive: Large timeline with the years 1945 to 1949. Marked are the Potsdam Conference in 1945, the new money in 1948 and the founding of two states in 1949.
 
-How did the map of Germany change from May to summer 1945? The map shows both points in time. Switch between them and watch where the borders run.
+How did the map of Germany change from May to summer 1945? The buttons above the map switch between the two points in time. Each area has a colour and a pattern, and the list below gives the names. A thick border and the word “new” show what has been added since the point in time before. Watch where the borders run.
 
 Interactive: Map of Germany in 1945. In May the whole country belongs to the German Reich. In summer the victorious powers divide it into an American (south), British (north-west), French (south-west) and Soviet zone (east). Poland and the Soviet Union administer the areas east of the Oder and Neisse.
 
