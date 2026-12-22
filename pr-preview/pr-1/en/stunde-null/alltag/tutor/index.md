@@ -39,31 +39,45 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Life in the ruins”
 
-How people lived after 1945, and whether one can speak of a “zero hour”.
+How people lived after 1945 and whether 1945 was a “zero hour”.
 
 ### A letter from winter
 
-Winter 1946/47 in Frankfurt am Main. **Lotte Brandt** (13) writes to her father, who is still a prisoner of war. The family and the letter are **invented**. They rest on reports of the time about hunger, cold and housing shortage. On this page you can describe everyday life after 1945. At the end you judge the key question of the chapter.
+Winter 1946/47 in Frankfurt am Main. **Lotte Brandt** (13) writes to her father. He is still a prisoner of war: the victorious powers are holding him because he was a soldier.
+
+The family and the letter are **invented**. But what Lotte writes about hunger, cold and lack of housing is based on reports from the time.
+
+On this page you learn to describe everyday life after 1945. At the end you answer the key question of the chapter.
 
 > Dear Father, we still live in the flat, but only in two rooms. In the third live Mrs Sommer and her son Paul. They came from Breslau. It is so cold that the water in the bucket freezes. Mother swapped Grandfather's watch for potatoes. There is far too little on our cards. Come home soon. Your Lotte
 >
 > – Lotte Brandt (invented character), invented letter, 1947
 
-Picture: Black-and-white photo: the facade of a large burnt-out building with collapsed roof parts, a pile of rubble in front, a horse cart and an off-road vehicle on the street. Caption: Ruins of a school in Berlin, July 1945 (photo by a US soldier, showing the destruction, not a Frankfurt scene). It shows the kind of cities people lived in.
+Picture: Black-and-white photo: the facade of a large burnt-out building with collapsed roof parts, a pile of rubble in front, a horse cart and an off-road vehicle on the street. Caption: A destroyed school in Berlin, July 1945. A US soldier took the photo. It does not show Frankfurt, but people in many cities lived among ruins like these.
 
 - Exercise `alltag-brief` (below)
 
 ### Hunger, cold, housing shortage
 
-In many cities large parts of the housing were destroyed in 1945. In addition came millions of refugees and expellees. The authorities assigned them rooms in other people's flats. Such **billeting** was often cramped and led to quarrels.
+**Destroyed homes.** In 1945 large parts of the housing in many cities were destroyed. At the same time millions of refugees and expellees arrived. They had lost their homes and needed a roof over their heads.
 
-Food came only on **ration cards**. They gave each person a fixed amount. In many cities in 1946 and 1947 this was often only 1,000 to 1,500 calories a day, less than an adult needs. Factories and railways lay in ruins. Germany lacked the farmland of the lost eastern areas, and there were more people to feed. Those who could made a **foraging trip**: they went to the countryside and swapped belongings for food. On the **black market** forbidden trade went on. A cigarette counted almost like money there. The winter of 1946/47 was exceptionally cold, and coal was missing.
+**Billeting.** So the authorities gave them rooms in other people's flats. This is called **billeting**. The people already living there had to move closer together. Because space was tight, there were often quarrels.
 
-The Brandt family gets through. Konrad, Lotte's grandfather, is classified as a “follower”, someone who only went along. From 1947 he teaches again.
+**Ration cards.** Food was scarce. So that everyone got something, food was only available on **ration cards**. They allowed each person a fixed amount. In 1946 and 1947 this was often only 1,000 to 1,500 calories a day in many cities. An adult needs more.
 
-Picture: Photo of a wooden frame with many paper cards stuck behind glass: tables for food calls, an adult ration card, an orange clothing card. Caption: Ration cards and entitlement cards from Vienna, 1946 to 1948. These are cards from Austria, which was also occupied. The principle was the same in Germany: food only against a card.
+**Why food was missing.** Factories and railways lay in ruins. So little could be produced and little could be transported. No more food came from the farmland east of the Oder and Neisse, because Poland and the Soviet Union were now in charge there. At the same time more people in the rest of the country had to be fed.
 
-- **Black market**: Forbidden trade in which goods change hands for barter items or at high prices.
+**Foraging trips.** Because the cards were not enough, people helped themselves. Those who could went to the countryside and swapped things for food with farmers. This was called a **foraging trip**. The farmers had food and got things in return that they could use.
+
+**Black market.** On the **black market** people traded goods although this was forbidden. They did it because they could not get enough in any other way. There cigarettes counted almost like money.
+
+**The cold winter.** The winter of 1946/47 was exceptionally cold. Because there was no coal, many people could hardly heat their homes.
+
+**The Brandt family.** The Brandts get through the winter. Then there is good news for Konrad, Lotte's grandfather: he is classed as a "follower", someone who only went along. So from 1947 he may teach again.
+
+Picture: Photo of a wooden frame with many paper cards stuck behind glass: tables for food calls, an adult ration card, an orange clothing card. Caption: Ration cards and other entitlement cards from Vienna, 1946 to 1948. Austria was also occupied then. As in Germany, food was only available with a card.
+
+- **Black market**: Forbidden trade in which goods are swapped or sold at very high prices.
 
 ### Practice
 
@@ -73,65 +87,82 @@ Picture: Photo of a wooden frame with many paper cards stuck behind glass: table
 
 ### Verdict: zero hour?
 
-**Key question: was 1945 really a “zero hour”?** The phrase says: everything begins anew, from zero. Test this against the evidence of the chapter.
+**Key question: was 1945 really a “zero hour”?** The phrase says: everything begins anew, from zero.
+
+Two terms help you judge. A **break** means: something is suddenly different. **Continuity** means: something goes on as before. Use the evidence of the chapter to weigh them up.
 
 - Exercise `urteil-belege` (below)
 
 - Exercise `urteil-urteil` (below)
 
+- Exercise `urteil-schwarzmarkt` (below)
+
 ### Exercise alltag-brief
 
-- Task: Lotte writes a letter from the winter of 1946/47. Which conditions of the post-war period appear in her letter?
+- Task: Which worries of the post-war years appear in Lotte's letter from the winter of 1946/47?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Housing shortage and billeting of refugees – A strange family lives in the third room.
-  - ✓ Shortage of fuel – Water freezing in a bucket shows a cold flat.
-  - ✓ Barter for food – A watch is swapped for potatoes.
+  - ✓ Too little housing for all – Mrs Sommer and Paul, who came from Breslau, live in the third room.
+  - ✓ Too little fuel to heat – The water freezes in the bucket because the flat is so cold.
+  - ✓ Swapping to get food – Mother gives up the watch because potatoes matter more just now.
   - ✗ The payment of reparations – The letter says nothing about that.
-- Solution: Housing shortage and billeting of refugees; Shortage of fuel; Barter for food
-- Explanation: The letter shows three worries that many families shared.
+- Solution: Too little housing for all; Too little fuel to heat; Swapping to get food
+- Explanation: Many families had the same three worries as Lotte: housing, heating and food.
 - Link: [../?via=tutor#alltag-brief](../?via=tutor#alltag-brief)
 
 ### Exercise alltag-begriffe
 
-- Task: Match each term of everyday life after 1945 to the right explanation.
+- Task: What do these words from everyday life after 1945 mean? Match them.
 - Answer format: match each item on the left with one on the right
-- Solution: Ration card – Entitles to a fixed amount of food; Black market – Forbidden trade with barter goods; Billeting – Assignment of a room in someone else's flat; Foraging trip – Trip to the countryside to swap belongings for food
-- Explanation: All four words describe how people coped with the shortage.
+- Solution: Ration card – Allows you to get a fixed amount of food; Black market – Forbidden trade, also by swapping; Billeting – The authorities give someone a room in another's flat; Foraging trip – Trip to the countryside to swap things for food
+- Explanation: All four words show how people coped with the lack of food and housing.
 - Link: [../?via=tutor#alltag-begriffe](../?via=tutor#alltag-begriffe)
 
 ### Exercise alltag-hunger
 
-- Task: An adult needs about 2,400 calories a day. In one city the cards give 1,200 calories. What percentage of the need does the card cover?
+- Task: An adult needs about 2,400 calories a day. In one city the card gives only 1,200 calories. What percentage of what they need does an adult get?
 - Answer format: type a number (%)
 - Solution: 50 %
-- Explanation: The card covers half. The gap arose from several consequences of the war, namely destroyed transport routes, lost fields in the east and more people.
+- Explanation: An adult gets only half. Several results of the war were to blame: railways were destroyed, fields in the east were missing, and more people had to be fed.
 - Typical mistakes and what the app says:
-  - 200: You divided the need by the card. The question asks which part of the need is covered.
+  - 200: You divided the need by the amount on the card. The question asks which part of the need you get.
 - Link: [../?via=tutor#alltag-hunger](../?via=tutor#alltag-hunger)
 
 ### Exercise urteil-belege
 
-- Task: Which pieces of evidence from the chapter speak against everything beginning from zero in 1945?
+- Task: What in this chapter speaks against everything starting from zero in 1945?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Many teachers and officials went on working after being classified as followers. – People from the time before were also active in the new.
-  - ✓ Hunger and housing shortage were consequences of the war and continued. – The hardship did not begin in 1945 and did not end on one day.
-  - ✗ Four victorious powers now governed the country. – That is a break. It speaks for a new beginning.
-  - ✗ The armed forces had surrendered unconditionally. – That too is a break with the time before.
-- Solution: Many teachers and officials went on working after being classified as followers.; Hunger and housing shortage were consequences of the war and continued.
-- Explanation: There were breaks and continuities. A verdict weighs both.
+  - ✓ Those classed as “followers” often kept working. – So people from the time before went on working afterwards, for example as teachers.
+  - ✓ Hunger and lack of housing did not end in 1945. – The hardship came from the war and went on for years.
+  - ✗ Four victorious powers now governed the country. – That is a break: it speaks for a new beginning, not against it.
+  - ✗ The military had surrendered without conditions. – That too is a break with the time before.
+- Solution: Those classed as “followers” often kept working.; Hunger and lack of housing did not end in 1945.
+- Explanation: In 1945 there were both breaks and continuity. So a verdict has to weigh both.
 - Link: [../?via=tutor#urteil-belege](../?via=tutor#urteil-belege)
 
 ### Exercise urteil-urteil
 
-- Task: Which verdict on the zero hour do the pieces of evidence support best?
+- Task: Which verdict on the “zero hour” fits the evidence best?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ State authority changed, but many people and hardships stayed the same. – This takes break and continuity into account.
-  - ✗ The victorious powers removed all traces of National Socialism at once. – Denazification took years and stayed patchy.
-  - ✗ In the West there was a new beginning, in the East only continuation. – In the East too many people stayed in office.
-  - ✗ Until 1949 almost nothing changed in daily life except the government. – Zones, currency reform and flight changed daily life greatly.
-- Solution: State authority changed, but many people and hardships stayed the same.
-- Explanation: A reasoned verdict names evidence for both sides. This answers the key question of the chapter.
+  - ✓ The government changed, but many people and hardships remained. – Yes, this verdict takes both break and continuity into account.
+  - ✗ The victorious powers removed all traces of National Socialism at once. – No, denazification took years and left many people untouched.
+  - ✗ In the West there was a new beginning, in the East only continuation. – No, in the East too many former Nazi Party members found a place.
+  - ✗ Until 1949 almost nothing changed in daily life except the government. – No, the zones, the flight and billeting changed daily life greatly.
+- Solution: The government changed, but many people and hardships remained.
+- Explanation: A good verdict gives evidence for both sides. That is how you answer the key question.
 - Link: [../?via=tutor#urteil-urteil](../?via=tutor#urteil-urteil)
+
+### Exercise urteil-schwarzmarkt
+
+- Task: Describe in your own words what the situation of people in the cities was like in the winter of 1946/47 and what made them swap things on foraging trips and on the black market. What would have had to change from outside for people to act differently?
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) The situation: destroyed homes, billeting, a very cold winter without enough coal and too little food. Source: [/stunde-null/alltag/#erklaerung](../../../stunde-null/alltag/#erklaerung)
+  - P2 (content) The reason to act: the ration cards did not give enough to fill people up. Source: [/stunde-null/alltag/#erklaerung](../../../stunde-null/alltag/#erklaerung)
+  - P3 (content) From outside: more food and coal, for example through rebuilt railways and factories. Source: [/stunde-null/alltag/#erklaerung](../../../stunde-null/alltag/#erklaerung)
+  - P4 (form) Full sentences that link reasons with “because” or “so”.
+- Model answer: The winter of 1946/47 was exceptionally cold, and there was no coal. Many homes were destroyed, so families lived crowded together. The ration cards often gave less than an adult needs. Because they did not want to starve, people swapped things for food: on foraging trips to farmers and on the black market, although that was forbidden. They could have acted differently if there had been enough food and coal. For that, above all railways and factories would have had to work again, or help would have had to come from outside. Then the cards would have been enough.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#urteil-schwarzmarkt](../?via=tutor#urteil-schwarzmarkt)

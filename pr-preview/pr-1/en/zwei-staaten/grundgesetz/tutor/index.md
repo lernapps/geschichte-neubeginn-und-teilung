@@ -39,11 +39,15 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “The Basic Law and the lessons from Weimar”
 
-Important principles of the Basic Law of 1949 and what it learned from the Weimar Republic.
+Important principles of the Basic Law of 1949 and what its authors learned from the Weimar Republic.
 
 ### Two constitutions compared
 
-**Key question: what did the Basic Law learn from Weimar?** Below you see the diagrams of both constitutions. After that you can name principles of the Basic Law and show which lessons it drew. Watch who elects whom, who can dismiss whom and who may dissolve whom.
+**Key question: what did the Basic Law learn from the Weimar Republic?**
+
+The Weimar democracy had come to an end in 1933, and after that the Nazis ruled. Those who wrote new rules in 1949 did not want to go through that again. On this page you get to know principles of the Basic Law and the lessons behind them.
+
+The two diagrams answer this question: who has how much power in Weimar and who under the Basic Law? Watch who elects whom, who can dismiss or topple whom and who may dissolve whom.
 
 Interactive: Diagram of the Weimar constitution: the people elect the Reichstag and the Reich President. The Reich President appoints and dismisses the Chancellor, dissolves the Reichstag and issues emergency decrees. The Reichstag can topple the Chancellor and cancel emergency decrees.
 
@@ -51,28 +55,32 @@ Interactive: Diagram of the Basic Law: the people elect the Bundestag. The Bunde
 
 ### What has changed
 
-The Parliamentary Council called its text the **Basic Law** (Grundgesetz), not a constitution, because the state was meant to be provisional. It wanted to avoid the mistakes of Weimar:
+**Why “Basic Law”?** The Parliamentary Council did not call its text a constitution because the state was meant to be temporary. The western powers demanded a democracy with basic rights. The Germans in the Council wanted this too. And they wanted to avoid the mistakes of Weimar.
 
-- **Weak president:** The Federal President is not elected by the people. There are no emergency decrees like those under Article 48; narrow special rules apply to emergencies. He can dissolve the Bundestag only under strict conditions. The diagram is simplified.
-- **Stable government:** The Bundestag can topple the Chancellor only if it elects a successor at the same time. This is called a **constructive vote of no confidence**.
-- **Basic rights:** They bind legislation, government and courts. The Federal Constitutional Court watches over them.
-- **Eternity clause:** Article 1 and the principles of Article 20 may never be changed.
+- **Weak president:** In Weimar the Reich President could govern without parliament by using emergency decrees. So the Federal President is meant to have little power. He may not issue emergency decrees like those under Article 48, and narrow special rules apply to emergencies. Nor is he elected by the people, but by the Federal Convention, a special electing assembly. So he cannot claim to be elected by the people and use this against parliament. He can dissolve the Bundestag only rarely, for example after a lost vote of confidence. In this vote the Chancellor asks the Bundestag whether the majority still supports him.
+- **Stable government:** In Weimar governments often changed. That is why the Bundestag can topple the Chancellor only if it elects a successor at the same time. This is called a **constructive vote of no confidence**.
+- **Strong basic rights:** Basic rights are rights that every person has towards the state. In Weimar, laws could easily restrict them. That is why parliament, government and courts must now respect them. The Federal Constitutional Court watches over this.
+- **Eternity clause:** In Weimar democracy could also be abolished by laws. That is why Article 1 and the principles of Article 20, for example democracy, may never be changed.
 
-- **Basic Law**: The constitution of the Federal Republic of Germany of 1949. Since 1990 it applies to the whole of Germany.
+The diagrams show all this only in a simplified way.
 
-- **Constructive vote of no confidence**: The Bundestag can withdraw confidence from a chancellor only by electing a new chancellor by majority.
+- **Basic Law**: The constitution of the Federal Republic of Germany, adopted in 1949. Since 1990 it has applied to the whole of Germany.
+
+- **Constructive vote of no confidence**: The Bundestag can topple a chancellor only by electing a new chancellor by majority.
 
 > Human dignity is inviolable. Respecting and protecting it is the duty of all state authority.
 >
 > – Grundgesetz für die Bundesrepublik Deutschland, Article 1, paragraph 1, 1949
 
+The table answers this question: who wrote these sentences, for whom and why?
+
 Source card for Article 1:
 - Question | Answer
-- What? | The first sentence of the Basic Law
+- What? | The opening of Article 1 of the Basic Law
 - Who? | The Parliamentary Council
 - When? | 23 May 1949
-- For whom? | For everyone living within its scope, and for the state
-- Why? | After Nazi rule the dignity of every person was to bind the state
+- For whom? | For all people where the Basic Law applies, and for the state
+- Why? | Because the Nazis had violated human dignity, the state must now protect it
 - Remnant or tradition? | Remnant: the legal text itself
 
 ### Practice
@@ -85,22 +93,26 @@ Source card for Article 1:
 
 ### Verdict and present
 
-**Key question of the chapter: how did two German states come about in 1949?** Test what the evidence says.
+**Key question of the chapter: how did two German states come about in 1949?** Now you can answer it. To do so, test what the evidence shows.
 
 - Exercise `urteil-staaten` (below)
 
 - Exercise `urteil-heute` (below)
 
+- Exercise `urteil-lage` (below)
+
 **Remember: Link to the present**
 
-The Basic Law applies today to the whole of Germany. Article 1 protects the dignity of every person. Article 3, paragraph 1, says (own translation): “All people are equal before the law.” Ask yourself: where do you meet this principle in your daily life?
+Today the Basic Law applies to the whole of Germany, so it applies to you too. Article 1 protects the dignity of every person. Article 3, paragraph 1, says (own translation): “All people are equal before the law.”
+
+Ask yourself: where do you meet this principle in your daily life?
 
 ### Exercise gg-lehren
 
-- Task: Match each weakness of the Weimar constitution to the lesson the Basic Law drew from it.
+- Task: Which lesson did the Basic Law draw from which weakness of the Weimar constitution? Match them.
 - Answer format: match each item on the left with one on the right
-- Solution: The Reich President issued emergency decrees past the Reichstag – The Federal President has no emergency decrees like Article 48; Governments could be toppled easily – The Chancellor can be toppled only with an elected successor; Laws could hollow out basic rights – Basic rights bind legislation and a court watches over them; The President could dissolve the Reichstag easily – Dissolution is possible only after a lost vote of confidence
-- Explanation: Each lesson answers a flaw that had weakened democracy in Weimar.
+- Solution: The Reich President could govern without the Reichstag by emergency decrees – The Federal President has no emergency decrees like Article 48; Governments could be toppled easily – To topple the Chancellor, one must elect a successor at the same time; Laws could easily restrict basic rights – New laws must respect basic rights too, and a court watches over this; The President could dissolve the Reichstag easily – Dissolution is possible only after a lost vote of confidence
+- Explanation: Each lesson is meant to prevent a flaw that had weakened democracy in Weimar.
 - Link: [../?via=tutor#gg-lehren](../?via=tutor#gg-lehren)
 
 ### Exercise gg-kanzler
@@ -108,49 +120,62 @@ The Basic Law applies today to the whole of Germany. Article 1 protects the dign
 - Task: How does a Chancellor take office under the Basic Law?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The Bundestag elects him, the Federal President appoints him. – The Bundestag decides, the President carries it out.
+  - ✓ The Bundestag elects him, the Federal President appoints him. – Correct. The Bundestag decides, and the President carries out the decision.
   - ✗ The people elect him in a direct election alongside the Bundestag election. – The people elect only the Bundestag.
-  - ✗ The Federal President picks him at his own discretion and appoints him. – That was how it worked in Weimar, with a powerful president.
+  - ✗ The Federal President picks him at his own discretion and appoints him. – That was how it was in Weimar, where the president was very powerful.
   - ✗ The Federal Constitutional Court proposes him to the Bundestag. – The court only checks whether everyone keeps to the constitution.
 - Solution: The Bundestag elects him, the Federal President appoints him.
-- Explanation: Power lies with the Bundestag, not with the Federal President. That is a lesson from Weimar.
+- Explanation: The Bundestag, not the Federal President, decides who becomes Chancellor. That is because in Weimar the president had too much power.
 - Link: [../?via=tutor#gg-kanzler](../?via=tutor#gg-kanzler)
 
 ### Exercise gg-artikel1
 
-- Task: Which experience stands behind Article 1 of the Basic Law?
+- Task: Which experience led to Article 1 of the Basic Law?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Under National Socialism the state had taken dignity and rights from people. – That is why Article 1 binds all state authority.
-  - ✗ The Weimar constitution had contained no basic rights. – Weimar had basic rights too, but they were less well secured.
-  - ✗ The victorious powers had laid it down as a condition. – The western powers set conditions, but the Germans wrote this sentence themselves.
-  - ✗ The states wanted to protect their rights against the federation. – Other articles deal with that.
-- Solution: Under National Socialism the state had taken dignity and rights from people.
-- Explanation: Article 1 answers the crimes of the Nazis, not a dispute among states.
+  - ✓ The Nazi state had taken away people's dignity and their rights. – Correct. That is why Article 1 obliges the whole state to protect dignity.
+  - ✗ The Weimar constitution had not contained any basic rights at all. – Weimar had basic rights too, but they were less well secured.
+  - ✗ The victorious powers had dictated exactly these sentences to the Germans. – The western powers set conditions, but the Germans wrote these sentences themselves.
+  - ✗ The Länder, the regions of Germany, wanted to protect their own rights. – Other articles deal with that.
+- Solution: The Nazi state had taken away people's dignity and their rights.
+- Explanation: The Nazis had taken away the rights of millions of people and murdered them. That is why the protection of dignity comes right at the start of the Basic Law.
 - Link: [../?via=tutor#gg-artikel1](../?via=tutor#gg-artikel1)
 
 ### Exercise urteil-staaten
 
-- Task: Which pieces of evidence support the verdict that the Cold War led to the division of Germany?
+- Task: Someone gives the verdict that the Cold War led to the division of Germany. Which pieces of evidence support it?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The dispute over the Marshall Plan separated the western and eastern zones economically. – The West took part, the Soviet Union refused.
-  - ✓ The currency reform in the West and the blockade of West Berlin deepened the rift. – Both sides blamed the other.
-  - ✗ At Potsdam it was decided to found four separate states. – Potsdam provided for joint administration.
-  - ✗ Most Germans demanded two states in 1945. – There is no evidence for that in the chapter.
-- Solution: The dispute over the Marshall Plan separated the western and eastern zones economically.; The currency reform in the West and the blockade of West Berlin deepened the rift.
-- Explanation: The division grew out of the dispute among the victors. Germans in both parts took part, but were not the first to decide.
+  - ✓ The dispute over the Marshall Plan split the economy between West and East. – Correct. The western zones received the aid, the Soviet Union refused it.
+  - ✓ New money in the West and the Berlin blockade deepened the rift. – Correct. Each side blamed the other.
+  - ✗ At Potsdam the victors decided to found four separate states. – Potsdam was about occupation zones, not separate states. The victors were to decide common questions together.
+  - ✗ As early as 1945 most Germans demanded two separate states. – There is no evidence for that in the chapter. Many Germans even feared the division.
+- Solution: The dispute over the Marshall Plan split the economy between West and East.; New money in the West and the Berlin blockade deepened the rift.
+- Explanation: The division grew out of the dispute among the victorious powers. Germans in West and East took part, but the victorious powers set the framework.
 - Link: [../?via=tutor#urteil-staaten](../?via=tutor#urteil-staaten)
 
 ### Exercise urteil-heute
 
-- Task: Which verdict fits the evidence and the dispute about blame for the division best?
+- Task: Who was to blame for the division? Which verdict fits the evidence best?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The dispute of the victors set the course, and both sides pushed it further. – It takes the views of West and East into account.
-  - ✗ The Soviet Union planned the division from the start and carried it out. – That is the view of the West, but no evidence shows an early plan.
-  - ✗ The western powers planned the division from the start and carried it out. – That is the view of the East, but no evidence shows an early plan.
-  - ✗ German politicians alone decided on the division in 1949. – The occupying powers set the framework.
-- Solution: The dispute of the victors set the course, and both sides pushed it further.
-- Explanation: A verdict weighs the evidence of both sides instead of condemning one side alone.
+  - ✓ The victorious powers quarrelled, and West and East pushed the division on. – Correct. This verdict takes into account what both sides did.
+  - ✗ The Soviet Union planned the division from the start and carried it out. – That is how the western powers saw it. But no evidence in the chapter shows an early plan.
+  - ✗ The western powers planned the division from the start and carried it out. – That is how the Soviet Union saw it. But no evidence in the chapter shows an early plan.
+  - ✗ German politicians in West and East decided on it themselves in 1949. – The Germans took part, but the victorious powers set the framework.
+- Solution: The victorious powers quarrelled, and West and East pushed the division on.
+- Explanation: A good verdict tests the evidence on both sides. It does not blame one side alone if the evidence does not show that.
 - Link: [../?via=tutor#urteil-heute](../?via=tutor#urteil-heute)
+
+### Exercise urteil-lage
+
+- Task: Describe in your own words what the situation in Germany was like in 1948 and what made people found two states. Think of the western powers, the Soviet Union and the Germans in West and East. What would have had to change from outside for people to act differently?
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) The situation: the victorious powers governed the country. The USA and the Soviet Union quarrelled, and Germany was drawn into the dispute (new money, Berlin blockade). Source: [/zwei-staaten/kalter-krieg/#quellen](../../../zwei-staaten/kalter-krieg/#quellen)
+  - P2 (content) The reasons of the victorious powers: the western powers wanted reconstruction and no Soviet influence in the West. The Soviet Union wanted protection from Germany and influence of its own. Source: [/zwei-staaten/kalter-krieg/#einstieg](../../../zwei-staaten/kalter-krieg/#einstieg)
+  - P3 (content) The Germans: in the West many wanted freedom and reconstruction but feared the division. In the East the SED was in charge, which followed the Soviet Union. Source: [/zwei-staaten/doppelte-staatsgruendung/#erklaerung](../../../zwei-staaten/doppelte-staatsgruendung/#erklaerung)
+  - P4 (form) You name what would have had to change from outside, and give reasons using “because” or “so”.
+- Model answer: In 1948 Germany was defeated and divided into zones. It was mainly the victorious powers who could decide, and the USA and the Soviet Union mistrusted each other. The western powers wanted the economy in their zones to work again, and they did not want the Soviet Union to gain influence there. France feared a strong Germany but joined in the end. The Soviet Union had been invaded by Germany. It wanted protection and influence and saw a danger in the plans of the West. In the West many Germans wanted freedom and a better life. So their politicians worked on the new state although they feared the division. That is why they called it temporary. In the East the SED was in charge, which followed the Soviet Union. People might have acted differently if the USA and the Soviet Union had trusted each other and agreed on a joint government and a joint currency for the whole of Germany. Then there would have been no reason for two states.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#urteil-lage](../?via=tutor#urteil-lage)

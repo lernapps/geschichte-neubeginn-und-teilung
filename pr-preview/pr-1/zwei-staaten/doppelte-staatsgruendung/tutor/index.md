@@ -39,25 +39,33 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Eine Karte, zwei Staaten“
 
-Wie es 1949 zur Gründung der Bundesrepublik und der DDR kam, und wie West und Ost den Weg erklärten.
+Wie es 1949 zur Gründung der Bundesrepublik und der DDR kam und wie beide Seiten das erklärten.
 
-### Die Karte teilt sich
+### Aus vier Zonen werden zwei Staaten
 
-Auf dieser Seite findest du heraus, wie aus vier Zonen zwei Staaten wurden. Danach kannst du erklären, wie es 1949 zur doppelten Staatsgründung kam. Schalte die Karte durch und vergleiche die drei Stände.
+Die westlichen Zonen und die sowjetische Zone entfernten sich immer weiter voneinander. Auf dieser Seite findest du heraus, wie daraus zwei Staaten wurden. Danach kannst du erklären, wie es 1949 zur Gründung von zwei deutschen Staaten kam.
+
+Die Karte beantwortet die Frage: Welche Gebiete gehörten 1946, 1947 und 1949 zusammen? Schalte die drei Stände durch und vergleiche sie.
 
 Interaktiv: Karte von Deutschland. 1946 gibt es vier Besatzungszonen. 1947 bilden die amerikanische und die britische Zone die Bizone. 1949 entstehen die Bundesrepublik im Westen und die DDR im Osten.
 
 ### Zwei Wege zu zwei Staaten
 
-**Im Westen:** Am 1. Juli 1948 übergaben die Westmächte den Ministerpräsidenten der Länder die „Frankfurter Dokumente“. Sie baten die Deutschen, eine Verfassung für einen westdeutschen Staat vorzubereiten. Am 1. September 1948 trat der **Parlamentarische Rat** in Bonn zusammen. Am 23. Mai 1949 wurde das Grundgesetz verkündet und trat in Kraft, im August wählten die Menschen den ersten Bundestag. Konrad Adenauer wurde Kanzler. Die Gründer wollten den neuen Staat als **Provisorium** verstehen, bis Deutschland wieder vereint wäre.
+**Die Lage.** Die Siegermächte konnten sich nicht einigen, wie ganz Deutschland regiert werden sollte. Die Westmächte wollten in ihren Zonen nicht länger warten: Die Wirtschaft sollte wachsen, und die Menschen dort sollten nicht in den Einfluss der Sowjetunion geraten.
 
-**Im Osten:** Dort bereitete die SED mit einem Volkskongress eine Verfassung vor. Am 7. Oktober 1949 wurde die Deutsche Demokratische Republik gegründet. Ihre Führung sah sich als Antwort auf den westlichen Staat.
+**Im Westen: der Auftrag.** Am 1. Juli 1948 baten die Westmächte die Ministerpräsidenten, eine Verfassung für einen Staat im Westen vorzubereiten. Das waren die Regierungschefs der Länder. So heißen die Teilgebiete innerhalb der Zonen. Diese Schreiben heißen „Frankfurter Dokumente“.
 
-**Zwei Sichten:** Der Westen sagte: Die Sowjetunion hat durch Druck und Blockade eine gemeinsame Lösung verhindert. Der Osten sagte: Der Westen hat mit Währungsreform und Weststaat die Spaltung begonnen. Beide erhoben den Anspruch, für ganz Deutschland zu sprechen.
+**Im Westen: die Sorge der Deutschen.** Viele deutsche Politiker wollten Freiheit, Demokratie und Wiederaufbau. Zugleich fürchteten sie, ein eigener Staat im Westen würde die Teilung festigen. Deshalb sollte er nur vorläufig sein, ein **Provisorium**, bis Deutschland wieder vereint wäre.
 
-Bild: Eine abgegriffene Banknote Fünf Deutsche Mark, Serie 1948, in Braun und Grün. Rechts sitzt eine Figur mit Zirkel auf einem Globus vor einem Schiff. Bildunterschrift: Fünf Deutsche Mark, Serie 1948. Die neue Währung der Westzonen galt ab 20. Juni 1948. Die Sowjetunion sah darin einen Schritt zur Spaltung. Erklärung des Streits: siehe Text.
+**Im Westen: der neue Staat.** Am 1. September 1948 trat in Bonn der **Parlamentarische Rat** zusammen. Er schrieb das Grundgesetz, das am 23. Mai 1949 verkündet wurde und in Kraft trat. Über den Text stimmten nicht die Menschen selbst ab, sondern die Parlamente der Länder, die Landtage. Im August wählten die Menschen den ersten Bundestag, ihr neues Parlament. Konrad Adenauer wurde Kanzler.
 
-- **Parlamentarischer Rat**: Die Versammlung von 65 Abgeordneten der Länder, die 1948 und 1949 in Bonn das Grundgesetz schrieb.
+**Im Osten.** Dort bestimmte vor allem die SED, die Sozialistische Einheitspartei Deutschlands. Sie folgte der Sowjetunion und wollte einen sozialistischen Staat. Mit einer Versammlung, dem Volkskongress, bereitete sie eine Verfassung vor. Frei mitentscheiden konnten die Menschen dort nicht. Am 7. Oktober 1949 wurde die Deutsche Demokratische Republik (DDR) gegründet. Ihre Führung stellte sie als Antwort auf den Staat im Westen dar.
+
+**Zwei Sichten.** Die Westmächte und die Regierung der Bundesrepublik sagten: Die Sowjetunion hat mit Druck und Blockade eine gemeinsame Lösung verhindert. Die Sowjetunion und die Führung der DDR sagten: Der Westen hat mit dem neuen Geld und dem eigenen Staat die Spaltung begonnen. Beide deutschen Staaten behaupteten, für ganz Deutschland zu sprechen.
+
+Bild: Eine abgegriffene Banknote Fünf Deutsche Mark, Serie 1948, in Braun und Grün. Rechts sitzt eine Figur mit Zirkel auf einem Globus vor einem Schiff. Bildunterschrift: Fünf Deutsche Mark, Serie 1948. Diese neue Währung galt ab dem 20. Juni 1948 in den westlichen Zonen. Die Sowjetunion sah darin einen Schritt zur Spaltung.
+
+- **Parlamentarischer Rat**: Die Versammlung von 65 Abgeordneten aus den westlichen Ländern, die 1948 und 1949 in Bonn das Grundgesetz schrieb.
 
 ### Übung
 
@@ -71,10 +79,10 @@ Bild: Eine abgegriffene Banknote Fünf Deutsche Mark, Serie 1948, in Braun und G
 
 ### Aufgabe staat-reihenfolge
 
-- Aufgabe: Bring die Schritte zur Gründung der beiden Staaten in die richtige Reihenfolge.
+- Aufgabe: Wie entstanden die beiden Staaten? Bring die Schritte in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Die Westmächte übergeben die Frankfurter Dokumente, 2. Der Parlamentarische Rat tritt in Bonn zusammen, 3. Das Grundgesetz tritt in Kraft, 4. Die Menschen im Westen wählen den ersten Bundestag, 5. Die DDR wird gegründet
-- Erklärung: Juli 1948, September 1948, Mai 1949, August 1949 und Oktober 1949.
+- Lösung: 1. Die Westmächte überreichen die Frankfurter Dokumente, 2. Der Parlamentarische Rat tritt in Bonn zusammen, 3. Das Grundgesetz tritt in Kraft, 4. Die Menschen im Westen wählen den ersten Bundestag, 5. Die DDR wird gegründet
+- Erklärung: Der Auftrag der Westmächte kam im Juli 1948, der Parlamentarische Rat im September 1948. Grundgesetz (Mai 1949) und Wahl (August 1949) folgten. Die DDR entstand im Oktober 1949, nach dem Staat im Westen.
 - Link: [../?via=tutor#staat-reihenfolge](../?via=tutor#staat-reihenfolge)
 
 ### Aufgabe staat-zonen
@@ -82,17 +90,17 @@ Bild: Eine abgegriffene Banknote Fünf Deutsche Mark, Serie 1948, in Braun und G
 - Aufgabe: Welche Besatzungszonen bildeten zusammen die Bundesrepublik Deutschland?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die drei Westzonen, ohne Saarland und West-Berlin – Die Westzonen schlossen sich zusammen.
-  - ✗ Die amerikanische und die britische Zone allein – Diese bildeten 1947 die Bizone, die Franzosen kamen 1948 und 1949 dazu.
-  - ✗ Die britische und die französische Zone zusammen mit Berlin – Die amerikanische Zone gehörte dazu, ganz Berlin nicht.
-  - ✗ Alle vier Zonen, mit der sowjetischen Zone – Aus der sowjetischen Zone wurde die DDR.
-- Lösung: Die drei Westzonen, ohne Saarland und West-Berlin
-- Erklärung: Aus drei Zonen im Westen wurde die Bundesrepublik, aus der sowjetischen Zone die DDR.
+  - ✓ Die amerikanische, die britische und die französische Zone – Richtig. Diese drei Zonen schlossen sich zusammen. Das Saarland und West-Berlin gehörten noch nicht dazu.
+  - ✗ Die amerikanische und die britische Zone allein – Diese beiden bildeten 1947 die Bizone. Die französische Zone kam später dazu.
+  - ✗ Die britische und die französische Zone zusammen mit ganz Berlin – Die amerikanische Zone gehörte auch dazu, Berlin dagegen nicht.
+  - ✗ Alle vier Zonen, also auch die sowjetische Zone – Aus der sowjetischen Zone wurde die DDR.
+- Lösung: Die amerikanische, die britische und die französische Zone
+- Erklärung: Aus den drei westlichen Zonen wurde die Bundesrepublik, aus der sowjetischen Zone die DDR.
 - Link: [../?via=tutor#staat-zonen](../?via=tutor#staat-zonen)
 
 ### Aufgabe staat-blockade
 
-- Aufgabe: Die Sperre der Wege nach West-Berlin begann am 24. Juni 1948 und endete am 12. Mai 1949. Wie viele Monate dauerte sie ungefähr?
+- Aufgabe: Die Berlin-Blockade begann am 24. Juni 1948 und endete am 12. Mai 1949. Wie viele Monate dauerte sie ungefähr?
 - Antwortformat: eine Zahl eintippen (Monate)
 - Lösung: 11 Monate (erlaubte Abweichung: 0,5 Monate)
 - Erklärung: Vom späten Juni 1948 bis Mitte Mai 1949 sind es knapp elf Monate.
@@ -105,10 +113,10 @@ Bild: Eine abgegriffene Banknote Fünf Deutsche Mark, Serie 1948, in Braun und G
 - Aufgabe: Welche Aussagen über die Gründung der Bundesrepublik stimmen?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Westmächte baten die Ministerpräsidenten der Länder, eine Verfassung vorzubereiten. – Das waren die Frankfurter Dokumente.
-  - ✓ Die Gründer sahen den neuen Staat als Provisorium bis zur Einheit. – Darum hieß der Text Grundgesetz.
-  - ✗ Das Volk stimmte 1949 in einer Volksabstimmung über das Grundgesetz ab. – Die Landtage der Länder stimmten zu, nicht das Volk.
-  - ✗ Im Parlamentarischen Rat saßen Abgeordnete aus allen vier Besatzungszonen. – Er bestand aus Abgeordneten der Westländer.
-- Lösung: Die Westmächte baten die Ministerpräsidenten der Länder, eine Verfassung vorzubereiten.; Die Gründer sahen den neuen Staat als Provisorium bis zur Einheit.
-- Erklärung: Der Staat sollte nach dem Willen seiner Gründer vorläufig sein, bis Deutschland vereint wäre.
+  - ✓ Die Westmächte baten die Ministerpräsidenten, eine Verfassung vorzubereiten. – Richtig. Diese Bitte steht in den Frankfurter Dokumenten.
+  - ✓ Die Gründer sahen den neuen Staat als vorläufig an, bis zur Einheit. – Richtig. Deshalb nannten sie den Text Grundgesetz und nicht Verfassung.
+  - ✗ Das Volk stimmte 1949 in einer Volksabstimmung über das Grundgesetz ab. – Nicht das Volk stimmte ab, sondern die Parlamente der Länder, die Landtage.
+  - ✗ Im Parlamentarischen Rat saßen Abgeordnete aus allen vier Besatzungszonen. – Seine Abgeordneten kamen nur aus den Ländern der westlichen Zonen.
+- Lösung: Die Westmächte baten die Ministerpräsidenten, eine Verfassung vorzubereiten.; Die Gründer sahen den neuen Staat als vorläufig an, bis zur Einheit.
+- Erklärung: Die Gründer wollten die Teilung nicht für immer festschreiben. Deshalb sollte der Staat nur vorläufig sein, bis Deutschland wieder vereint wäre.
 - Link: [../?via=tutor#staat-provisorium](../?via=tutor#staat-provisorium)

@@ -39,29 +39,53 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Four zones for one country”
 
-What the victorious powers decided at Potsdam in 1945 and how they divided Germany into occupation zones.
+How the victorious powers divided Germany into occupation zones in 1945 and what they decided at Potsdam.
 
 ### Who governs now?
 
-**Key question of the chapter: was 1945 really a "zero hour"?** First you find out who is in charge in Germany in May 1945. After that you can explain how the victorious powers divided the country and what they decided at Potsdam.
+**Key question of the chapter: was 1945 really a "zero hour"?** A "zero hour" means: everything starts completely new.
 
-Interactive: Large timeline with the years 1945 to 1949. Marked are the Potsdam Conference in 1945, the currency reform in 1948 and the founding of two states in 1949.
+In 1945 Germany has lost the war. Who governs the country now? You find out on this page. After that you can explain how the victorious powers, the countries that had won the war, divided Germany and what they decided at Potsdam.
 
-The map shows two stages. Switch between them and watch where the borders run.
+When does this story take place? The timeline shows you.
 
-Interactive: Map of Germany in 1945. In May the whole country belongs to the German Reich. In summer the victorious powers divide it into an American (south), British (north-west), French (south-west) and Soviet zone (east). East of the Oder and Neisse, Poland and the Soviet Union administer the former German areas.
+Interactive: Large timeline with the years 1945 to 1949. Marked are the Potsdam Conference in 1945, the new money in 1948 and the founding of two states in 1949.
+
+How did the map of Germany change from May to summer 1945? The map shows both points in time. Switch between them and watch where the borders run.
+
+Interactive: Map of Germany in 1945. In May the whole country belongs to the German Reich. In summer the victorious powers divide it into an American (south), British (north-west), French (south-west) and Soviet zone (east). Poland and the Soviet Union administer the areas east of the Oder and Neisse.
 
 ### Occupation zones and Potsdam
 
-On 8 May 1945 Germany no longer has a government able to act. On 5 June 1945 the USA, the Soviet Union, Great Britain and France take over supreme authority. They divide the country into four **occupation zones**: areas in which one victorious power governs each. Berlin lies in the Soviet zone and is divided into four sectors. Common questions are decided by the **Allied Control Council** in Berlin, but only unanimously.
+**No government any more.** On 8 May 1945 the Wehrmacht, the German military, surrenders: it gives up. Germany has lost the war and no longer has a government that can act. That is why the four victorious powers take over the government on 5 June 1945: the USA, the Soviet Union, Great Britain and France.
 
-From 17 July to 2 August 1945 Truman, Stalin and Churchill, later his successor Attlee, meet at Potsdam. The result is called the **Potsdam Agreement**. The victors want to demilitarise, denazify and democratise Germany. They also want reparations: Germany is to make up for war damage, with each power taking goods from its own zone. Poland and the Soviet Union administer the areas east of the Oder and Neisse for the time being. Germans from Poland, Czechoslovakia and Hungary are to be moved to the zones in an orderly and humane way. In reality this often happened with violence.
+**Why the victorious powers govern themselves.** Germany had started the war and attacked many countries. This was never to happen again. So the victorious powers wanted to decide for themselves what happens in Germany.
 
-Picture: Black-and-white photo: Stalin in uniform, Truman in a suit with a bow tie and Churchill in uniform stand side by side, with more men behind them. Caption: Stalin, Truman and Churchill (from left) shortly before the start of the Potsdam Conference on 17 July 1945. The photo shows who decided: three heads of government, no German.
+**Four zones.** The victorious powers divide the country into four **occupation zones**. One of them governs in each zone. The capital Berlin lies in the middle of the Soviet zone. Even so, it is divided separately, into four parts called sectors.
 
-- **Occupation zone**: An area of Germany in which one victorious power held governing authority in 1945.
+**Common questions.** Matters that concern the whole of Germany are to be decided by the **Allied Control Council** in Berlin. "Allied" means partners in the war: here, the four victorious powers. The Council can only decide something if all four agree.
 
-- **Potsdam Agreement**: The decision of the USA, the Soviet Union and Great Britain of 2 August 1945 on how Germany was to be administered and reorganised.
+**The meeting at Potsdam.** From 17 July to 2 August 1945 the heads of government of three victorious powers meet at Potsdam near Berlin: Truman (USA), Stalin (Soviet Union) and Churchill (Great Britain). During the meeting Attlee becomes Churchill's successor. France is not there. The decisions of the three are called the **Potsdam Agreement**.
+
+**The aims.** Germany is never to start a war again. That is why the victorious powers want to demilitarise the country, that is, take away its military and weapons. They want to denazify it, that is, get rid of National Socialism. And they want to democratise it: Germany is to become a democracy.
+
+**The trial at Nuremberg.** The victorious powers also want to punish the most important perpetrators. So from November 1945 the trial of the main war criminals is held at Nuremberg.
+
+**Reparations.** The war had caused huge damage, especially in the Soviet Union. So the victorious powers demand **reparations**: Germany is to make up for the damage. To do this, each victorious power takes goods, for example machines, from its own zone. The Soviet Union also gets a share from the western zones, the zones of the other three victorious powers.
+
+**The areas in the east.** The Oder and the Neisse are two rivers. Poland and the Soviet Union now administer the German areas east of them. Stalin wants to keep the east of Poland for the Soviet Union. In return, Poland is to get German areas. The USA and Great Britain do not want to fix the new border yet. So the administration is only provisional, until there is a peace treaty.
+
+**Moving the Germans.** Many Germans live in Poland, Czechoslovakia and Hungary. These states want them to leave. People in Poland and Czechoslovakia in particular had suffered badly under German rule. The three victorious powers agree, but demand that the move is orderly and humane. In reality it often happened with violence. The people affected were not asked. This move, called a “transfer” in the agreement, is part of the expulsion you already know about.
+
+**Zones, but not states.** The four zones are not states of their own. In economic matters the victorious powers were to go on treating Germany as one whole.
+
+Picture: Black-and-white photo: Stalin in uniform, Truman in a suit with a bow tie and Churchill in uniform stand side by side, with more men behind them. Caption: Stalin, Truman and Churchill (from left) shortly before the start of the Potsdam Conference on 17 July 1945. The photo shows who decided at Potsdam: the heads of government of three victorious powers. No German was there.
+
+- **Occupation zone**: A part of Germany that one of the four victorious powers governed from 1945.
+
+- **Potsdam Agreement**: The decisions of the USA, the Soviet Union and Great Britain of 2 August 1945 on how Germany was to be run and rebuilt.
+
+What exactly did the three victorious powers decide about moving the Germans and about Poland's border? Read the original words here.
 
 > The Three Governments, having considered the question in all its aspects, recognize that the transfer to Germany of German populations, or elements thereof, remaining in Poland, Czechoslovakia and Hungary, will have to be undertaken. They agree that any transfers that take place should be effected in an orderly and humane manner.
 >
@@ -71,18 +95,20 @@ Picture: Black-and-white photo: Stalin in uniform, Truman in a suit with a bow t
 >
 > – Truman, Stalin, Attlee, Potsdam Agreement, section IX B, 2 August 1945 (numbering after FRUS), 1945
 
+Who wrote this source, when, for whom and why? The table sums this up. A **remnant** is a source that comes directly from the events themselves. A **tradition** was written to tell people later on about something.
+
 Source card for the Potsdam Agreement:
 - Question | Answer
-- What? | The final protocol of the Potsdam Conference
+- What? | The closing document of the Potsdam Conference (the final protocol)
 - Who? | The heads of government of the USA, the Soviet Union and Great Britain
 - When? | 2 August 1945
-- For whom? | For the occupation authorities and the governments of the victors
-- Why? | The victors wanted to set out how to administer Germany together
-- Remnant or tradition? | Remnant: a document from the time itself (excerpts, English original)
+- For whom? | For the governments of the victorious powers and their administrations in the zones
+- Why? | The victorious powers wanted to set out how to govern Germany together
+- Remnant or tradition? | Remnant: the document has survived from the time itself (here excerpts, the original is English)
 
 **Remember: Note**
 
-The zones are not states yet. According to the agreement Germany was to be treated as one economic unit.
+The four zones are not states. In economic matters Germany was to stay one whole.
 
 ### Practice
 
@@ -96,31 +122,31 @@ The zones are not states yet. According to the agreement Germany was to be treat
 
 ### Exercise zonen-staedte
 
-- Task: Match each city to the occupation zone it lay in during summer 1945.
+- Task: Which occupation zone was each city in during summer 1945? Match them.
 - Answer format: match each item on the left with one on the right
 - Solution: Cologne – British zone; Frankfurt am Main – American zone; Freiburg – French zone; Dresden – Soviet zone
-- Explanation: Cologne lay in the north-west, Frankfurt in the south, Freiburg in the south-west and Dresden in the east.
+- Explanation: Cologne was in the north-west, so in the British zone. Frankfurt belonged to the American zone in the south, Freiburg to the French zone in the south-west and Dresden to the Soviet zone in the east.
 - Link: [../?via=tutor#zonen-staedte](../?via=tutor#zonen-staedte)
 
 ### Exercise zonen-reihenfolge
 
 - Task: Put the events of 1945 in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. The German armed forces surrender unconditionally, 2. The four victorious powers take over governing authority, 3. The heads of government meet at Potsdam, 4. The trial of the main war criminals begins at Nuremberg
-- Explanation: Surrender on 8 May, takeover on 5 June, Potsdam from 17 July and the trial at Nuremberg from 20 November.
+- Solution: 1. The German military surrenders without any conditions, 2. The four victorious powers take over the government, 3. The heads of government meet at Potsdam, 4. The trial of the main war criminals begins at Nuremberg
+- Explanation: The military gave up on 8 May. Because there was no government any more, the victorious powers took over on 5 June. From 17 July they met at Potsdam, and from 20 November the trial at Nuremberg was held.
 - Link: [../?via=tutor#zonen-reihenfolge](../?via=tutor#zonen-reihenfolge)
 
 ### Exercise zonen-beschluesse
 
-- Task: Which decisions did the victors take at Potsdam in 1945?
+- Task: What did the victorious powers decide at Potsdam in 1945?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Germany is to be demilitarised and denazified. – That was a shared aim of the victors.
-  - ✓ Each power takes reparations from its own zone. – That is how the agreement arranged it. The Soviet Union also got a share from the western zones.
-  - ✗ The border on the Oder and Neisse is final. – It was to become final only in a peace treaty.
-  - ✗ The four zones become four states of their own. – Germany was to be treated as one economic unit.
-- Solution: Germany is to be demilitarised and denazified.; Each power takes reparations from its own zone.
-- Explanation: Potsdam regulated the administration, not a division into states. The final order stayed open.
+  - ✓ Germany is to be demilitarised and denazified. – Yes, because Germany was never to start a war again.
+  - ✓ Each victorious power takes reparations from its own zone. – Yes, that is what the agreement says. The Soviet Union also got a share from the western zones.
+  - ✗ The new border on the Oder and Neisse is final from now on. – Only a peace treaty was to decide the border for good.
+  - ✗ The four zones are to become four German states of their own. – The zones are not states. In economic matters Germany was to stay one whole.
+- Solution: Germany is to be demilitarised and denazified.; Each victorious power takes reparations from its own zone.
+- Explanation: Potsdam was about how the victorious powers would run Germany, not about new states. What Germany would look like in the long run stayed open.
 - Link: [../?via=tutor#zonen-beschluesse](../?via=tutor#zonen-beschluesse)
 
 ### Exercise zonen-grenze
@@ -128,10 +154,10 @@ The zones are not states yet. According to the agreement Germany was to be treat
 - Task: The agreement calls the administration of the areas east of the Oder and Neisse “provisional”. What follows from this word?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Only a peace treaty was to fix the final border. – Right, the victors put the question off.
+  - ✓ Only a peace treaty was to fix the final border. – Right, the victorious powers put the decision off until later.
   - ✗ Poland had to give the areas back to Germany after a few years. – The agreement says nothing about that.
   - ✗ German authorities went on administering the areas. – Administration lay with Poland and the Soviet Union.
   - ✗ The Soviet Union was allowed to fix the border alone. – The agreement provided for a joint settlement.
 - Solution: Only a peace treaty was to fix the final border.
-- Explanation: “Provisional” means the question stayed open. In fact the Federal Republic recognised the border only later.
+- Explanation: “Provisional” means: it applies for now but is not yet final. The Federal Republic, the later state in the west, recognised the border only many years afterwards.
 - Link: [../?via=tutor#zonen-grenze](../?via=tutor#zonen-grenze)

@@ -39,31 +39,45 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Leben in den Trümmern“
 
-Wie die Menschen nach 1945 lebten, und ob man von einer „Stunde Null“ sprechen kann.
+Wie die Menschen nach 1945 lebten und ob 1945 eine „Stunde Null“ war.
 
 ### Ein Brief aus dem Winter
 
-Winter 1946/47 in Frankfurt am Main. **Lotte Brandt** (13) schreibt an ihren Vater, der noch in Kriegsgefangenschaft ist. Familie und Brief sind **erfunden**. Sie stützen sich auf Berichte der Zeit über Hunger, Kälte und Wohnungsnot. Auf dieser Seite kannst du den Alltag nach 1945 beschreiben. Am Ende urteilst du über die Leitfrage des Kapitels.
+Winter 1946/47 in Frankfurt am Main. **Lotte Brandt** (13) schreibt an ihren Vater. Er ist noch in Kriegsgefangenschaft: Weil er Soldat war, halten ihn die Siegermächte fest.
+
+Die Familie und der Brief sind **erfunden**. Was Lotte über Hunger, Kälte und Wohnungsnot schreibt, stützt sich aber auf Berichte aus der Zeit.
+
+Auf dieser Seite lernst du, den Alltag nach 1945 zu beschreiben. Am Ende beantwortest du die Leitfrage des Kapitels.
 
 > Lieber Vater, wir wohnen noch in der Wohnung, aber nur in zwei Zimmern. Im dritten wohnen Frau Sommer und ihr Sohn Paul. Sie sind aus Breslau gekommen. Es ist so kalt, dass das Wasser im Eimer friert. Mutter hat Opas Uhr gegen Kartoffeln getauscht. Auf unseren Karten gibt es viel zu wenig. Komm bald heim. Deine Lotte
 >
 > – Lotte Brandt (erfundene Figur), erfundener Brief, 1947
 
-Bild: Schwarzweißfoto: Die Fassade eines großen, ausgebrannten Gebäudes mit eingestürzten Dachteilen, davor ein Schuttberg, auf der Straße ein Pferdefuhrwerk und ein Geländewagen. Bildunterschrift: Trümmer einer Schule in Berlin, Juli 1945 (Foto eines US-Soldaten, Darstellung der Zerstörung, kein Frankfurter Motiv). Es zeigt, in was für Städten die Menschen lebten.
+Bild: Schwarzweißfoto: Die Fassade eines großen, ausgebrannten Gebäudes mit eingestürzten Dachteilen, davor ein Schuttberg, auf der Straße ein Pferdefuhrwerk und ein Geländewagen. Bildunterschrift: Eine zerstörte Schule in Berlin, Juli 1945. Ein US-Soldat hat das Foto gemacht. Es zeigt nicht Frankfurt, aber in solchen Trümmern lebten die Menschen in vielen Städten.
 
 - Aufgabe `alltag-brief` (unten)
 
 ### Hunger, Kälte, Wohnungsnot
 
-In vielen Städten waren 1945 große Teile der Wohnungen zerstört. Dazu kamen Millionen Flüchtlinge und Vertriebene. Die Behörden wiesen ihnen Zimmer in fremden Wohnungen zu. Eine solche **Einquartierung** war oft eng und führte zu Streit.
+**Zerstörte Wohnungen.** 1945 waren in vielen Städten große Teile der Wohnungen zerstört. Gleichzeitig kamen Millionen Flüchtlinge und Vertriebene an. Sie hatten ihre Heimat verloren und brauchten ein Dach über dem Kopf.
 
-Lebensmittel gab es nur auf **Lebensmittelkarten**. Sie gaben für jede Person eine festgelegte Menge. In vielen Städten waren das 1946 und 1947 oft nur 1.000 bis 1.500 Kalorien am Tag, weniger, als ein Erwachsener braucht. Fabriken und Bahnen lagen in Trümmern. Deutschland fehlten die Äcker der verlorenen Ostgebiete, und es gab mehr Menschen zu ernähren. Wer konnte, machte eine **Hamsterfahrt**: Er fuhr aufs Land und tauschte dort Besitz gegen Essen. Auf dem **Schwarzmarkt** wurde verbotener Handel getrieben. Eine Zigarette galt dort fast wie Geld. Der Winter 1946/47 war außergewöhnlich kalt, Kohle fehlte.
+**Einquartierung.** Deshalb wiesen die Behörden ihnen Zimmer in fremden Wohnungen zu. Das nennt man **Einquartierung**. Wer dort schon wohnte, musste zusammenrücken. Weil es eng war, gab es oft Streit.
 
-Die Familie Brandt kommt durch. Konrad, Lottes Großvater, wird als „Mitläufer“ eingestuft, also als jemand, der nur mitgemacht hat. Ab 1947 unterrichtet er wieder.
+**Lebensmittelkarten.** Essen war knapp. Damit jeder etwas bekam, gab es Lebensmittel nur auf **Lebensmittelkarten**. Sie erlaubten jeder Person eine feste Menge. 1946 und 1947 waren das in vielen Städten oft nur 1.000 bis 1.500 Kalorien am Tag. Ein Erwachsener braucht mehr.
 
-Bild: Foto eines Holzrahmens, hinter Glas viele aufgeklebte Papierkarten: Tabellen für Lebensmittelaufrufe, eine Lebensmittelkarte für Erwachsene, eine orangefarbene Reichskleiderkarte. Bildunterschrift: Lebensmittelkarten und Bezugskarten aus Wien, 1946 bis 1948. Es sind Karten aus Österreich, das ebenfalls besetzt war. Das Prinzip war in Deutschland gleich: Essen gab es nur gegen Karte.
+**Warum das Essen fehlte.** Fabriken und Bahnen lagen in Trümmern. Deshalb konnte man wenig herstellen und wenig befördern. Von den Äckern östlich von Oder und Neiße kam kein Essen mehr, denn dort bestimmten jetzt Polen und die Sowjetunion. Zugleich mussten im übrigen Land mehr Menschen satt werden.
 
-- **Schwarzmarkt**: Verbotener Handel, bei dem Waren gegen Tauschgüter oder zu hohen Preisen den Besitzer wechseln.
+**Hamsterfahrten.** Weil die Karten nicht reichten, halfen sich die Menschen selbst. Wer konnte, fuhr aufs Land und tauschte bei Bauern Dinge gegen Essen. Das nannte man eine **Hamsterfahrt**. Die Bauern hatten Lebensmittel und bekamen dafür Sachen, die sie gebrauchen konnten.
+
+**Schwarzmarkt.** Auf dem **Schwarzmarkt** handelten Menschen mit Waren, obwohl das verboten war. Sie taten es, weil sie anders nicht genug bekamen. Zigaretten galten dort fast wie Geld.
+
+**Der kalte Winter.** Der Winter 1946/47 war außergewöhnlich kalt. Weil Kohle fehlte, konnten viele kaum heizen.
+
+**Die Familie Brandt.** Die Brandts überstehen den Winter. Danach gibt es für Konrad, Lottes Großvater, eine gute Nachricht: Er wird als „Mitläufer“ eingestuft, also als jemand, der nur mitgemacht hat. Deshalb darf er ab 1947 wieder unterrichten.
+
+Bild: Foto eines Holzrahmens, hinter Glas viele aufgeklebte Papierkarten: Tabellen für Lebensmittelaufrufe, eine Lebensmittelkarte für Erwachsene, eine orangefarbene Reichskleiderkarte. Bildunterschrift: Lebensmittelkarten und andere Bezugskarten aus Wien, 1946 bis 1948. Auch Österreich war damals besetzt. Wie in Deutschland gab es Essen nur mit Karte.
+
+- **Schwarzmarkt**: Verbotener Handel, bei dem man Waren tauscht oder sehr teuer verkauft.
 
 ### Übung
 
@@ -73,65 +87,82 @@ Bild: Foto eines Holzrahmens, hinter Glas viele aufgeklebte Papierkarten: Tabell
 
 ### Urteil: Stunde Null?
 
-**Leitfrage: War 1945 wirklich eine „Stunde Null“?** Das Wort sagt: Alles beginnt neu, bei null. Prüfe an den Belegen des Kapitels, ob das stimmt.
+**Leitfrage: War 1945 wirklich eine „Stunde Null“?** Das Wort sagt: Alles beginnt neu, bei null.
+
+Zwei Begriffe helfen dir beim Urteil. Ein **Bruch** heißt: Etwas ist plötzlich anders. **Kontinuität** heißt: Etwas geht weiter wie vorher. Prüfe mit den Belegen des Kapitels, was davon überwiegt.
 
 - Aufgabe `urteil-belege` (unten)
 
 - Aufgabe `urteil-urteil` (unten)
 
+- Aufgabe `urteil-schwarzmarkt` (unten)
+
 ### Aufgabe alltag-brief
 
-- Aufgabe: Lotte schreibt einen Brief aus dem Winter 1946/47. Welche Zustände der Nachkriegszeit kommen in ihrem Brief vor?
+- Aufgabe: Welche Sorgen der Nachkriegszeit kommen in Lottes Brief aus dem Winter 1946/47 vor?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Wohnungsnot und Einquartierung von Flüchtlingen – Eine fremde Familie lebt im dritten Zimmer.
-  - ✓ Mangel an Heizmaterial – Wasser, das im Eimer friert, zeigt eine kalte Wohnung.
-  - ✓ Tauschhandel gegen Lebensmittel – Eine Uhr wird gegen Kartoffeln getauscht.
-  - ✗ Die Zahlung von Reparationen – Davon steht nichts im Brief.
-- Lösung: Wohnungsnot und Einquartierung von Flüchtlingen; Mangel an Heizmaterial; Tauschhandel gegen Lebensmittel
-- Erklärung: Der Brief zeigt drei Sorgen, die viele Familien teilten.
+  - ✓ Zu wenig Wohnraum für alle – Im dritten Zimmer wohnen Frau Sommer und Paul, die aus Breslau kommen.
+  - ✓ Zu wenig Brennstoff im Haus – Das Wasser friert im Eimer, weil die Wohnung so kalt ist.
+  - ✓ Tauschen, um Essen zu haben – Die Mutter gibt die Uhr her, weil Kartoffeln gerade mehr wert sind.
+  - ✗ Das Bezahlen von Reparationen – Davon steht nichts im Brief.
+- Lösung: Zu wenig Wohnraum für alle; Zu wenig Brennstoff im Haus; Tauschen, um Essen zu haben
+- Erklärung: Viele Familien hatten dieselben drei Sorgen wie Lotte, nämlich Wohnen, Heizen und Essen.
 - Link: [../?via=tutor#alltag-brief](../?via=tutor#alltag-brief)
 
 ### Aufgabe alltag-begriffe
 
-- Aufgabe: Ordne jedem Begriff aus dem Alltag nach 1945 die passende Erklärung zu.
+- Aufgabe: Was bedeuten die Wörter aus dem Alltag nach 1945? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Lebensmittelkarte – Berechtigt zu einer festgelegten Menge Essen; Schwarzmarkt – Verbotener Handel mit Tauschware; Einquartierung – Zuweisung eines Zimmers in einer fremden Wohnung; Hamsterfahrt – Fahrt aufs Land, um Besitz gegen Essen zu tauschen
-- Erklärung: Alle vier Wörter beschreiben, wie Menschen den Mangel bewältigten.
+- Lösung: Lebensmittelkarte – Erlaubt, eine feste Menge Essen zu bekommen; Schwarzmarkt – Verbotener Handel, auch durch Tauschen; Einquartierung – Die Behörde gibt jemandem ein Zimmer in fremder Wohnung; Hamsterfahrt – Fahrt aufs Land, um Dinge gegen Essen zu tauschen
+- Erklärung: Alle vier Wörter zeigen, wie die Menschen mit dem Mangel an Essen und Wohnungen zurechtkamen.
 - Link: [../?via=tutor#alltag-begriffe](../?via=tutor#alltag-begriffe)
 
 ### Aufgabe alltag-hunger
 
-- Aufgabe: Ein Erwachsener braucht etwa 2.400 Kalorien am Tag. Auf den Karten stehen in einer Stadt 1.200 Kalorien. Wie viel Prozent seines Bedarfs deckt die Karte?
+- Aufgabe: Ein Erwachsener braucht etwa 2.400 Kalorien am Tag. In einer Stadt gibt es auf die Karte nur 1.200 Kalorien. Wie viel Prozent von dem, was er braucht, bekommt er?
 - Antwortformat: eine Zahl eintippen (%)
 - Lösung: 50 %
-- Erklärung: Die Karte deckt die Hälfte. Die Lücke entstand aus mehreren Folgen des Krieges, nämlich zerstörte Verkehrswege, verlorene Äcker im Osten und mehr Menschen.
+- Erklärung: Er bekommt nur die Hälfte. Schuld waren mehrere Folgen des Krieges: Bahnen waren zerstört, Äcker im Osten fehlten, und mehr Menschen mussten satt werden.
 - Typische Fehler und was die App sagt:
-  - 200: Du hast den Bedarf durch die Karte geteilt. Gefragt ist, welcher Teil des Bedarfs gedeckt ist.
+  - 200: Du hast den Bedarf durch die Menge auf der Karte geteilt. Gefragt ist, welchen Teil des Bedarfs man bekommt.
 - Link: [../?via=tutor#alltag-hunger](../?via=tutor#alltag-hunger)
 
 ### Aufgabe urteil-belege
 
-- Aufgabe: Welche Belege des Kapitels sprechen dagegen, dass 1945 alles bei null begann?
+- Aufgabe: Was aus diesem Kapitel spricht dagegen, dass 1945 alles bei null begann?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Viele Lehrer und Beamte arbeiteten nach der Einstufung als Mitläufer weiter. – Auch im Neuen waren Menschen aus der Zeit davor tätig.
-  - ✓ Hunger und Wohnungsnot waren Folgen des Krieges und dauerten an. – Die Not entstand nicht erst 1945 und endete nicht an einem Tag.
-  - ✗ Vier Siegermächte regierten jetzt das Land. – Das ist ein Bruch. Er spricht für einen Neubeginn.
-  - ✗ Die Wehrmacht hatte bedingungslos kapituliert. – Auch das ist ein Bruch mit der Zeit davor.
-- Lösung: Viele Lehrer und Beamte arbeiteten nach der Einstufung als Mitläufer weiter.; Hunger und Wohnungsnot waren Folgen des Krieges und dauerten an.
-- Erklärung: Es gab Brüche und Kontinuitäten. Ein Urteil wägt beides ab.
+  - ✓ Wer „Mitläufer“ war, durfte oft weiter arbeiten. – Menschen aus der Zeit vorher arbeiteten also auch danach, etwa als Lehrer.
+  - ✓ Hunger und Wohnungsnot hörten 1945 nicht auf. – Die Not war eine Folge des Krieges und ging noch Jahre weiter.
+  - ✗ Vier Siegermächte regierten jetzt das Land. – Das ist ein Bruch: Er spricht für einen Neubeginn, nicht dagegen.
+  - ✗ Die Wehrmacht hatte ohne Bedingungen aufgegeben. – Auch das ist ein Bruch mit der Zeit vorher.
+- Lösung: Wer „Mitläufer“ war, durfte oft weiter arbeiten.; Hunger und Wohnungsnot hörten 1945 nicht auf.
+- Erklärung: 1945 gab es beides, Bruch und Kontinuität. Ein Urteil muss deshalb beides abwägen.
 - Link: [../?via=tutor#urteil-belege](../?via=tutor#urteil-belege)
 
 ### Aufgabe urteil-urteil
 
-- Aufgabe: Welches Urteil über die Stunde Null lassen die Belege am besten zu?
+- Aufgabe: Welches Urteil über die „Stunde Null“ passt am besten zu den Belegen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Staatsgewalt wechselte, doch viele Menschen und Nöte blieben dieselben. – Das berücksichtigt Bruch und Kontinuität.
-  - ✗ Die Siegermächte beseitigten alle Spuren des Nationalsozialismus sofort. – Die Entnazifizierung dauerte Jahre und blieb lückenhaft.
-  - ✗ Im Westen gab es einen Neubeginn, im Osten nur Fortsetzung. – Auch im Osten blieben viele Menschen im Amt.
-  - ✗ Bis 1949 änderte sich im Alltag außer der Regierung fast nichts. – Zonen, Währungsreform und Flucht veränderten den Alltag stark.
-- Lösung: Die Staatsgewalt wechselte, doch viele Menschen und Nöte blieben dieselben.
-- Erklärung: Ein begründetes Urteil nennt Belege für beide Seiten. Damit beantwortest du die Leitfrage des Kapitels.
+  - ✓ Die Regierung wechselte, doch viele Menschen und Nöte blieben. – Ja, dieses Urteil berücksichtigt Bruch und Kontinuität.
+  - ✗ Die Siegermächte beseitigten alle Spuren des Nationalsozialismus sofort. – Nein, die Entnazifizierung dauerte Jahre und ließ viele unbehelligt.
+  - ✗ Im Westen gab es einen Neubeginn, im Osten nur Fortsetzung. – Nein, auch im Osten fanden viele frühere Mitglieder der NSDAP einen Platz.
+  - ✗ Bis 1949 änderte sich im Alltag außer der Regierung fast nichts. – Nein, die Zonen, die Flucht und die Einquartierung veränderten den Alltag stark.
+- Lösung: Die Regierung wechselte, doch viele Menschen und Nöte blieben.
+- Erklärung: Ein gutes Urteil begründet sich mit Belegen für beide Seiten. So beantwortest du die Leitfrage.
 - Link: [../?via=tutor#urteil-urteil](../?via=tutor#urteil-urteil)
+
+### Aufgabe urteil-schwarzmarkt
+
+- Aufgabe: Beschreibe in eigenen Worten, wie die Lage der Menschen in den Städten im Winter 1946/47 war und was die Menschen dazu brachte, auf Hamsterfahrten und auf dem Schwarzmarkt zu tauschen. Was hätte sich von außen ändern müssen, damit die Menschen anders gehandelt hätten?
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Die Lage: zerstörte Wohnungen, Einquartierung, ein sehr kalter Winter ohne genug Kohle und zu wenig Essen. Quelle: [/stunde-null/alltag/#erklaerung](../../../stunde-null/alltag/#erklaerung)
+  - P2 (Inhalt) Der Grund zu handeln: Die Lebensmittelkarten reichten nicht, um satt zu werden. Quelle: [/stunde-null/alltag/#erklaerung](../../../stunde-null/alltag/#erklaerung)
+  - P3 (Inhalt) Von außen: mehr Essen und Kohle, zum Beispiel durch wieder aufgebaute Bahnen und Fabriken. Quelle: [/stunde-null/alltag/#erklaerung](../../../stunde-null/alltag/#erklaerung)
+  - P4 (Form) Ganze Sätze, die Gründe mit „weil“ oder „deshalb“ verbinden.
+- Musterantwort: Im Winter 1946/47 war es außergewöhnlich kalt, und Kohle fehlte. Viele Wohnungen waren zerstört, deshalb lebten Familien eng zusammen. Auf die Lebensmittelkarten gab es oft weniger, als ein Erwachsener braucht. Weil sie nicht verhungern wollten, tauschten die Menschen Dinge gegen Essen: auf Hamsterfahrten bei Bauern und auf dem Schwarzmarkt, obwohl der verboten war. Anders hätten sie handeln können, wenn es genug Essen und Kohle gegeben hätte. Dafür hätten vor allem Bahnen und Fabriken wieder arbeiten müssen, oder es hätte Hilfe von außen kommen müssen. Dann hätten die Karten gereicht.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#urteil-schwarzmarkt](../?via=tutor#urteil-schwarzmarkt)

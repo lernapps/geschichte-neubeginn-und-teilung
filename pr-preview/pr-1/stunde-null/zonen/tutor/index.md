@@ -39,31 +39,55 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Vier Zonen für ein Land“
 
-Was die Siegermächte 1945 in Potsdam beschlossen und wie sie Deutschland in Besatzungszonen teilten.
+Wie die Siegermächte Deutschland 1945 in Besatzungszonen teilten und was sie in Potsdam beschlossen.
 
 ### Wer regiert jetzt?
 
-**Leitfrage des Kapitels: War 1945 wirklich eine „Stunde Null“?** Zuerst klärst du, wer im Mai 1945 in Deutschland das Sagen hat. Danach kannst du erklären, wie die Siegermächte das Land aufteilten und was sie in Potsdam beschlossen.
+**Leitfrage des Kapitels: War 1945 wirklich eine „Stunde Null“?** Mit „Stunde Null“ ist gemeint: Alles fängt ganz neu an.
 
-Interaktiv: Große Zeitleiste mit den Jahren 1945 bis 1949. Eingetragen sind die Potsdamer Konferenz 1945, die Währungsreform 1948 und die Gründung zweier Staaten 1949.
+Deutschland hat 1945 den Krieg verloren. Wer regiert das Land jetzt? Das klärst du auf dieser Seite. Danach kannst du erklären, wie die Siegermächte, also die Länder, die den Krieg gewonnen hatten, Deutschland aufteilten und was sie in Potsdam beschlossen.
 
-Auf der Karte siehst du zwei Stände. Schalte um und achte darauf, wo die Grenzen verlaufen.
+Wann spielt das, worum es hier geht? Das zeigt dir der Zeitstrahl.
 
-Interaktiv: Karte von Deutschland 1945. Im Mai gehört das ganze Land zum Deutschen Reich. Im Sommer teilen es die Siegermächte in eine amerikanische (Süden), britische (Nordwesten), französische (Südwesten) und sowjetische Zone (Osten). Östlich von Oder und Neiße verwalten Polen und die Sowjetunion die früheren deutschen Gebiete.
+Interaktiv: Große Zeitleiste mit den Jahren 1945 bis 1949. Eingetragen sind die Potsdamer Konferenz 1945, das neue Geld 1948 und die Gründung zweier Staaten 1949.
+
+Wie änderte sich die Karte Deutschlands von Mai bis Sommer 1945? Die Karte zeigt beide Zeitpunkte. Schalte zwischen ihnen um und achte darauf, wo die Grenzen verlaufen.
+
+Interaktiv: Karte von Deutschland 1945. Im Mai gehört das ganze Land zum Deutschen Reich. Im Sommer teilen es die Siegermächte in eine amerikanische (Süden), britische (Nordwesten), französische (Südwesten) und sowjetische Zone (Osten). Die Gebiete östlich von Oder und Neiße verwalten Polen und die Sowjetunion.
 
 ### Besatzungszonen und Potsdam
 
-Am 8. Mai 1945 hat Deutschland keine handlungsfähige Regierung mehr. Am 5. Juni 1945 übernehmen die USA, die Sowjetunion, Großbritannien und Frankreich die oberste Regierungsgewalt. Sie teilen das Land in vier **Besatzungszonen**: Gebiete, in denen jeweils eine Siegermacht regiert. Berlin liegt in der sowjetischen Zone und wird in vier Sektoren geteilt. Gemeinsame Fragen entscheidet der **Alliierte Kontrollrat** in Berlin, aber nur einstimmig.
+**Keine Regierung mehr.** Am 8. Mai 1945 kapituliert die Wehrmacht, das deutsche Militär: Sie gibt auf. Deutschland hat den Krieg verloren und keine Regierung mehr, die handeln kann. Deshalb übernehmen am 5. Juni 1945 die vier Siegermächte die Regierung: die USA, die Sowjetunion, Großbritannien und Frankreich.
 
-Vom 17. Juli bis 2. August 1945 treffen sich Truman, Stalin und Churchill, später sein Nachfolger Attlee, in Potsdam. Das Ergebnis heißt **Potsdamer Abkommen**. Die Sieger wollen Deutschland entmilitarisieren, entnazifizieren und demokratisieren. Sie wollen auch Reparationen: Deutschland soll Schäden des Krieges ausgleichen, indem jede Macht Güter aus ihrer eigenen Zone nimmt. Die Gebiete östlich von Oder und Neiße verwalten vorläufig Polen und die Sowjetunion. Deutsche aus Polen, der Tschechoslowakei und Ungarn sollen geordnet und menschlich in die Zonen umgesiedelt werden. In Wirklichkeit geschah das oft mit Gewalt.
+**Warum die Siegermächte selbst regieren.** Deutschland hatte den Krieg begonnen und viele Länder überfallen. Das sollte nie wieder geschehen. Deshalb wollten die Siegermächte selbst bestimmen, was in Deutschland passiert.
 
-Bild: Schwarzweißfoto: Stalin in Uniform, Truman im Anzug mit Fliege und Churchill in Uniform stehen nebeneinander, dahinter weitere Männer. Bildunterschrift: Stalin, Truman und Churchill (von links) kurz vor Beginn der Potsdamer Konferenz am 17. Juli 1945. Das Foto zeigt, wer entschied: drei Regierungschefs, kein Deutscher.
+**Vier Zonen.** Die Siegermächte teilen das Land in vier **Besatzungszonen**. In jeder Zone regiert eine von ihnen. Die Hauptstadt Berlin liegt mitten in der sowjetischen Zone. Trotzdem wird sie eigens geteilt, in vier Teile, die Sektoren heißen.
 
-- **Besatzungszone**: Ein Gebiet Deutschlands, in dem 1945 eine Siegermacht die Regierungsgewalt hatte.
+**Gemeinsame Fragen.** Was ganz Deutschland betrifft, soll der **Alliierte Kontrollrat** in Berlin entscheiden. „Alliierte“ heißt Verbündete: Gemeint sind die vier Siegermächte. Der Kontrollrat kann nur etwas beschließen, wenn alle vier zustimmen.
 
-- **Potsdamer Abkommen**: Der Beschluss der USA, der Sowjetunion und Großbritanniens vom 2. August 1945, wie Deutschland verwaltet und neu geordnet werden sollte.
+**Das Treffen in Potsdam.** Vom 17. Juli bis 2. August 1945 treffen sich die Regierungschefs von drei Siegermächten in Potsdam bei Berlin: Truman (USA), Stalin (Sowjetunion) und Churchill (Großbritannien). Während des Treffens wird Attlee Churchills Nachfolger. Frankreich ist nicht dabei. Die Beschlüsse der drei heißen **Potsdamer Abkommen**.
 
-> Die drei Regierungen erkennen an, dass die Überführung der in Polen, der Tschechoslowakei und Ungarn verbliebenen Deutschen nach Deutschland durchgeführt werden muss. Sie sind sich einig, dass jede Überführung in ordnungsgemäßer und humaner Weise erfolgen soll.
+**Die Ziele.** Von Deutschland soll kein Krieg mehr ausgehen. Deshalb wollen die Siegermächte das Land entmilitarisieren, also ihm Militär und Waffen nehmen. Sie wollen es entnazifizieren, also den Nationalsozialismus beseitigen. Und sie wollen es demokratisieren: Deutschland soll eine Demokratie werden.
+
+**Der Prozess in Nürnberg.** Die Siegermächte wollen auch die wichtigsten Täter bestrafen. Ab November 1945 läuft deshalb in Nürnberg der Prozess gegen die Hauptkriegsverbrecher.
+
+**Reparationen.** Der Krieg hatte riesige Schäden angerichtet, besonders in der Sowjetunion. Deshalb verlangen die Siegermächte **Reparationen**: Deutschland soll die Schäden ausgleichen. Dazu nimmt jede Siegermacht Güter, zum Beispiel Maschinen, aus ihrer eigenen Zone. Die Sowjetunion bekommt zusätzlich einen Anteil aus den westlichen Zonen, also den Zonen der drei anderen Siegermächte.
+
+**Die Gebiete im Osten.** Oder und Neiße sind zwei Flüsse. Die deutschen Gebiete östlich davon verwalten nun Polen und die Sowjetunion. Stalin will den Osten Polens für die Sowjetunion behalten. Dafür soll Polen deutsche Gebiete bekommen. Die USA und Großbritannien wollen die neue Grenze noch nicht festschreiben. Deshalb gilt die Verwaltung nur vorläufig, bis zu einem Friedensvertrag.
+
+**Umsiedlung der Deutschen.** In Polen, der Tschechoslowakei und Ungarn leben viele Deutsche. Diese Staaten wollen, dass sie gehen. Besonders in Polen und der Tschechoslowakei hatten die Menschen unter der deutschen Herrschaft schwer gelitten. Die drei Siegermächte stimmen zu, verlangen aber, dass die Umsiedlung geordnet und menschlich abläuft. In Wirklichkeit geschah sie oft mit Gewalt. Die Betroffenen wurden nicht gefragt. Diese Umsiedlung, im Abkommen „Überführung“ genannt, gehört zur Vertreibung, die du schon kennst.
+
+**Zonen, aber keine Staaten.** Die vier Zonen sind keine eigenen Staaten. In der Wirtschaft sollten die Siegermächte Deutschland weiter als ein Ganzes behandeln.
+
+Bild: Schwarzweißfoto: Stalin in Uniform, Truman im Anzug mit Fliege und Churchill in Uniform stehen nebeneinander, dahinter weitere Männer. Bildunterschrift: Stalin, Truman und Churchill (von links) kurz vor Beginn der Potsdamer Konferenz am 17. Juli 1945. Das Foto zeigt, wer in Potsdam entschied: die Regierungschefs von drei Siegermächten. Kein Deutscher war dabei.
+
+- **Besatzungszone**: Ein Teil Deutschlands, in dem seit 1945 eine der vier Siegermächte regierte.
+
+- **Potsdamer Abkommen**: Die Beschlüsse der USA, der Sowjetunion und Großbritanniens vom 2. August 1945 darüber, wie Deutschland verwaltet und neu geordnet werden sollte.
+
+Was genau haben die drei Siegermächte zur Umsiedlung und zur Grenze Polens beschlossen? Das liest du hier im Wortlaut.
+
+> Die drei Regierungen […] erkennen an, dass die Überführung der […] in Polen, der Tschechoslowakei und Ungarn verbliebenen Deutschen nach Deutschland durchgeführt werden muss. Sie sind sich einig, dass jede Überführung in ordnungsgemäßer und humaner Weise erfolgen soll.
 >
 > – Truman, Stalin, Attlee, Potsdamer Abkommen, Abschnitt XIII, 2. August 1945, 1945
 
@@ -71,18 +95,20 @@ Bild: Schwarzweißfoto: Stalin in Uniform, Truman im Anzug mit Fliege und Church
 >
 > – Truman, Stalin, Attlee, Potsdamer Abkommen, Abschnitt IX B, 2. August 1945 (Nummerierung nach FRUS), 1945
 
+Wer hat diese Quelle geschrieben, wann, für wen und warum? Das fasst die Tabelle zusammen. Ein **Überrest** ist eine Quelle, die direkt aus dem Geschehen stammt. Eine **Tradition** wurde geschrieben, um später Lebenden etwas zu berichten.
+
 Quellenkärtchen zum Potsdamer Abkommen:
 - Frage | Antwort
-- Was? | Das Abschlussprotokoll der Konferenz von Potsdam
+- Was? | Das Schlussdokument der Konferenz von Potsdam (das Abschlussprotokoll)
 - Wer? | Die Regierungschefs der USA, der Sowjetunion und Großbritanniens
 - Wann? | 2. August 1945
-- Für wen? | Für die Besatzungsbehörden und die Regierungen der Sieger
-- Warum? | Die Sieger wollten festlegen, wie sie Deutschland gemeinsam verwalten
-- Überrest oder Tradition? | Überrest: ein Dokument aus der Zeit selbst (Auszüge, englisches Original)
+- Für wen? | Für die Regierungen der Siegermächte und ihre Verwaltungen in den Zonen
+- Warum? | Die Siegermächte wollten festlegen, wie sie Deutschland gemeinsam regieren
+- Überrest oder Tradition? | Überrest: Das Dokument ist aus der Zeit selbst übrig (hier Auszüge, das Original ist englisch)
 
 **Merke: Merke**
 
-Die Zonen sind noch keine Staaten. Deutschland sollte nach dem Abkommen wirtschaftlich als Einheit behandelt werden.
+Die vier Zonen sind keine Staaten. In der Wirtschaft sollte Deutschland ein Ganzes bleiben.
 
 ### Übung
 
@@ -96,31 +122,31 @@ Die Zonen sind noch keine Staaten. Deutschland sollte nach dem Abkommen wirtscha
 
 ### Aufgabe zonen-staedte
 
-- Aufgabe: Ordne die Stadt der Besatzungszone zu, in der sie im Sommer 1945 lag.
+- Aufgabe: In welcher Besatzungszone lag die Stadt im Sommer 1945? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Köln – britische Zone; Frankfurt am Main – amerikanische Zone; Freiburg – französische Zone; Dresden – sowjetische Zone
-- Erklärung: Köln lag im Nordwesten, Frankfurt im Süden, Freiburg im Südwesten und Dresden im Osten.
+- Erklärung: Köln lag im Nordwesten, also in der britischen Zone. Frankfurt gehörte zur amerikanischen Zone im Süden, Freiburg zur französischen im Südwesten und Dresden zur sowjetischen im Osten.
 - Link: [../?via=tutor#zonen-staedte](../?via=tutor#zonen-staedte)
 
 ### Aufgabe zonen-reihenfolge
 
 - Aufgabe: Bring die Ereignisse des Jahres 1945 in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Die Wehrmacht kapituliert bedingungslos, 2. Die vier Siegermächte übernehmen die Regierungsgewalt, 3. Die Regierungschefs treffen sich in Potsdam, 4. Der Prozess gegen die Hauptkriegsverbrecher beginnt in Nürnberg
-- Erklärung: Kapitulation am 8. Mai, Übernahme der Regierungsgewalt am 5. Juni, Potsdam ab 17. Juli und der Prozess in Nürnberg ab 20. November.
+- Lösung: 1. Die Wehrmacht gibt ohne Bedingungen auf, 2. Die vier Siegermächte übernehmen die Regierung, 3. Die Regierungschefs treffen sich in Potsdam, 4. Der Prozess gegen die Hauptkriegsverbrecher beginnt in Nürnberg
+- Erklärung: Die Wehrmacht gab am 8. Mai auf. Weil es keine Regierung mehr gab, übernahmen die Siegermächte am 5. Juni. Ab 17. Juli berieten sie in Potsdam, ab 20. November lief der Prozess in Nürnberg.
 - Link: [../?via=tutor#zonen-reihenfolge](../?via=tutor#zonen-reihenfolge)
 
 ### Aufgabe zonen-beschluesse
 
-- Aufgabe: Welche Beschlüsse fassten die Sieger 1945 in Potsdam?
+- Aufgabe: Was haben die Siegermächte 1945 in Potsdam beschlossen?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Deutschland soll entmilitarisiert und entnazifiziert werden. – Das war ein gemeinsames Ziel der Sieger.
-  - ✓ Jede Macht nimmt Reparationen aus ihrer eigenen Zone. – So regelte es das Abkommen. Die Sowjetunion bekam zusätzlich einen Anteil aus den Westzonen.
-  - ✗ Die Grenze an Oder und Neiße gilt endgültig. – Sie sollte erst in einem Friedensvertrag endgültig werden.
-  - ✗ Aus den vier Zonen werden vier eigene Staaten. – Deutschland sollte als wirtschaftliche Einheit behandelt werden.
-- Lösung: Deutschland soll entmilitarisiert und entnazifiziert werden.; Jede Macht nimmt Reparationen aus ihrer eigenen Zone.
-- Erklärung: Potsdam regelte die Verwaltung, nicht die Teilung in Staaten. Die endgültige Ordnung blieb offen.
+  - ✓ Deutschland soll entmilitarisiert und entnazifiziert werden. – Ja, denn von Deutschland sollte kein Krieg mehr ausgehen.
+  - ✓ Jede Siegermacht nimmt Reparationen aus ihrer eigenen Zone. – Ja, so steht es im Abkommen. Die Sowjetunion bekam zusätzlich einen Anteil aus den westlichen Zonen.
+  - ✗ Die neue Grenze an Oder und Neiße gilt ab jetzt endgültig. – Über die Grenze sollte erst ein Friedensvertrag endgültig entscheiden.
+  - ✗ Aus den vier Zonen sollen vier eigene deutsche Staaten werden. – Die Zonen sind keine Staaten. In der Wirtschaft sollte Deutschland ein Ganzes bleiben.
+- Lösung: Deutschland soll entmilitarisiert und entnazifiziert werden.; Jede Siegermacht nimmt Reparationen aus ihrer eigenen Zone.
+- Erklärung: In Potsdam ging es darum, wie die Siegermächte Deutschland regieren, nicht um neue Staaten. Wie es auf Dauer aussehen sollte, blieb offen.
 - Link: [../?via=tutor#zonen-beschluesse](../?via=tutor#zonen-beschluesse)
 
 ### Aufgabe zonen-grenze
@@ -128,10 +154,10 @@ Die Zonen sind noch keine Staaten. Deutschland sollte nach dem Abkommen wirtscha
 - Aufgabe: Das Abkommen nennt die Verwaltung der Gebiete östlich von Oder und Neiße „vorläufig“. Was folgt aus diesem Wort?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die endgültige Grenze sollte erst ein Friedensvertrag festlegen. – Genau, die Sieger schoben die Frage auf.
+  - ✓ Die endgültige Grenze sollte erst ein Friedensvertrag festlegen. – Genau, die Siegermächte verschoben die Entscheidung auf später.
   - ✗ Polen musste die Gebiete nach einigen Jahren an Deutschland zurückgeben. – Davon steht nichts im Abkommen.
   - ✗ Deutsche Behörden verwalteten die Gebiete weiter. – Die Verwaltung lag bei Polen und der Sowjetunion.
   - ✗ Die Sowjetunion durfte die Grenze allein festlegen. – Das Abkommen sah eine gemeinsame Regelung vor.
 - Lösung: Die endgültige Grenze sollte erst ein Friedensvertrag festlegen.
-- Erklärung: „Vorläufig“ heißt, dass die Frage offen blieb. Tatsächlich erkannte die Bundesrepublik die Grenze erst später an.
+- Erklärung: „Vorläufig“ heißt: Das gilt erst einmal, ist aber noch nicht endgültig. Die Bundesrepublik, der spätere Staat im Westen, erkannte die Grenze erst viele Jahre danach an.
 - Link: [../?via=tutor#zonen-grenze](../?via=tutor#zonen-grenze)

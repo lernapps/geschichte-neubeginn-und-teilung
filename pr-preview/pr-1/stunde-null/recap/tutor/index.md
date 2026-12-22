@@ -41,10 +41,10 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kannst du das schon?
 
-**Kriegsende 1945:** Ich kann beschreiben, wie der Krieg in Europa mit der bedingungslosen Kapitulation am 8. Mai 1945 endete, und eine Bilanz des Krieges ziehen. Die Wehrmacht musste aufgeben, ohne etwas auszuhandeln. Viele Städte waren zerstört, Millionen Menschen tot, verwundet oder ohne Heimat. Mehr dazu in der App [Zweiter Weltkrieg](https://lernapps.net/geschichte-zweiter-weltkrieg/).
+**Kriegsende 1945:** Ich kann beschreiben, wie der Krieg in Europa mit der bedingungslosen Kapitulation am 8. Mai 1945 endete, und eine Bilanz des Krieges ziehen. Bedingungslos heißt: Die Wehrmacht, das deutsche Militär, musste aufgeben, ohne etwas aushandeln zu können. Der Krieg hatte schlimme Folgen: Viele Städte waren zerstört, Millionen Menschen tot, verwundet oder ohne Heimat. Mehr dazu in der App [Zweiter Weltkrieg](https://lernapps.net/geschichte-zweiter-weltkrieg/).
 
-**Flucht und Vertreibung:** Ich kann erklären, warum Millionen Deutsche am Ende des Krieges und danach fliehen mussten oder vertrieben wurden, und was das für sie bedeutete. Sie verloren Haus und Besitz und kamen oft mit wenig in Gebiete, die selbst zerstört waren. Die Forschung nennt etwa 12 bis 14 Millionen Betroffene.
+**Flucht und Vertreibung:** Ich kann erklären, warum Millionen Deutsche am Ende des Krieges und danach fliehen mussten oder vertrieben wurden, und was das für sie bedeutete. Sie flohen vor der näher rückenden Front oder mussten gehen, weil die Staaten im Osten die Deutschen nicht mehr im Land haben wollten. Sie verloren Haus und Besitz und kamen oft mit wenig in Gebiete, die selbst zerstört waren. Die Forschung nennt etwa 12 bis 14 Millionen Betroffene.
 
 Kurztest: Welche Aussage über den 8. Mai 1945 stimmt?
-- Die Wehrmacht kapitulierte bedingungslos. ✓: Es gab keine Verhandlung über Bedingungen.
-- Deutschland und die Alliierten schlossen einen Friedensvertrag.: Einen Friedensvertrag gab es nicht.
+- Die Wehrmacht gab ohne Bedingungen auf. ✓: Ja, die Siegermächte verhandelten mit ihr über nichts.
+- Deutschland und die Siegermächte schlossen Frieden.: Nein, einen Friedensvertrag gab es 1945 nicht.

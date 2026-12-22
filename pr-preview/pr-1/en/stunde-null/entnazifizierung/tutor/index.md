@@ -39,11 +39,19 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “The questionnaire”
 
-What denazification meant and how the occupying powers carried it out, using a questionnaire.
+What denazification meant and how the victorious powers carried it out, using a questionnaire.
 
 ### A questionnaire for Grandfather Konrad
 
-Spring 1946 in Frankfurt am Main. **Konrad Brandt** (61, grammar-school teacher) may only teach again once he has filled in a questionnaire. He is the grandfather of Lotte and Karl. The Brandt family is **invented**; the questionnaire below is a **reconstruction** in the style of the real forms of the military government. The original had 131 questions. After this page you can explain what denazification meant and how the occupying powers carried it out.
+Spring 1946 in Frankfurt am Main. **Konrad Brandt** (61) teaches at a grammar school and is the grandfather of Lotte and Karl. He wants to teach again because he needs his job.
+
+But the Americans govern here. They do not want National Socialists in the schools. So Konrad may only teach again once he has filled in a questionnaire.
+
+The Brandt family is **invented**. The questionnaire below is a **reconstruction**: it copies the style of the real forms of the military government. The original had 131 questions.
+
+After this page you can explain what denazification meant and how the victorious powers carried it out.
+
+What did the Americans want to know from Konrad? The table shows four of the questions and his answers. The Nazi Party (NSDAP) was the party of the National Socialists, and the SA and SS were its fighting units.
 
 Questionnaire of Konrad Brandt (invented, reconstructed):
 - Question | Answer
@@ -52,23 +60,33 @@ Questionnaire of Konrad Brandt (invented, reconstructed):
 - Did you hold an office in the party? | No
 - Were you in the National Socialist Teachers'' League? | Yes, since 1934
 
-You can look at the original, but it is not shown here because no freely usable scan exists: [Questionnaire on denazification 1946 (German History in Documents and Images)](https://germanhistorydocs.org/de/die-besatzungszeit-und-die-entstehung-zweier-staaten-1945-1961/fragebogen-zur-entnazifizierung-1946).
+A real questionnaire is not shown here because there is no picture of it that we are free to use. You can look at one here: [Questionnaire on denazification 1946 (German History in Documents and Images)](https://germanhistorydocs.org/de/die-besatzungszeit-und-die-entstehung-zweier-staaten-1945-1961/fragebogen-zur-entnazifizierung-1946).
 
 - Exercise `fragebogen-einstufung` (below)
 
 ### What denazification was
 
-**Denazification** means that followers and perpetrators of National Socialism were to disappear from the state, schools and business. The victors had decided this at Potsdam. The biggest offenders stood trial: at Nuremberg the main war criminals were charged from November 1945.
+**What is denazification?** **Denazification** means: National Socialists were to disappear from the state, schools and business. They were never to have power again. The victorious powers had decided this at Potsdam.
 
-**American zone:** Here millions of adults had to fill in a questionnaire. From March 1946 German **tribunals** (Spruchkammern), made up of lay people, decided on the classification. The groups were: major offenders, offenders, lesser offenders, followers and exonerated persons. Many people collected statements from neighbours. Because such certificates “washed everyone clean”, they were called **Persilscheine** (after a washing powder). Most people became followers. With the beginning Cold War, and because experts were needed, the procedures became milder and ended in the late 1940s.
+**The trial at Nuremberg.** The most important perpetrators were brought before a court of the four victorious powers. From November 1945 these main war criminals stood trial at Nuremberg.
 
-**Soviet zone:** Here many people were dismissed from administration and schools, and large landowners and entrepreneurs were expropriated. The occupiers held suspects in special camps, including people without serious guilt. In 1948 the Soviet military administration declared denazification finished. Many former members found a place in the SED.
+**American zone: questionnaire and tribunal.** Here millions of adults had to fill in a questionnaire. From March 1946 German **tribunals** (Spruchkammern) then made the decisions. These were courts of lay people, that is, people not trained as judges. They placed each person in one of five groups: major offenders, offenders, lesser offenders, followers and exonerated persons.
 
-- **Denazification**: The attempt of the occupying powers to remove followers and perpetrators of National Socialism from offices, schools and business.
+**Persilscheine.** The group decided whether someone was allowed to go on working. So many people asked neighbours or acquaintances to confirm that they had not been convinced Nazis. Such papers "washed" almost everyone "clean". That is why they were called **Persilscheine**, after the washing powder Persil. In the end most people counted as "followers", that is, people who had only gone along.
 
-- **Denazification tribunal (Spruchkammer)**: A lay tribunal in the American zone that from 1946 decided which group a person was placed in.
+**Milder procedures in the West.** Over time the judgements became milder, for two reasons. First, the Cold War began, a quarrel between the USA and the Soviet Union. The western powers, the USA, Great Britain and France, now wanted to win the Germans as partners. Second, experts were missing for rebuilding, for example in offices and firms. By the end of the 1940s the procedures were finished.
 
-- **Persilschein**: A statement by acquaintances that someone had not been a convinced Nazi. The name alludes to a washing powder.
+**Soviet zone: dismissal and expropriation.** Here too many people had to leave their jobs in administration and schools. In addition, large landowners and business owners had their property taken away. This is called expropriation. The Soviet Union wanted to rebuild society on its own model. In its view these rich people had helped to make National Socialism possible.
+
+**Special camps.** The Soviet military government locked suspects up in special camps because it thought they were dangerous. Among them were also people without serious guilt.
+
+**The end in the East.** In 1948 the Soviet military government declared denazification finished. After that, many former members of the Nazi Party found a place in the SED despite their past. The SED was the party that came to power in the East, and it was new: it needed members and experts.
+
+- **Denazification**: The attempt of the victorious powers to remove National Socialists from the state, schools and business.
+
+- **Denazification tribunal (Spruchkammer)**: A court of lay people in the American zone. From 1946 it decided which group a person was placed in.
+
+- **Persilschein**: A letter from acquaintances saying that someone had not been a convinced Nazi. The name comes from the washing powder Persil.
 
 ### Practice
 
@@ -84,44 +102,44 @@ You can look at the original, but it is not shown here because no freely usable 
 
 ### Exercise fragebogen-einstufung
 
-- Task: Konrad Brandt was only a member and held no party office. The law of 1946 knows five groups. Which group was closest for him?
+- Task: Konrad Brandt was only a member and held no office in the party. A law of 1946 sorted people into five groups: major offenders, offenders (heavily involved), lesser offenders (less heavily involved), followers (only went along) and exonerated persons (not guilty). Which one fitted him best?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Follower – This was the name for people who had only gone along without being perpetrators themselves.
-  - ✗ Offender – Offenders were activists, profiteers or militarists.
-  - ✗ Exonerated person – For that he would have had to prove that he had resisted.
+  - ✗ Offender – Offenders had been very active, had profited or had promoted militarism.
+  - ✗ Exonerated person – For that he would have had to prove that he had resisted the National Socialists.
   - ✗ Major offender – These were leading perpetrators such as war criminals.
 - Solution: Follower
-- Explanation: What a person had done counted, not only whether they were a member. In the end the tribunal decided each case on its own.
+- Explanation: What counted was not only whether someone was a member but also what they had done. So a tribunal (Spruchkammer), a court of ordinary citizens, looked at each case on its own.
 - Link: [../?via=tutor#fragebogen-einstufung](../?via=tutor#fragebogen-einstufung)
 
 ### Exercise entnazi-gruppen
 
-- Task: Match each description to the group in which the tribunal placed such a person.
+- Task: Which group did the tribunal put such a person in? Match them.
 - Answer format: match each item on the left with one on the right
-- Solution: Took a leading part in crimes – Major offender; Profited from the regime as an activist or beneficiary – Offender; Was only a member and paid dues – Follower; Demonstrably resisted – Exonerated person
-- Explanation: The groups said how much responsibility a person had carried.
+- Solution: Played a leading part in crimes – Major offender; Was very active for the regime or profited from it – Offender; Was only a member and paid dues – Follower; Can be shown to have resisted the Nazis – Exonerated person
+- Explanation: The groups showed how much guilt a person had.
 - Link: [../?via=tutor#entnazi-gruppen](../?via=tutor#entnazi-gruppen)
 
 ### Exercise entnazi-quelle
 
-- Task: A completed questionnaire is a source. Why should its statements be treated with caution?
+- Task: A completed questionnaire is a source. Why should you not believe everything in it?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The people questioned had a reason to leave out incriminating facts. – Their classification decided whether they were allowed to work.
+  - ✓ The people filling it in had a reason to hide things. – Their group decided whether they were allowed to work.
   - ✗ The questionnaires were written only decades later. – They were made in 1945 and 1946, that is in the time itself.
-  - ✗ The occupiers entered all the answers themselves. – People filled in the forms themselves.
+  - ✗ The Americans entered all the answers themselves. – People filled in the forms themselves.
   - ✗ The questionnaires contained only invented questions. – The questions came from the military government.
-- Solution: The people questioned had a reason to leave out incriminating facts.
-- Explanation: A source shows what someone stated, not always what was true. That is why tribunals also checked witnesses.
+- Solution: The people filling it in had a reason to hide things.
+- Explanation: The questionnaire shows what someone stated, but not always what was true. That is why the tribunals also heard witnesses.
 - Link: [../?via=tutor#entnazi-quelle](../?via=tutor#entnazi-quelle)
 
 ### Exercise entnazi-ablauf
 
 - Task: Put the course of a procedure in the American zone in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. The person fills in the questionnaire, 2. The tribunal checks statements and witnesses, 3. The tribunal places him in a group, 4. He receives conditions or may work again
-- Explanation: The questionnaire was the start, the classification the result.
+- Solution: 1. The person fills in the questionnaire, 2. The tribunal checks statements and witnesses, 3. The tribunal places him in a group, 4. The group decides whether he may work again
+- Explanation: First the facts were collected, then checked. Only then could the tribunal decide what would happen to the person.
 - Link: [../?via=tutor#entnazi-ablauf](../?via=tutor#entnazi-ablauf)
 
 ### Exercise entnazi-wandel
@@ -129,12 +147,12 @@ You can look at the original, but it is not shown here because no freely usable 
 - Task: Why did denazification in the western zones become milder over the years?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The Cold War moved the dispute with the Soviet Union to the front. – The West wanted to win Germans as partners.
-  - ✓ Experts for administration and business were needed. – Whoever was dismissed was missing from the reconstruction.
-  - ✗ The victors now considered the crimes no longer serious. – That did not change, as the Nuremberg verdicts show.
-  - ✗ The occupiers left Germany as early as 1947. – The occupation lasted until 1949 and beyond.
-- Solution: The Cold War moved the dispute with the Soviet Union to the front.; Experts for administration and business were needed.
-- Explanation: Political and practical reasons worked together. As a result many of those affected soon returned to their jobs.
+  - ✓ The quarrel with the Soviet Union now mattered more. – Yes, the western powers wanted to win the Germans as partners.
+  - ✓ Experts for administration and business were needed. – Yes, because anyone dismissed was missing when the country was rebuilt.
+  - ✗ The victorious powers no longer found the crimes serious. – No, the crimes remained crimes. The Nuremberg verdicts show this.
+  - ✗ The victorious powers left Germany as early as 1947. – No, the occupation lasted until 1949 and longer.
+- Solution: The quarrel with the Soviet Union now mattered more.; Experts for administration and business were needed.
+- Explanation: Two reasons worked together, the quarrel with the Soviet Union and the need for experts. So many people could soon return to their jobs.
 - Link: [../?via=tutor#entnazi-wandel](../?via=tutor#entnazi-wandel)
 
 ### Exercise entnazi-ost-west
@@ -142,10 +160,10 @@ You can look at the original, but it is not shown here because no freely usable 
 - Task: The American and the Soviet zones proceeded differently. What applied only to the Soviet zone?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Large landowners and entrepreneurs were expropriated. – Denazification and the remodelling of society went together there.
-  - ✗ Tribunals of German lay people decided. – That was the practice in the American zone.
-  - ✗ Persilscheine helped with the classification. – That too happened in the West.
-  - ✗ The main war criminals were put on trial. – The Nuremberg trial was a joint matter of all four powers.
-- Solution: Large landowners and entrepreneurs were expropriated.
-- Explanation: Both sides wanted to remove National Socialism, but by different means.
+  - ✓ Large landowners had their property taken. – Yes, the Soviet Union wanted to remodel society at the same time.
+  - ✗ Tribunals of German lay people decided. – That is how it worked in the American zone.
+  - ✗ Persilscheine helped with the classification. – Persilscheine were used in the American zone.
+  - ✗ The main war criminals were put on trial. – All four victorious powers held the Nuremberg trial together.
+- Solution: Large landowners had their property taken.
+- Explanation: All the victorious powers wanted to get rid of National Socialism. But the Soviet Union also wanted to remodel society.
 - Link: [../?via=tutor#entnazi-ost-west](../?via=tutor#entnazi-ost-west)

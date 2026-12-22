@@ -39,19 +39,33 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “From allies to opponents”
 
-How the Cold War between the USA and the Soviet Union arose after 1945 and reached Germany.
+How the allies USA and Soviet Union became opponents after 1945, and what this meant for Germany.
 
 ### Two victors, two aims
 
-**Key question of the chapter: how did two German states come about in 1949?** For that you first need to understand the dispute between the victors. After that you can explain how the Cold War began.
+**Key question of the chapter: how did two German states come about in 1949?**
+
+The answer starts with the victorious powers, because they governed Germany. Two of them, the USA and the Soviet Union, began to quarrel. On this page you find out why. After that you can explain how the Cold War began.
+
+The timeline answers this question: when did the most important events of this chapter happen?
 
 Interactive: Large timeline with the years 1945 to 1949. Marked are the Truman Doctrine in 1947, the Berlin blockade in 1948 and the Basic Law in 1949.
 
-During the war the USA, Great Britain and the Soviet Union fought Hitler together. After victory it became clear that they had very different ideas: the USA and the West wanted democracy and a free economy. The Soviet Union wanted communist governments in the countries its army held, and a belt of friendly states as protection. In March 1946 Churchill said that an “iron curtain” divided Europe. The mistrust grew into the **Cold War**: a conflict without open war between two blocs.
+**Together against Hitler.** In the Second World War the USA, Great Britain and the Soviet Union fought together because all three wanted to defeat Hitler. After victory this common enemy was gone. Now it became clear how different their aims were.
 
-- **Cold War**: The conflict between the USA and the Soviet Union after 1945 that did not turn into an open war between them.
+**What the Soviet Union wanted.** Germany had invaded the Soviet Union. Millions of people there had died, and many cities lay in ruins. This was never to happen again. That is why the Soviet Union wanted a belt of friendly states as protection. In the countries that its army held, it made sure that communist governments came to power.
 
-### Two speeches of the West
+**What does communist mean?** Communists want factories and land not to belong to individual owners. In the states they ruled at that time, only one party held power. Such states are also called socialist.
+
+**What the USA and Great Britain wanted.** They wanted countries with democracy and a free economy. They could also trade with such countries. So they feared that the Soviet Union would spread its power further and further across Europe.
+
+**Mistrust turns into hostility.** Each side saw a danger in the other side's steps. In March 1946 the British politician Churchill said that an “iron curtain” divided Europe. He meant a border behind which the Soviet Union was in charge. The mistrust grew into the **Cold War**: the opponents formed two camps and fought each other, but without open war between them.
+
+- **Cold War**: The conflict between the USA, the Soviet Union and their allies after 1945 that did not turn into an open war between the USA and the Soviet Union.
+
+### Voices from West and East
+
+How did the opponents themselves explain what they did? First you read two speeches from the USA. President Truman wanted money for Greece and Turkey because he wanted to stop the influence of the communists there. His promise to help threatened countries is called the **Truman Doctrine**. Secretary of State Marshall wanted to help Europe to rebuild.
 
 > I believe that it must be the policy of the United States to support free peoples who are resisting attempted subjugation by armed minorities or by outside pressures.
 >
@@ -61,9 +75,7 @@ During the war the USA, Great Britain and the Soviet Union fought Hitler togethe
 >
 > – George C. Marshall, Speech at Harvard University, 5 June 1947, 1947
 
-> the imperialist and anti-democratic camp, on the one hand, and the anti-imperialist and democratic camp, on the other. The principal driving force of the imperialist camp is the U.S.A.
->
-> – Andrei A. Schdanow, Report on the international situation at the founding conference of the Cominform, September 1947, 1947
+The table answers this question: who spoke to whom, when and why? A **remnant** is a source that comes directly from the events themselves. A **tradition** was written to tell people later on about something.
 
 Source card for both speeches:
 - Question | Truman | Marshall
@@ -74,19 +86,29 @@ Source card for both speeches:
 - Why? | To win money for Greece and Turkey | To start an aid programme for Europe
 - Remnant or tradition? | Remnant | Remnant
 
-**The view of the Soviet Union:** The third source is a report by the politician Zhdanov of September 1947, a remnant for the communist parties of Europe.
+**The view of the Soviet Union:** The Soviet Union saw the plans of the USA as an attack on its influence. The third source shows this. The Soviet politician Zhdanov gave this report to communist parties of Europe in September 1947. It is a remnant too. Zhdanov divides the world into two camps, that is, two groups of states. He calls states “imperialist” if they want to rule over others.
 
-Marshall's ideas became the **Marshall Plan**: from 1948 the USA gave more than 12 billion dollars of aid to countries of western Europe, including the western zones. The Soviet Union saw it as a means for the USA to tie Europe to itself and refused.
+> … the imperialist and anti-democratic camp, on the one hand, and the anti-imperialist and democratic camp, on the other. The principal driving force of the imperialist camp is the U.S.A.
+>
+> – Andrei A. Schdanow, Report on the international situation at the founding conference of the Cominform, September 1947, 1947
 
-In Germany the dispute took effect quickly. The American and British zones grew together economically in 1947. On 20 June 1948 the western zones introduced a new currency, the Deutschmark. The Soviet Union saw this as a step towards division, introduced its own currency in its zone on 23 June and from 24 June blocked all routes to West Berlin. The western powers supplied the city for almost a year through the **airlift**. In May 1949 the Soviet Union lifted the blockade.
+**The Marshall Plan.** Marshall's proposal became the **Marshall Plan**: from 1948 the USA gave the countries of western Europe aid worth more than 12 billion dollars. The western zones of Germany received some of it too. The USA helped because they feared that people in hunger and hardship would follow communism. They also needed a Europe that could buy from them again.
 
-Picture: Poster in red, blue and grey: a large red ERP, below it the text European Recovery Programme Marshall Plan, a hand holds a connecting rod over a map of Europe with a car engine. Caption: Poster of the American military government for the Marshall Plan, 1949. Intention: people were to experience the aid programme as reconstruction and to trust the West.
+The Soviet Union refused the aid. It believed that the USA wanted to use it to tie Europe to themselves.
 
-- **Marshall Plan**: The aid programme of the USA from 1948 with which it paid for reconstruction in western Europe.
+Picture: Poster in red, blue and grey: a large red ERP, below it the text European Recovery Programme Marshall Plan, a hand holds a connecting rod over a map of Europe with a car engine. Caption: Poster of the American military government for the Marshall Plan, 1949. With it the military government wanted people to experience the aid as reconstruction and to trust the western powers.
+
+- **Marshall Plan**: The aid programme of the USA from 1948 with which they helped to rebuild western Europe.
+
+**The zones drift apart.** The USA, Great Britain and France together are called the **western powers**. In 1947 the USA and Great Britain joined their zones economically. The economy there was to work again, so that the two countries had to pay less to supply the people. France hesitated: it had been attacked by Germany and did not want a strong Germany. It joined only later, partly because it needed the USA on its side in the Cold War.
+
+**New money.** The old money was worth almost nothing, so the black market flourished. On 20 June 1948 the western powers introduced a new currency in the western zones, the Deutschmark. So the West now had different money from the East. The Soviet Union saw this as a step towards dividing Germany. On 23 June it introduced new money of its own in its zone.
+
+**The Berlin blockade.** Berlin lay in the middle of the Soviet zone. From 24 June the Soviet Union blocked all land routes to West Berlin, that is, to the sectors of the three western powers. In this way it wanted to force them to give up their plans for the western zones, or to leave Berlin. But the western powers did not want to let the people there down or lose their credibility. For almost a year they supplied the city from the air, by the **airlift**. In May 1949 the Soviet Union lifted the blockade.
 
 Picture: Several transport aircraft stand on the apron of Tempelhof airport, trucks drive up to the machines, soldiers walk across the field. Caption: Aircraft being unloaded at Berlin-Tempelhof, July 1948. The airlift supplied West Berlin for almost a year.
 
-- **Airlift**: The supply of West Berlin by aircraft while the land routes were blocked (1948 and 1949).
+- **Airlift**: The supply of West Berlin by aircraft while the Soviet Union had blocked the land routes (1948 and 1949).
 
 ### Practice
 
@@ -100,42 +122,42 @@ Picture: Several transport aircraft stand on the apron of Tempelhof airport, tru
 
 ### Exercise kk-absicht
 
-- Task: In 1947 Truman gave a speech to Congress. What was his intention?
+- Task: In 1947 President Truman spoke to Congress, the parliament of the USA. What did he want to achieve?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ He wanted to win approval for aid to threatened countries. – It was about Greece and Turkey.
-  - ✗ He wanted to offer Stalin negotiations about peace. – The speech offered no negotiations.
-  - ✗ He wanted to announce the withdrawal of US troops from Europe. – The USA stayed engaged in Europe.
-  - ✗ He wanted to demand the division of Germany into two states. – The speech does not mention Germany.
+  - ✓ He wanted to win approval for aid to threatened countries. – Correct. He needed Congress to agree before he could give money to Greece and Turkey.
+  - ✗ He wanted to offer Stalin negotiations about peace. – Truman offered no negotiations in the speech. He wanted to help threatened countries.
+  - ✗ He wanted to announce the withdrawal of US troops from Europe. – On the contrary: the USA wanted to do more in Europe.
+  - ✗ He wanted to demand the division of Germany into two states. – The sentence from the speech is about free peoples, not about two German states.
 - Solution: He wanted to win approval for aid to threatened countries.
-- Explanation: The speech backs free peoples against armed minorities and outside pressure. The Soviet Union was mainly meant.
+- Explanation: Truman promised free peoples help against armed minorities and outside pressure. He mainly meant the Soviet Union and the communists, but did not name them in this sentence.
 - Link: [../?via=tutor#kk-absicht](../?via=tutor#kk-absicht)
 
 ### Exercise kk-reihenfolge
 
-- Task: Put the events of the beginning Cold War in the right order.
+- Task: This is how the Cold War began. Put the events in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. Churchill speaks of the Iron Curtain, 2. Truman promises aid to Greece and Turkey, 3. Marshall proposes an aid programme for Europe, 4. The Deutschmark applies in the western zones, 5. The Soviet Union blocks the routes to West Berlin
-- Explanation: Fulton in March 1946, Truman in March 1947, Marshall in June 1947, Deutschmark on 20 June 1948, blockade from 24 June 1948.
+- Solution: 1. Churchill speaks of the Iron Curtain, 2. Truman promises aid to Greece and Turkey, 3. Marshall proposes an aid programme for Europe, 4. The western zones get the Deutschmark, 5. The Soviet Union blocks the routes to West Berlin
+- Explanation: Churchill spoke in March 1946, Truman in March 1947 and Marshall in June 1947. The Deutschmark came on 20 June 1948, and because the Soviet Union saw it as division, the blockade began on 24 June 1948.
 - Link: [../?via=tutor#kk-reihenfolge](../?via=tutor#kk-reihenfolge)
 
 ### Exercise kk-zuordnen
 
-- Task: Match each statement to the programme it belongs to.
+- Task: The West acted in different ways. What belongs together?
 - Answer format: match each item on the left with one on the right
-- Solution: Supports Greece and Turkey against communist movements – Truman Doctrine; Pays for reconstruction in western Europe with dollar aid – Marshall Plan; Supplies West Berlin by aircraft – Airlift
-- Explanation: All three answers of the West to Soviet pressure used aid instead of force.
+- Solution: Supports Greece and Turkey against communist movements – Truman Doctrine; Helps with money to rebuild western Europe – Marshall Plan; Supplies West Berlin by aircraft – Airlift
+- Explanation: With all three the West helped others without going to war against the Soviet Union itself.
 - Link: [../?via=tutor#kk-zuordnen](../?via=tutor#kk-zuordnen)
 
 ### Exercise kk-ostsicht
 
-- Task: The Soviet Union saw the development differently from the West. Which views did it hold?
+- Task: The Soviet Union saw the events differently from the western powers. What did it think?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The Marshall Plan is meant to tie Europe to the USA. – This is how it justified its refusal.
-  - ✓ The western currency reform drives the division of Germany. – That was its charge against the West.
-  - ✗ The Marshall Plan is selfless aid without political aims. – That was the view of the West, not of the Soviet Union.
-  - ✗ The currency reform helps to unite Germany. – It saw it as a step in the opposite direction.
-- Solution: The Marshall Plan is meant to tie Europe to the USA.; The western currency reform drives the division of Germany.
-- Explanation: Both sides accused each other of driving the division. As a historian you test the evidence for both views.
+  - ✓ The Marshall Plan is meant to tie Europe to the USA. – Correct. That is why it refused the aid.
+  - ✓ The new money in the West drives the division of Germany. – Correct. It accused the western powers of this.
+  - ✗ The Marshall Plan only wants to help and has no political aims. – That is how the USA saw it, not the Soviet Union.
+  - ✗ The new money in the West helps to unite Germany. – It saw the opposite, namely a step towards division.
+- Solution: The Marshall Plan is meant to tie Europe to the USA.; The new money in the West drives the division of Germany.
+- Explanation: Each side accused the other of dividing Germany. When you work like a historian, you test the evidence for both views.
 - Link: [../?via=tutor#kk-ostsicht](../?via=tutor#kk-ostsicht)

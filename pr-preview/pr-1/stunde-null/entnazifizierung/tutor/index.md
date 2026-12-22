@@ -39,11 +39,19 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Der Fragebogen“
 
-Was Entnazifizierung bedeutete und wie die Besatzungsmächte sie umsetzten, am Beispiel eines Fragebogens.
+Was Entnazifizierung bedeutete und wie die Siegermächte sie durchführten, am Beispiel eines Fragebogens.
 
 ### Ein Fragebogen für Großvater Konrad
 
-Frühjahr 1946 in Frankfurt am Main. **Konrad Brandt** (61, Studienrat) darf erst wieder unterrichten, wenn er einen Fragebogen ausgefüllt hat. Er ist der Großvater von Lotte und Karl. Die Familie Brandt ist **erfunden**; der Fragebogen unten ist eine **Nachbildung** im Stil der echten Vordrucke der Militärregierung. Das Original hatte 131 Fragen. Auf dieser Seite kannst du danach erklären, was Entnazifizierung bedeutete und wie die Besatzungsmächte sie umsetzten.
+Frühjahr 1946 in Frankfurt am Main. **Konrad Brandt** (61) ist Lehrer an einem Gymnasium und Großvater von Lotte und Karl. Er will wieder unterrichten, denn er braucht seine Stelle.
+
+Doch die Amerikaner regieren hier. Sie wollen keine Nationalsozialisten in den Schulen. Deshalb darf Konrad erst wieder unterrichten, wenn er einen Fragebogen ausgefüllt hat.
+
+Die Familie Brandt ist **erfunden**. Der Fragebogen unten ist eine **Nachbildung**: Er ist den echten Formularen der Militärregierung nachgemacht. Das Original hatte 131 Fragen.
+
+Nach dieser Seite kannst du erklären, was Entnazifizierung bedeutete und wie die Siegermächte sie durchführten.
+
+Was wollten die Amerikaner von Konrad wissen? Die Tabelle zeigt vier der Fragen und seine Antworten. Die NSDAP war die Partei der Nationalsozialisten, SA und SS waren ihre Kampftruppen.
 
 Fragebogen von Konrad Brandt (erfunden, nachgebildet):
 - Frage | Antwort
@@ -52,23 +60,33 @@ Fragebogen von Konrad Brandt (erfunden, nachgebildet):
 - Hatten Sie ein Amt in der Partei? | Nein
 - Waren Sie im Nationalsozialistischen Lehrerbund? | Ja, seit 1934
 
-Das Original kannst du dir ansehen, aber hier ist es nicht abgebildet, weil kein frei nutzbarer Scan vorliegt: [Fragebogen zur Entnazifizierung 1946 (German History in Documents and Images)](https://germanhistorydocs.org/de/die-besatzungszeit-und-die-entstehung-zweier-staaten-1945-1961/fragebogen-zur-entnazifizierung-1946).
+Ein echter Fragebogen ist hier nicht abgebildet, weil es kein Bild gibt, das wir frei verwenden dürfen. Ansehen kannst du ihn hier: [Fragebogen zur Entnazifizierung 1946 (German History in Documents and Images)](https://germanhistorydocs.org/de/die-besatzungszeit-und-die-entstehung-zweier-staaten-1945-1961/fragebogen-zur-entnazifizierung-1946).
 
 - Aufgabe `fragebogen-einstufung` (unten)
 
 ### Was Entnazifizierung war
 
-**Entnazifizierung** heißt: Anhänger und Täter des Nationalsozialismus sollten aus Staat, Schule und Wirtschaft verschwinden. Das hatten die Sieger in Potsdam beschlossen. Die größten Täter standen vor Gericht: Im Nürnberger Prozess wurden ab November 1945 die Hauptkriegsverbrecher angeklagt.
+**Was heißt Entnazifizierung?** **Entnazifizierung** heißt: Nationalsozialisten sollten aus Staat, Schulen und Wirtschaft verschwinden. Sie sollten nie wieder Macht bekommen. Das hatten die Siegermächte in Potsdam beschlossen.
 
-**Amerikanische Zone:** Hier mussten Millionen Erwachsene einen Fragebogen ausfüllen. Seit März 1946 entschieden deutsche **Spruchkammern**, also Laiengerichte, über die Einstufung. Die Gruppen waren: Hauptschuldige, Belastete, Minderbelastete, Mitläufer und Entlastete. Viele Menschen holten sich Bestätigungen von Nachbarn. Weil solche Zeugnisse jeden „reinwuschen“, hießen sie **Persilscheine**. Die meisten wurden Mitläufer. Mit dem beginnenden Kalten Krieg und weil man Fachleute brauchte, wurden die Verfahren milder und Ende der 1940er Jahre abgeschlossen.
+**Der Prozess in Nürnberg.** Die wichtigsten Täter kamen vor ein Gericht der vier Siegermächte. Seit November 1945 standen diese Hauptkriegsverbrecher in Nürnberg vor Gericht.
 
-**Sowjetische Zone:** Hier wurden viele Menschen aus Verwaltung und Schulen entlassen, Großgrundbesitzer und Unternehmer enteignet. Die Besatzer hielten Verdächtige in Speziallagern fest, auch Menschen ohne schwere Schuld. 1948 erklärte die sowjetische Militärverwaltung die Entnazifizierung für beendet. Viele frühere Mitglieder fanden einen Platz in der SED.
+**Amerikanische Zone: Fragebogen und Spruchkammer.** Hier mussten Millionen Erwachsene einen Fragebogen ausfüllen. Seit März 1946 entschieden dann deutsche **Spruchkammern**. Das waren Gerichte aus Laien, also aus Menschen ohne Ausbildung zum Richter. Sie ordneten jeden in eine von fünf Gruppen ein: Hauptschuldige, Belastete, Minderbelastete, Mitläufer und Entlastete.
 
-- **Entnazifizierung**: Der Versuch der Besatzungsmächte, Anhänger und Täter des Nationalsozialismus aus Ämtern, Schulen und Wirtschaft zu entfernen.
+**Persilscheine.** Von der Gruppe hing ab, ob jemand weiter arbeiten durfte. Deshalb ließen sich viele von Nachbarn oder Bekannten bestätigen, dass sie keine überzeugten Nationalsozialisten gewesen seien. Solche Papiere „wuschen“ fast jeden „rein“. Darum hießen sie **Persilscheine**, nach dem Waschmittel Persil. Am Ende galten die meisten als „Mitläufer“, also als Menschen, die nur mitgemacht hatten.
 
-- **Spruchkammer**: Ein Laiengericht in der amerikanischen Zone, das ab 1946 entschied, in welche Gruppe ein Mensch eingestuft wurde.
+**Mildere Verfahren im Westen.** Mit der Zeit urteilte man milder, und dafür gab es zwei Gründe. Erstens begann der Kalte Krieg, ein Streit zwischen den USA und der Sowjetunion. Die Westmächte, also die USA, Großbritannien und Frankreich, wollten die Deutschen jetzt als Partner gewinnen. Zweitens fehlten beim Wiederaufbau Fachleute, zum Beispiel in Ämtern und Betrieben. Ende der 1940er-Jahre waren die Verfahren abgeschlossen.
 
-- **Persilschein**: Eine Bestätigung von Bekannten, dass jemand kein überzeugter Nationalsozialist gewesen sei. Der Name spielt auf ein Waschmittel an.
+**Sowjetische Zone: Entlassung und Enteignung.** Auch hier mussten viele Menschen ihre Stellen in Verwaltung und Schulen verlassen. Außerdem nahm man großen Landbesitzern und Unternehmern ihr Eigentum weg. Man nennt das enteignen. Die Sowjetunion wollte die Gesellschaft nach ihrem Vorbild umbauen. Aus ihrer Sicht hatten diese Reichen den Nationalsozialismus mit möglich gemacht.
+
+**Speziallager.** Die sowjetische Militärregierung sperrte Verdächtige in Speziallager, weil sie diese Menschen für gefährlich hielten. Darunter waren auch Menschen ohne schwere Schuld.
+
+**Ende im Osten.** 1948 erklärte die sowjetische Militärregierung die Entnazifizierung für beendet. Danach fanden viele frühere Mitglieder der NSDAP trotz ihrer Vergangenheit einen Platz in der SED, der Partei, die im Osten die Macht bekam. Denn die neue Partei brauchte Mitglieder und Fachleute.
+
+- **Entnazifizierung**: Der Versuch der Siegermächte, Nationalsozialisten aus Staat, Schulen und Wirtschaft zu entfernen.
+
+- **Spruchkammer**: Ein Gericht aus Laien in der amerikanischen Zone. Es entschied ab 1946, in welche Gruppe ein Mensch kam.
+
+- **Persilschein**: Ein Schreiben von Bekannten, in dem steht, dass jemand kein überzeugter Nationalsozialist war. Der Name kommt vom Waschmittel Persil.
 
 ### Übung
 
@@ -84,57 +102,57 @@ Das Original kannst du dir ansehen, aber hier ist es nicht abgebildet, weil kein
 
 ### Aufgabe fragebogen-einstufung
 
-- Aufgabe: Konrad Brandt war nur Mitglied und hatte kein Parteiamt. Das Gesetz von 1946 kennt fünf Gruppen. Welche Gruppe lag für ihn am nächsten?
+- Aufgabe: Konrad Brandt war nur Mitglied und hatte kein Amt in der Partei. Ein Gesetz von 1946 teilte die Menschen in fünf Gruppen ein: Hauptschuldige, Belastete (schwer beteiligt), Minderbelastete (weniger schwer beteiligt), Mitläufer (nur mitgemacht) und Entlastete (nicht schuldig). Welche passte am ehesten zu ihm?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Mitläufer – So hießen Menschen, die nur mitgemacht hatten, ohne selbst Täter zu sein.
-  - ✗ Belasteter – Belastete waren Aktivisten, Nutznießer oder Militaristen.
-  - ✗ Entlasteter – Dafür hätte er nachweisen müssen, dass er Widerstand geleistet hatte.
+  - ✗ Belasteter – Belastete hatten sich stark eingesetzt, Vorteile gezogen oder den Militarismus gefördert.
+  - ✗ Entlasteter – Dafür hätte er nachweisen müssen, dass er sich gegen die Nationalsozialisten gewehrt hatte.
   - ✗ Hauptschuldiger – Das waren führende Täter wie Kriegsverbrecher.
 - Lösung: Mitläufer
-- Erklärung: Es zählte, was jemand getan hatte, nicht nur, ob er Mitglied war. Die Spruchkammer entschied am Ende im Einzelfall.
+- Erklärung: Es zählte nicht nur, ob jemand Mitglied war, sondern auch, was er getan hatte. Deshalb prüfte eine Spruchkammer, ein Gericht aus Bürgern, jeden Fall einzeln.
 - Link: [../?via=tutor#fragebogen-einstufung](../?via=tutor#fragebogen-einstufung)
 
 ### Aufgabe entnazi-gruppen
 
-- Aufgabe: Ordne jeder Beschreibung die Gruppe zu, in die die Spruchkammer sie einstufte.
+- Aufgabe: In welche Gruppe ordnete die Spruchkammer einen solchen Menschen ein? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Hat leitend an Verbrechen mitgewirkt – Hauptschuldiger; Hat als Aktivist oder Nutznießer vom Regime profitiert – Belasteter; War nur Mitglied und zahlte Beiträge – Mitläufer; Hat nachweislich Widerstand geleistet – Entlasteter
-- Erklärung: Die Gruppen sagten, wie viel Verantwortung jemand getragen hatte.
+- Lösung: Hat bei Verbrechen an führender Stelle mitgemacht – Hauptschuldiger; Hat sich stark eingesetzt oder Vorteile gezogen – Belasteter; War nur Mitglied und zahlte Beiträge – Mitläufer; Hat sich nachweislich gegen die Nationalsozialisten gewehrt – Entlasteter
+- Erklärung: Die Gruppen zeigten, wie viel Schuld jemand trug.
 - Link: [../?via=tutor#entnazi-gruppen](../?via=tutor#entnazi-gruppen)
 
 ### Aufgabe entnazi-quelle
 
-- Aufgabe: Ein ausgefüllter Fragebogen ist eine Quelle. Warum muss man seinen Angaben mit Vorsicht begegnen?
+- Aufgabe: Ein ausgefüllter Fragebogen ist eine Quelle. Warum darf man nicht alles glauben, was darin steht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Befragten hatten einen Grund, Belastendes zu verschweigen. – Von der Einstufung hing ab, ob sie arbeiten durften.
+  - ✓ Wer ihn ausfüllte, hatte Grund, etwas zu verschweigen. – Von der Einstufung, also der Gruppe, hing ab, ob sie arbeiten durften.
   - ✗ Die Fragebögen wurden erst Jahrzehnte später geschrieben. – Sie entstanden 1945 und 1946, also in der Zeit selbst.
-  - ✗ Die Besatzer haben alle Antworten selbst eingetragen. – Die Menschen füllten die Bögen selbst aus.
+  - ✗ Die Amerikaner haben alle Antworten selbst eingetragen. – Die Menschen füllten die Bögen selbst aus.
   - ✗ In den Fragebögen standen nur erfundene Fragen. – Die Fragen stammten von der Militärregierung.
-- Lösung: Die Befragten hatten einen Grund, Belastendes zu verschweigen.
-- Erklärung: Eine Quelle zeigt, was jemand angab, nicht immer, was stimmte. Darum prüften Spruchkammern auch Zeugen.
+- Lösung: Wer ihn ausfüllte, hatte Grund, etwas zu verschweigen.
+- Erklärung: Der Fragebogen zeigt, was jemand angab, aber nicht immer, was stimmte. Deshalb hörten die Spruchkammern auch Zeugen.
 - Link: [../?via=tutor#entnazi-quelle](../?via=tutor#entnazi-quelle)
 
 ### Aufgabe entnazi-ablauf
 
 - Aufgabe: Bring den Ablauf eines Verfahrens in der amerikanischen Zone in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Der Mensch füllt den Fragebogen aus, 2. Die Spruchkammer prüft Angaben und Zeugen, 3. Die Spruchkammer stuft ihn in eine Gruppe ein, 4. Er erhält Auflagen oder darf wieder arbeiten
-- Erklärung: Der Fragebogen war der Anfang, die Einstufung das Ergebnis.
+- Lösung: 1. Der Mensch füllt den Fragebogen aus, 2. Die Spruchkammer prüft Angaben und Zeugen, 3. Die Spruchkammer ordnet ihn in eine Gruppe ein, 4. Die Gruppe entscheidet, ob er wieder arbeiten darf
+- Erklärung: Zuerst sammelte man die Angaben, dann prüfte man sie. Erst danach konnte die Spruchkammer entscheiden, was mit dem Menschen geschieht.
 - Link: [../?via=tutor#entnazi-ablauf](../?via=tutor#entnazi-ablauf)
 
 ### Aufgabe entnazi-wandel
 
-- Aufgabe: Warum wurde die Entnazifizierung in den Westzonen mit den Jahren milder?
+- Aufgabe: Warum wurde die Entnazifizierung in den westlichen Zonen mit den Jahren milder?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Kalte Krieg rückte den Streit mit der Sowjetunion in den Vordergrund. – Der Westen wollte Deutsche als Partner gewinnen.
-  - ✓ Fachleute für Verwaltung und Wirtschaft wurden gebraucht. – Wer entlassen war, fehlte beim Wiederaufbau.
-  - ✗ Die Sieger hielten die Taten inzwischen für nicht mehr schlimm. – Daran änderte sich nichts, das zeigen die Urteile von Nürnberg.
-  - ✗ Die Besatzer verließen Deutschland schon 1947. – Die Besatzung dauerte bis 1949 und länger.
-- Lösung: Der Kalte Krieg rückte den Streit mit der Sowjetunion in den Vordergrund.; Fachleute für Verwaltung und Wirtschaft wurden gebraucht.
-- Erklärung: Politische und praktische Gründe spielten zusammen. Viele Betroffene konnten dadurch bald wieder in ihre Berufe zurück.
+  - ✓ Der Streit mit der Sowjetunion wurde nun wichtiger. – Ja, die Westmächte wollten die Deutschen als Partner gewinnen.
+  - ✓ Fachleute für Verwaltung und Wirtschaft wurden gebraucht. – Ja, denn wer entlassen war, fehlte beim Wiederaufbau.
+  - ✗ Die Siegermächte fanden die Verbrechen nun nicht mehr schlimm. – Nein, die Verbrechen blieben Verbrechen. Das zeigen die Urteile von Nürnberg.
+  - ✗ Die Siegermächte verließen Deutschland schon 1947. – Nein, die Besatzung dauerte bis 1949 und länger.
+- Lösung: Der Streit mit der Sowjetunion wurde nun wichtiger.; Fachleute für Verwaltung und Wirtschaft wurden gebraucht.
+- Erklärung: Zwei Gründe wirkten zusammen, der Streit mit der Sowjetunion und der Bedarf an Fachleuten. Deshalb konnten viele bald wieder in ihren Beruf zurück.
 - Link: [../?via=tutor#entnazi-wandel](../?via=tutor#entnazi-wandel)
 
 ### Aufgabe entnazi-ost-west
@@ -142,10 +160,10 @@ Das Original kannst du dir ansehen, aber hier ist es nicht abgebildet, weil kein
 - Aufgabe: Die amerikanische und die sowjetische Zone gingen unterschiedlich vor. Was traf nur für die sowjetische Zone zu?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Großgrundbesitzer und Unternehmer wurden enteignet. – Entnazifizierung und Umbau der Gesellschaft gingen dort zusammen.
-  - ✗ Spruchkammern mit deutschen Laien entschieden. – Das war die Praxis in der amerikanischen Zone.
-  - ✗ Persilscheine halfen bei der Einstufung. – Auch das gab es im Westen.
-  - ✗ Die Hauptkriegsverbrecher wurden vor Gericht gestellt. – Der Prozess in Nürnberg war eine gemeinsame Sache aller vier Mächte.
-- Lösung: Großgrundbesitzer und Unternehmer wurden enteignet.
-- Erklärung: Beide Seiten wollten den Nationalsozialismus beseitigen, aber mit verschiedenen Mitteln.
+  - ✓ Großen Landbesitzern nahm man ihr Eigentum. – Ja, die Sowjetunion wollte damit zugleich die Gesellschaft umbauen.
+  - ✗ Spruchkammern mit deutschen Laien entschieden. – So lief es in der amerikanischen Zone.
+  - ✗ Persilscheine halfen bei der Einstufung. – Persilscheine gab es in der amerikanischen Zone.
+  - ✗ Die Hauptkriegsverbrecher wurden vor Gericht gestellt. – Den Prozess in Nürnberg führten alle vier Siegermächte gemeinsam.
+- Lösung: Großen Landbesitzern nahm man ihr Eigentum.
+- Erklärung: Alle Siegermächte wollten den Nationalsozialismus beseitigen. Die Sowjetunion wollte dabei aber auch die Gesellschaft umbauen.
 - Link: [../?via=tutor#entnazi-ost-west](../?via=tutor#entnazi-ost-west)

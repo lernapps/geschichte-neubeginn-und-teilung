@@ -41,10 +41,10 @@ This page is a recap: it goes over something the child should already know, and 
 
 Do you know this already?
 
-**End of the war 1945:** I can describe how the war in Europe ended with the unconditional surrender on 8 May 1945 and take stock of the war. The German armed forces had to give up without negotiating anything. Many cities were destroyed, millions of people were dead, wounded or homeless. More in the app [World War II](https://lernapps.net/geschichte-zweiter-weltkrieg/).
+**End of the war 1945:** I can describe how the war in Europe ended with the unconditional surrender on 8 May 1945 and take stock of the war. Unconditional means: the Wehrmacht, the German military, had to give up without being able to negotiate anything. The war had terrible results: many cities were destroyed, millions of people were dead, wounded or homeless. More in the app [World War II](https://lernapps.net/geschichte-zweiter-weltkrieg/).
 
-**Flight and expulsion:** I can explain why millions of Germans had to flee or were expelled at the end of the war and afterwards, and what that meant for them. They lost their homes and belongings and often arrived with little in regions that were themselves destroyed. Research gives about 12 to 14 million affected people.
+**Flight and expulsion:** I can explain why millions of Germans had to flee or were expelled at the end of the war and afterwards, and what that meant for them. They fled as the front came closer, or had to leave because the states in the east no longer wanted Germans in their country. They lost their homes and belongings and often arrived with little in regions that were themselves destroyed. Research gives about 12 to 14 million affected people.
 
 Short test: Which statement about 8 May 1945 is correct?
-- The German armed forces surrendered unconditionally. ✓: There was no negotiation of terms.
-- Germany and the Allies signed a peace treaty.: There was no peace treaty.
+- The German military gave up unconditionally. ✓: Yes, the victorious powers did not negotiate anything with it.
+- Germany and the victorious powers made a peace treaty.: No, there was no peace treaty in 1945.

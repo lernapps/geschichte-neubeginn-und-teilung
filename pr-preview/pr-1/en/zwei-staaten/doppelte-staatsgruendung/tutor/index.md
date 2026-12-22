@@ -39,25 +39,33 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “One map, two states”
 
-How the Federal Republic and the GDR were founded in 1949, and how West and East explained the road there.
+How the Federal Republic and the GDR came to be founded in 1949, and how both sides explained it.
 
-### The map divides
+### Four zones become two states
 
-On this page you find out how four zones became two states. After that you can explain how the double founding of states came about in 1949. Switch through the map and compare the three stages.
+The western zones and the Soviet zone drifted further and further apart. On this page you find out how they became two states. After that you can explain how two German states came to be founded in 1949.
+
+The map answers this question: which areas belonged together in 1946, 1947 and 1949? Switch through the three stages and compare them.
 
 Interactive: Map of Germany. In 1946 there are four occupation zones. In 1947 the American and British zones form the Bizone. In 1949 the Federal Republic arises in the west and the GDR in the east.
 
 ### Two roads to two states
 
-**In the West:** On 1 July 1948 the western powers handed the minister-presidents of the states the “Frankfurt Documents”. They asked the Germans to prepare a constitution for a West German state. On 1 September 1948 the **Parliamentary Council** met in Bonn. On 23 May 1949 the Basic Law came into force, and in August people elected the first Bundestag. Konrad Adenauer became chancellor. The founders wanted to see the new state as a **provisional arrangement** until Germany was united again.
+**The situation.** The victorious powers could not agree on how the whole of Germany should be governed. The western powers did not want to wait any longer in their zones: the economy was to grow, and the people there were not to come under the influence of the Soviet Union.
 
-**In the East:** There the SED prepared a constitution with a People's Congress. On 7 October 1949 the German Democratic Republic was founded. Its leadership saw itself as the answer to the western state.
+**In the West: the task.** On 1 July 1948 the western powers asked the minister-presidents to prepare a constitution for a state in the West. These were the heads of government of the Länder, the regions within the zones. These papers are called the “Frankfurt Documents”.
 
-**Two views:** The West said: the Soviet Union prevented a joint solution through pressure and blockade. The East said: the West began the division with the currency reform and a western state. Both claimed to speak for the whole of Germany.
+**In the West: the worry of the Germans.** Many German politicians wanted freedom, democracy and reconstruction. At the same time they feared that a separate state in the West would cement the division. So it was to be only temporary, a **provisional arrangement**, until Germany was united again.
 
-Picture: A worn banknote of five Deutschmark, series 1948, in brown and green. On the right a figure with a pair of compasses sits on a globe in front of a ship. Caption: Five Deutschmark, series 1948. The new currency of the western zones applied from 20 June 1948. The Soviet Union saw it as a step towards division. Explanation of the dispute: see text.
+**In the West: the new state.** On 1 September 1948 the **Parliamentary Council** met in Bonn. It wrote the Basic Law, which was proclaimed and came into force on 23 May 1949. The people did not vote on the text themselves; the parliaments of the Länder, the Landtage, did. In August people elected the first Bundestag, their new parliament. Konrad Adenauer became chancellor.
 
-- **Parliamentary Council**: The assembly of 65 delegates of the states that wrote the Basic Law in Bonn in 1948 and 1949.
+**In the East.** There the SED, the Socialist Unity Party of Germany, was mainly in charge. It followed the Soviet Union and wanted a socialist state. With an assembly, the People's Congress, it prepared a constitution. The people there could not take part in the decision freely. On 7 October 1949 the German Democratic Republic (GDR) was founded. Its leadership presented it as the answer to the state in the West.
+
+**Two views.** The western powers and the government of the Federal Republic said: the Soviet Union prevented a joint solution with pressure and blockade. The Soviet Union and the leadership of the GDR said: the West began the division with the new money and a state of its own. Both German states claimed to speak for the whole of Germany.
+
+Picture: A worn banknote of five Deutschmark, series 1948, in brown and green. On the right a figure with a pair of compasses sits on a globe in front of a ship. Caption: Five Deutschmark, series 1948. This new currency applied in the western zones from 20 June 1948. The Soviet Union saw it as a step towards division.
+
+- **Parliamentary Council**: The assembly of 65 delegates from the western federal states that wrote the Basic Law in Bonn in 1948 and 1949.
 
 ### Practice
 
@@ -71,10 +79,10 @@ Picture: A worn banknote of five Deutschmark, series 1948, in brown and green. O
 
 ### Exercise staat-reihenfolge
 
-- Task: Put the steps towards the founding of the two states in the right order.
+- Task: How did the two states come about? Put the steps in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. The western powers hand over the Frankfurt Documents, 2. The Parliamentary Council meets in Bonn, 3. The Basic Law comes into force, 4. People in the West elect the first Bundestag, 5. The GDR is founded
-- Explanation: July 1948, September 1948, May 1949, August 1949 and October 1949.
+- Explanation: The task from the western powers came in July 1948, the Parliamentary Council in September 1948. The Basic Law (May 1949) and the election (August 1949) followed. The GDR came in October 1949, after the state in the West.
 - Link: [../?via=tutor#staat-reihenfolge](../?via=tutor#staat-reihenfolge)
 
 ### Exercise staat-zonen
@@ -82,17 +90,17 @@ Picture: A worn banknote of five Deutschmark, series 1948, in brown and green. O
 - Task: Which occupation zones together formed the Federal Republic of Germany?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The three western zones, without the Saar and West Berlin – The western zones joined together.
-  - ✗ The American and British zones alone – These formed the Bizone in 1947; the French joined in 1948 and 1949.
-  - ✗ The British and French zones together with Berlin – The American zone belonged to it, all of Berlin did not.
-  - ✗ All four zones, including the Soviet zone – The Soviet zone became the GDR.
-- Solution: The three western zones, without the Saar and West Berlin
-- Explanation: The Federal Republic came from three zones in the West, the GDR from the Soviet zone.
+  - ✓ The American, British and French zones – Correct. These three zones joined together. The Saar and West Berlin were not yet part of it.
+  - ✗ The American and British zones alone – These two formed the Bizone in 1947. The French zone joined later.
+  - ✗ The British and French zones together with the whole of Berlin – The American zone belonged to it too, but Berlin did not.
+  - ✗ All four zones, so the Soviet zone as well – The Soviet zone became the GDR.
+- Solution: The American, British and French zones
+- Explanation: The three western zones became the Federal Republic, the Soviet zone became the GDR.
 - Link: [../?via=tutor#staat-zonen](../?via=tutor#staat-zonen)
 
 ### Exercise staat-blockade
 
-- Task: The blockade of the routes to West Berlin began on 24 June 1948 and ended on 12 May 1949. About how many months did it last?
+- Task: The Berlin blockade began on 24 June 1948 and ended on 12 May 1949. About how many months did it last?
 - Answer format: type a number (months)
 - Solution: 11 months (allowed difference: 0.5 months)
 - Explanation: From late June 1948 to mid May 1949 is just under eleven months.
@@ -105,10 +113,10 @@ Picture: A worn banknote of five Deutschmark, series 1948, in brown and green. O
 - Task: Which statements about the founding of the Federal Republic are correct?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The western powers asked the minister-presidents of the states to prepare a constitution. – These were the Frankfurt Documents.
-  - ✓ The founders saw the new state as provisional until unity. – That is why the text was called Basic Law.
-  - ✗ The people voted on the Basic Law in a referendum in 1949. – The state parliaments agreed, not the people.
-  - ✗ Delegates from all four occupation zones sat in the Parliamentary Council. – It consisted of delegates from the western states.
-- Solution: The western powers asked the minister-presidents of the states to prepare a constitution.; The founders saw the new state as provisional until unity.
-- Explanation: According to its founders the state was to be provisional until Germany was united.
+  - ✓ The western powers asked the minister-presidents to prepare a constitution. – Correct. This request is in the Frankfurt Documents.
+  - ✓ The founders saw the new state as temporary, until unity. – Correct. That is why they called the text Basic Law and not constitution.
+  - ✗ The people voted on the Basic Law in a referendum in 1949. – It was not the people who voted but the parliaments of the federal states.
+  - ✗ Delegates from all four occupation zones sat in the Parliamentary Council. – Its delegates came only from the federal states of the western zones.
+- Solution: The western powers asked the minister-presidents to prepare a constitution.; The founders saw the new state as temporary, until unity.
+- Explanation: The founders did not want to fix the division for ever. So the state was to be only temporary, until Germany was united again.
 - Link: [../?via=tutor#staat-provisorium](../?via=tutor#staat-provisorium)

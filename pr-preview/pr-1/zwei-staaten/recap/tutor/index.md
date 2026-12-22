@@ -41,8 +41,12 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kannst du das schon?
 
-**Weimarer Verfassung:** Ich kann Stärken und Schwächen der Weimarer Reichsverfassung erklären, zum Beispiel die große Macht des Reichspräsidenten. Das Volk wählte den Reichstag und den Reichspräsidenten. Der Präsident konnte den Kanzler ernennen und entlassen, den Reichstag auflösen und nach Artikel 48 Notverordnungen erlassen. Mehr dazu in der App [Weimarer Republik](https://lernapps.net/geschichte-weimarer-republik/).
+**Weimarer Verfassung:** Ich kann Stärken und Schwächen der Weimarer Reichsverfassung erklären. Eine Schwäche war zum Beispiel die große Macht des Reichspräsidenten.
 
-Kurztest: Wer konnte in Weimar den Reichstag auflösen?
-- Der Reichspräsident ✓: Das war eine große Macht des Präsidenten.
-- Der Reichskanzler allein: Der Kanzler brauchte dafür den Präsidenten.
+In der Weimarer Republik wählte das Volk den Reichstag, also das Parlament, und den Reichspräsidenten. Der Präsident konnte den Kanzler ernennen und entlassen. Er konnte auch den Reichstag auflösen. Und nach Artikel 48 durfte er Notverordnungen erlassen: Das sind Regeln, die wie Gesetze gelten, obwohl das Parlament sie nicht beschlossen hat.
+
+Mehr dazu findest du in der App [Weimarer Republik](https://lernapps.net/geschichte-weimarer-republik/).
+
+Kurztest: Wer konnte in der Weimarer Republik den Reichstag auflösen?
+- Der Reichspräsident ✓: Richtig. Das gab dem Präsidenten große Macht über das Parlament.
+- Der Reichskanzler allein: Der Kanzler durfte das nicht. Auflösen konnte den Reichstag nur der Präsident.

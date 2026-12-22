@@ -41,8 +41,12 @@ This page is a recap: it goes over something the child should already know, and 
 
 Do you know this already?
 
-**Weimar constitution:** I can explain strengths and weaknesses of the Weimar Reich constitution, for example the great power of the Reich President. The people elected the Reichstag and the Reich President. The President could appoint and dismiss the Chancellor, dissolve the Reichstag and issue emergency decrees under Article 48. More in the app [Weimar Republic](https://lernapps.net/geschichte-weimarer-republik/).
+**Weimar constitution:** I can explain strengths and weaknesses of the Weimar Reich constitution. One weakness, for example, was the great power of the Reich President.
 
-Short test: Who could dissolve the Reichstag in Weimar?
-- The Reich President ✓: That was a great power of the President.
-- The Chancellor alone: The Chancellor needed the President for it.
+In the Weimar Republic the people elected the Reichstag, which was the parliament, and the Reich President. The President could appoint and dismiss the Chancellor. He could also dissolve the Reichstag. And under Article 48 he was allowed to issue emergency decrees: these are rules that apply like laws although parliament did not pass them.
+
+You find more about this in the app [Weimar Republic](https://lernapps.net/geschichte-weimarer-republik/).
+
+Short test: Who could dissolve the Reichstag in the Weimar Republic?
+- The Reich President ✓: Correct. This gave the President great power over parliament.
+- The Chancellor alone: The Chancellor was not allowed to do that. Only the President could dissolve the Reichstag.
