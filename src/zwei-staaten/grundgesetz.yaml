@@ -388,17 +388,6 @@ blocks:
               }
           - text:
               {
-                de: "Die Siegermächte stritten, und West und Ost trieben die Teilung voran.",
-                en: "The victorious powers quarrelled, and West and East pushed the division on.",
-              }
-            correct: true
-            info:
-              {
-                de: "Richtig. Dieses Urteil berücksichtigt, was beide Seiten getan haben.",
-                en: "Correct. This verdict takes into account what both sides did.",
-              }
-          - text:
-              {
                 de: "Die Westmächte planten die Teilung von Beginn an und setzten sie durch.",
                 en: "The western powers planned the division from the start and carried it out.",
               }
@@ -418,6 +407,17 @@ blocks:
               {
                 de: "Die Deutschen waren beteiligt, aber den Rahmen setzten die Siegermächte.",
                 en: "The Germans took part, but the victorious powers set the framework.",
+              }
+          - text:
+              {
+                de: "Die Siegermächte stritten, und West und Ost trieben die Teilung voran.",
+                en: "The victorious powers quarrelled, and West and East pushed the division on.",
+              }
+            correct: true
+            info:
+              {
+                de: "Richtig. Dieses Urteil berücksichtigt, was beide Seiten getan haben.",
+                en: "Correct. This verdict takes into account what both sides did.",
               }
         explanation:
           de: "Ein gutes Urteil prüft die Belege zu beiden Seiten. Es gibt nicht einer Seite allein die Schuld, wenn die Belege das nicht zeigen."

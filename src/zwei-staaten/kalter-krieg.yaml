@@ -282,17 +282,6 @@ blocks:
               }
           - text:
               {
-                de: "Er wollte die Zustimmung für Hilfe an bedrohte Länder gewinnen.",
-                en: "He wanted to win approval for aid to threatened countries.",
-              }
-            correct: true
-            info:
-              {
-                de: "Richtig. Er brauchte das Ja des Kongresses, um Griechenland und der Türkei Geld zu geben.",
-                en: "Correct. He needed Congress to agree before he could give money to Greece and Turkey.",
-              }
-          - text:
-              {
                 de: "Er wollte die Teilung Deutschlands in zwei Staaten verlangen.",
                 en: "He wanted to demand the division of Germany into two states.",
               }
@@ -301,6 +290,17 @@ blocks:
               {
                 de: "Der Satz aus der Rede spricht von freien Völkern, nicht von zwei deutschen Staaten.",
                 en: "The sentence from the speech is about free peoples, not about two German states.",
+              }
+          - text:
+              {
+                de: "Er wollte die Zustimmung für Hilfe an bedrohte Länder gewinnen.",
+                en: "He wanted to win approval for aid to threatened countries.",
+              }
+            correct: true
+            info:
+              {
+                de: "Richtig. Er brauchte das Ja des Kongresses, um Griechenland und der Türkei Geld zu geben.",
+                en: "Correct. He needed Congress to agree before he could give money to Greece and Turkey.",
               }
         explanation:
           de: Truman versprach freien Völkern Hilfe gegen bewaffnete Minderheiten und Druck von außen. Er meinte vor allem die Sowjetunion und die Kommunisten, nannte sie in diesem Satz aber nicht.
