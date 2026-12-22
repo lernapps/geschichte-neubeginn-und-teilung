@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Neubeginn und 
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -120,9 +122,9 @@ Frag dich: Wo begegnet dir dieser Grundsatz in deinem Alltag?
 - Aufgabe: Wie kommt im Grundgesetz ein Bundeskanzler ins Amt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Bundestag wählt ihn, der Bundespräsident ernennt ihn. – Richtig. Der Bundestag entscheidet, der Präsident führt die Entscheidung aus.
   - ✗ Das Volk wählt ihn in einer Direktwahl neben der Bundestagswahl. – Das Volk wählt nur den Bundestag.
   - ✗ Der Bundespräsident sucht ihn nach eigenem Ermessen aus und ernennt ihn. – So war es in Weimar, wo der Präsident sehr mächtig war.
+  - ✓ Der Bundestag wählt ihn, der Bundespräsident ernennt ihn. – Richtig. Der Bundestag entscheidet, der Präsident führt die Entscheidung aus.
   - ✗ Das Bundesverfassungsgericht schlägt ihn dem Bundestag vor. – Das Gericht prüft nur, ob sich alle an die Verfassung halten.
 - Lösung: Der Bundestag wählt ihn, der Bundespräsident ernennt ihn.
 - Erklärung: Über den Kanzler entscheidet der Bundestag, nicht der Bundespräsident. Denn in Weimar hatte der Präsident zu viel Macht.
@@ -147,9 +149,9 @@ Frag dich: Wo begegnet dir dieser Grundsatz in deinem Alltag?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Der Streit um den Marshallplan trennte die Wirtschaft in West und Ost. – Richtig. Die westlichen Zonen bekamen die Hilfe, die Sowjetunion lehnte sie ab.
-  - ✓ Neues Geld im Westen und die Berlin-Blockade vertieften den Bruch. – Richtig. Jede Seite gab der anderen die Schuld.
   - ✗ In Potsdam beschlossen die Sieger, vier getrennte Staaten zu gründen. – In Potsdam ging es um Besatzungszonen, nicht um eigene Staaten. Gemeinsame Fragen sollten die Sieger zusammen entscheiden.
   - ✗ Schon 1945 forderten die meisten Deutschen zwei getrennte Staaten. – Dafür gibt es im Kapitel keinen Beleg. Viele Deutsche fürchteten die Teilung sogar.
+  - ✓ Neues Geld im Westen und die Berlin-Blockade vertieften den Bruch. – Richtig. Jede Seite gab der anderen die Schuld.
 - Lösung: Der Streit um den Marshallplan trennte die Wirtschaft in West und Ost.; Neues Geld im Westen und die Berlin-Blockade vertieften den Bruch.
 - Erklärung: Die Teilung entstand aus dem Streit der Siegermächte. Die Deutschen in West und Ost machten dabei mit, aber den Rahmen setzten die Siegermächte.
 - Link: [../?via=tutor#urteil-staaten](../?via=tutor#urteil-staaten)
@@ -159,8 +161,8 @@ Frag dich: Wo begegnet dir dieser Grundsatz in deinem Alltag?
 - Aufgabe: Wer war schuld an der Teilung? Welches Urteil passt am besten zu den Belegen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Siegermächte stritten, und West und Ost trieben die Teilung voran. – Richtig. Dieses Urteil berücksichtigt, was beide Seiten getan haben.
   - ✗ Die Sowjetunion plante die Teilung von Beginn an und setzte sie durch. – So sahen es die Westmächte. Aber kein Beleg im Kapitel zeigt einen frühen Plan.
+  - ✓ Die Siegermächte stritten, und West und Ost trieben die Teilung voran. – Richtig. Dieses Urteil berücksichtigt, was beide Seiten getan haben.
   - ✗ Die Westmächte planten die Teilung von Beginn an und setzten sie durch. – So sah es die Sowjetunion. Aber kein Beleg im Kapitel zeigt einen frühen Plan.
   - ✗ Die deutschen Politiker in West und Ost entschieden 1949 selbst darüber. – Die Deutschen waren beteiligt, aber den Rahmen setzten die Siegermächte.
 - Lösung: Die Siegermächte stritten, und West und Ost trieben die Teilung voran.

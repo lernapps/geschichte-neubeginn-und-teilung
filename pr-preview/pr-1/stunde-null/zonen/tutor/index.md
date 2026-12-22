@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Neubeginn und 
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -141,9 +143,9 @@ Die vier Zonen sind keine Staaten. In der Wirtschaft sollte Deutschland ein Ganz
 - Aufgabe: Was haben die Siegermächte 1945 in Potsdam beschlossen?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Die neue Grenze an Oder und Neiße gilt ab jetzt endgültig. – Über die Grenze sollte erst ein Friedensvertrag endgültig entscheiden.
   - ✓ Deutschland soll entmilitarisiert und entnazifiziert werden. – Ja, denn von Deutschland sollte kein Krieg mehr ausgehen.
   - ✓ Jede Siegermacht nimmt Reparationen aus ihrer eigenen Zone. – Ja, so steht es im Abkommen. Die Sowjetunion bekam zusätzlich einen Anteil aus den westlichen Zonen.
-  - ✗ Die neue Grenze an Oder und Neiße gilt ab jetzt endgültig. – Über die Grenze sollte erst ein Friedensvertrag endgültig entscheiden.
   - ✗ Aus den vier Zonen sollen vier eigene deutsche Staaten werden. – Die Zonen sind keine Staaten. In der Wirtschaft sollte Deutschland ein Ganzes bleiben.
 - Lösung: Deutschland soll entmilitarisiert und entnazifiziert werden.; Jede Siegermacht nimmt Reparationen aus ihrer eigenen Zone.
 - Erklärung: In Potsdam ging es darum, wie die Siegermächte Deutschland regieren, nicht um neue Staaten. Wie es auf Dauer aussehen sollte, blieb offen.
@@ -154,8 +156,8 @@ Die vier Zonen sind keine Staaten. In der Wirtschaft sollte Deutschland ein Ganz
 - Aufgabe: Das Abkommen nennt die Verwaltung der Gebiete östlich von Oder und Neiße „vorläufig“. Was folgt aus diesem Wort?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die endgültige Grenze sollte erst ein Friedensvertrag festlegen. – Genau, die Siegermächte verschoben die Entscheidung auf später.
   - ✗ Polen musste die Gebiete nach einigen Jahren an Deutschland zurückgeben. – Davon steht nichts im Abkommen.
+  - ✓ Die endgültige Grenze sollte erst ein Friedensvertrag festlegen. – Genau, die Siegermächte verschoben die Entscheidung auf später.
   - ✗ Deutsche Behörden verwalteten die Gebiete weiter. – Die Verwaltung lag bei Polen und der Sowjetunion.
   - ✗ Die Sowjetunion durfte die Grenze allein festlegen. – Das Abkommen sah eine gemeinsame Regelung vor.
 - Lösung: Die endgültige Grenze sollte erst ein Friedensvertrag festlegen.

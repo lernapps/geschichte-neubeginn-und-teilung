@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “New beginning and div
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -141,9 +143,9 @@ The four zones are not states. In economic matters Germany was to stay one whole
 - Task: What did the victorious powers decide at Potsdam in 1945?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ The new border on the Oder and Neisse is final from now on. – Only a peace treaty was to decide the border for good.
   - ✓ Germany is to be demilitarised and denazified. – Yes, because Germany was never to start a war again.
   - ✓ Each victorious power takes reparations from its own zone. – Yes, that is what the agreement says. The Soviet Union also got a share from the western zones.
-  - ✗ The new border on the Oder and Neisse is final from now on. – Only a peace treaty was to decide the border for good.
   - ✗ The four zones are to become four German states of their own. – The zones are not states. In economic matters Germany was to stay one whole.
 - Solution: Germany is to be demilitarised and denazified.; Each victorious power takes reparations from its own zone.
 - Explanation: Potsdam was about how the victorious powers would run Germany, not about new states. What Germany would look like in the long run stayed open.
@@ -154,8 +156,8 @@ The four zones are not states. In economic matters Germany was to stay one whole
 - Task: The agreement calls the administration of the areas east of the Oder and Neisse “provisional”. What follows from this word?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Only a peace treaty was to fix the final border. – Right, the victorious powers put the decision off until later.
   - ✗ Poland had to give the areas back to Germany after a few years. – The agreement says nothing about that.
+  - ✓ Only a peace treaty was to fix the final border. – Right, the victorious powers put the decision off until later.
   - ✗ German authorities went on administering the areas. – Administration lay with Poland and the Soviet Union.
   - ✗ The Soviet Union was allowed to fix the border alone. – The agreement provided for a joint settlement.
 - Solution: Only a peace treaty was to fix the final border.

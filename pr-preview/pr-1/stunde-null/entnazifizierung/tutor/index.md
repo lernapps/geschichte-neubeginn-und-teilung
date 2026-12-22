@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Neubeginn und 
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -105,9 +107,9 @@ Ein echter Fragebogen ist hier nicht abgebildet, weil es kein Bild gibt, das wir
 - Aufgabe: Konrad Brandt war nur Mitglied und hatte kein Amt in der Partei. Ein Gesetz von 1946 teilte die Menschen in fünf Gruppen ein: Hauptschuldige, Belastete (schwer beteiligt), Minderbelastete (weniger schwer beteiligt), Mitläufer (nur mitgemacht) und Entlastete (nicht schuldig). Welche passte am ehesten zu ihm?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Mitläufer – So hießen Menschen, die nur mitgemacht hatten, ohne selbst Täter zu sein.
   - ✗ Belasteter – Belastete hatten sich stark eingesetzt, Vorteile gezogen oder den Militarismus gefördert.
   - ✗ Entlasteter – Dafür hätte er nachweisen müssen, dass er sich gegen die Nationalsozialisten gewehrt hatte.
+  - ✓ Mitläufer – So hießen Menschen, die nur mitgemacht hatten, ohne selbst Täter zu sein.
   - ✗ Hauptschuldiger – Das waren führende Täter wie Kriegsverbrecher.
 - Lösung: Mitläufer
 - Erklärung: Es zählte nicht nur, ob jemand Mitglied war, sondern auch, was er getan hatte. Deshalb prüfte eine Spruchkammer, ein Gericht aus Bürgern, jeden Fall einzeln.
@@ -148,8 +150,8 @@ Ein echter Fragebogen ist hier nicht abgebildet, weil es kein Bild gibt, das wir
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Der Streit mit der Sowjetunion wurde nun wichtiger. – Ja, die Westmächte wollten die Deutschen als Partner gewinnen.
-  - ✓ Fachleute für Verwaltung und Wirtschaft wurden gebraucht. – Ja, denn wer entlassen war, fehlte beim Wiederaufbau.
   - ✗ Die Siegermächte fanden die Verbrechen nun nicht mehr schlimm. – Nein, die Verbrechen blieben Verbrechen. Das zeigen die Urteile von Nürnberg.
+  - ✓ Fachleute für Verwaltung und Wirtschaft wurden gebraucht. – Ja, denn wer entlassen war, fehlte beim Wiederaufbau.
   - ✗ Die Siegermächte verließen Deutschland schon 1947. – Nein, die Besatzung dauerte bis 1949 und länger.
 - Lösung: Der Streit mit der Sowjetunion wurde nun wichtiger.; Fachleute für Verwaltung und Wirtschaft wurden gebraucht.
 - Erklärung: Zwei Gründe wirkten zusammen, der Streit mit der Sowjetunion und der Bedarf an Fachleuten. Deshalb konnten viele bald wieder in ihren Beruf zurück.
@@ -160,9 +162,9 @@ Ein echter Fragebogen ist hier nicht abgebildet, weil es kein Bild gibt, das wir
 - Aufgabe: Die amerikanische und die sowjetische Zone gingen unterschiedlich vor. Was traf nur für die sowjetische Zone zu?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Großen Landbesitzern nahm man ihr Eigentum. – Ja, die Sowjetunion wollte damit zugleich die Gesellschaft umbauen.
   - ✗ Spruchkammern mit deutschen Laien entschieden. – So lief es in der amerikanischen Zone.
   - ✗ Persilscheine halfen bei der Einstufung. – Persilscheine gab es in der amerikanischen Zone.
+  - ✓ Großen Landbesitzern nahm man ihr Eigentum. – Ja, die Sowjetunion wollte damit zugleich die Gesellschaft umbauen.
   - ✗ Die Hauptkriegsverbrecher wurden vor Gericht gestellt. – Den Prozess in Nürnberg führten alle vier Siegermächte gemeinsam.
 - Lösung: Großen Landbesitzern nahm man ihr Eigentum.
 - Erklärung: Alle Siegermächte wollten den Nationalsozialismus beseitigen. Die Sowjetunion wollte dabei aber auch die Gesellschaft umbauen.

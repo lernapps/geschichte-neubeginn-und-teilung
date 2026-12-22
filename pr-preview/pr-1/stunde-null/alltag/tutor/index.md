@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Neubeginn und 
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -103,9 +105,9 @@ Zwei Begriffe helfen dir beim Urteil. Ein **Bruch** heißt: Etwas ist plötzlich
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Zu wenig Wohnraum für alle – Im dritten Zimmer wohnen Frau Sommer und Paul, die aus Breslau kommen.
+  - ✗ Das Bezahlen von Reparationen – Davon steht nichts im Brief.
   - ✓ Zu wenig Brennstoff im Haus – Das Wasser friert im Eimer, weil die Wohnung so kalt ist.
   - ✓ Tauschen, um Essen zu haben – Die Mutter gibt die Uhr her, weil Kartoffeln gerade mehr wert sind.
-  - ✗ Das Bezahlen von Reparationen – Davon steht nichts im Brief.
 - Lösung: Zu wenig Wohnraum für alle; Zu wenig Brennstoff im Haus; Tauschen, um Essen zu haben
 - Erklärung: Viele Familien hatten dieselben drei Sorgen wie Lotte, nämlich Wohnen, Heizen und Essen.
 - Link: [../?via=tutor#alltag-brief](../?via=tutor#alltag-brief)
@@ -133,10 +135,10 @@ Zwei Begriffe helfen dir beim Urteil. Ein **Bruch** heißt: Etwas ist plötzlich
 - Aufgabe: Was aus diesem Kapitel spricht dagegen, dass 1945 alles bei null begann?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Wer „Mitläufer“ war, durfte oft weiter arbeiten. – Menschen aus der Zeit vorher arbeiteten also auch danach, etwa als Lehrer.
-  - ✓ Hunger und Wohnungsnot hörten 1945 nicht auf. – Die Not war eine Folge des Krieges und ging noch Jahre weiter.
   - ✗ Vier Siegermächte regierten jetzt das Land. – Das ist ein Bruch: Er spricht für einen Neubeginn, nicht dagegen.
-  - ✗ Die Wehrmacht hatte ohne Bedingungen aufgegeben. – Auch das ist ein Bruch mit der Zeit vorher.
+  - ✓ Wer „Mitläufer“ war, durfte oft weiter arbeiten. – Menschen aus der Zeit vorher arbeiteten also auch danach, etwa als Lehrer.
+  - ✗ Die Wehrmacht hatte ohne Bedingungen aufgegeben. – Das ist ein Bruch mit der Zeit vorher.
+  - ✓ Hunger und Wohnungsnot hörten 1945 nicht auf. – Die Not war eine Folge des Krieges und ging noch Jahre weiter.
 - Lösung: Wer „Mitläufer“ war, durfte oft weiter arbeiten.; Hunger und Wohnungsnot hörten 1945 nicht auf.
 - Erklärung: 1945 gab es beides, Bruch und Kontinuität. Ein Urteil muss deshalb beides abwägen.
 - Link: [../?via=tutor#urteil-belege](../?via=tutor#urteil-belege)
@@ -146,8 +148,8 @@ Zwei Begriffe helfen dir beim Urteil. Ein **Bruch** heißt: Etwas ist plötzlich
 - Aufgabe: Welches Urteil über die „Stunde Null“ passt am besten zu den Belegen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Regierung wechselte, doch viele Menschen und Nöte blieben. – Ja, dieses Urteil berücksichtigt Bruch und Kontinuität.
   - ✗ Die Siegermächte beseitigten alle Spuren des Nationalsozialismus sofort. – Nein, die Entnazifizierung dauerte Jahre und ließ viele unbehelligt.
+  - ✓ Die Regierung wechselte, doch viele Menschen und Nöte blieben. – Ja, dieses Urteil berücksichtigt Bruch und Kontinuität.
   - ✗ Im Westen gab es einen Neubeginn, im Osten nur Fortsetzung. – Nein, auch im Osten fanden viele frühere Mitglieder der NSDAP einen Platz.
   - ✗ Bis 1949 änderte sich im Alltag außer der Regierung fast nichts. – Nein, die Zonen, die Flucht und die Einquartierung veränderten den Alltag stark.
 - Lösung: Die Regierung wechselte, doch viele Menschen und Nöte blieben.
