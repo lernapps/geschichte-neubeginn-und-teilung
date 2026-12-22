@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+recap: [geschichte/kriegsende-1945, geschichte/flucht-und-vertreibung]
+scope:
+  de: |
+    Die Seite wiederholt zwei Dinge als Vorwissen. Der Krieg in Europa endete am 8. Mai 1945 damit, dass die Wehrmacht ohne Bedingungen kapitulierte; einen Friedensvertrag gab es 1945 nicht. Die Bilanz: zerstörte Städte, Millionen Tote, Verwundete und Heimatlose. Etwa 12 bis 14 Millionen Deutsche flohen vor der Front oder wurden vertrieben, weil die Staaten im Osten sie nicht mehr im Land haben wollten. Sie verloren Haus und Besitz und kamen oft mit wenig in Gebiete, die selbst zerstört waren.
+  en: |
+    The page revises two things learners should already know. The war in Europe ended on 8 May 1945 with the Wehrmacht surrendering unconditionally; there was no peace treaty in 1945. The toll: destroyed cities, millions dead, wounded or homeless. About 12 to 14 million Germans fled from the front or were expelled because the states in the east no longer wanted them in their countries. They lost homes and property and often arrived with little in areas that were themselves destroyed.
+blocks:
+  - type: text
+    text:
+      de: |
+        Kannst du das schon?
+
+        **Kriegsende 1945:** Ich kann beschreiben, wie der Krieg in Europa mit der bedingungslosen Kapitulation am 8. Mai 1945 endete, und eine Bilanz des Krieges ziehen. Bedingungslos heißt: Die Wehrmacht, das deutsche Militär, musste aufgeben, ohne etwas aushandeln zu können. Der Krieg hatte schlimme Folgen: Viele Städte waren zerstört, Millionen Menschen tot, verwundet oder ohne Heimat. Mehr dazu in der App [Zweiter Weltkrieg](https://lernapps.net/geschichte-zweiter-weltkrieg/).
+
+        **Flucht und Vertreibung:** Ich kann erklären, warum Millionen Deutsche am Ende des Krieges und danach fliehen mussten oder vertrieben wurden, und was das für sie bedeutete. Sie flohen vor der näher rückenden Front oder mussten gehen, weil die Staaten im Osten die Deutschen nicht mehr im Land haben wollten. Sie verloren Haus und Besitz und kamen oft mit wenig in Gebiete, die selbst zerstört waren. Die Forschung nennt etwa 12 bis 14 Millionen Betroffene.
+      en: |
+        Do you know this already?
+
+        **End of the war 1945:** I can describe how the war in Europe ended with the unconditional surrender on 8 May 1945 and take stock of the war. Unconditional means: the Wehrmacht, the German military, had to give up without being able to negotiate anything. The war had terrible results: many cities were destroyed, millions of people were dead, wounded or homeless. More in the app [World War II](https://lernapps.net/geschichte-zweiter-weltkrieg/).
+
+        **Flight and expulsion:** I can explain why millions of Germans had to flee or were expelled at the end of the war and afterwards, and what that meant for them. They fled as the front came closer, or had to leave because the states in the east no longer wanted Germans in their country. They lost their homes and belongings and often arrived with little in regions that were themselves destroyed. Research gives about 12 to 14 million affected people.
+  - type: self-test
+    question:
+      de: Welche Aussage über den 8. Mai 1945 stimmt?
+      en: Which statement about 8 May 1945 is correct?
+    options:
+      - text:
+          de: Die Wehrmacht gab ohne Bedingungen auf.
+          en: The German military gave up unconditionally.
+        correct: true
+        info:
+          de: Ja, die Siegermächte verhandelten mit ihr über nichts.
+          en: Yes, the victorious powers did not negotiate anything with it.
+      - text:
+          de: Deutschland und die Siegermächte schlossen Frieden.
+          en: Germany and the victorious powers made a peace treaty.
+        correct: false
+        info:
+          de: Nein, einen Friedensvertrag gab es 1945 nicht.
+          en: No, there was no peace treaty in 1945.

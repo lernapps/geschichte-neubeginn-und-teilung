@@ -1,0 +1,486 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das Grundgesetz und die Lehren aus Weimar
+  en: The Basic Law and the lessons from Weimar
+description:
+  de: Wichtige Grundsätze des Grundgesetzes von 1949 und was man dafür aus der Weimarer Republik gelernt hat.
+  en: Important principles of the Basic Law of 1949 and what its authors learned from the Weimar Republic.
+competencies: [grundgesetz]
+scope:
+  de: |
+    Die Seite vergleicht die Weimarer Verfassung mit dem Grundgesetz von 1949 in zwei Schaubildern und erklärt die Lehren daraus. Die Westmächte verlangten Demokratie mit Grundrechten, die Deutschen im Parlamentarischen Rat wollten das auch und Weimars Fehler vermeiden; „Grundgesetz“ hieß der Text, weil der Staat vorläufig sein sollte. Lehren: Der Bundespräsident hat wenig Macht, keine Notverordnungen wie nach Artikel 48, wird von der Bundesversammlung statt vom Volk gewählt und kann den Bundestag nur selten auflösen, etwa nach verlorener Vertrauensfrage. Der Bundestag wählt den Kanzler, der Präsident ernennt ihn; stürzen kann ihn der Bundestag nur durch Wahl eines Nachfolgers (konstruktives Misstrauensvotum), damit Regierungen stabil sind. Grundrechte binden Parlament, Regierung und Gerichte, das Bundesverfassungsgericht wacht darüber. Die Ewigkeitsklausel schützt Artikel 1 und die Grundsätze von Artikel 20. Artikel 1 (Menschenwürde) antwortet auf die Entrechtung und Ermordung im NS-Staat.
+
+    Am Ende urteilt die Seite über die Teilung: Die Siegermächte regierten, die USA und die Sowjetunion misstrauten einander (Marshallplan, neues Geld, Berlin-Blockade), und in Potsdam war keine Teilung in Staaten beschlossen worden. Die Westmächte wollten Wiederaufbau und keinen sowjetischen Einfluss im Westen, Frankreich fürchtete ein starkes Deutschland und machte doch mit; die überfallene Sowjetunion wollte Schutz und Einfluss. Im Westen wollten viele Freiheit und ein besseres Leben und bauten den Staat trotz Furcht vor der Teilung, deshalb vorläufig; im Osten bestimmte die SED. Ein abgewogenes Urteil gibt nicht einer Seite allein die Schuld. Von außen hätte vielleicht Vertrauen zwischen USA und Sowjetunion mit gemeinsamer Regierung und Währung die zwei Staaten verhindert. Gegenwartsbezug: Das Grundgesetz gilt seit 1990 für ganz Deutschland, Artikel 1 und Artikel 3 Absatz 1.
+  en: |
+    The page compares the Weimar constitution with the Basic Law of 1949 in two diagrams and explains the lessons. The Western powers demanded democracy with basic rights; the Germans in the Parliamentary Council wanted this too and wanted to avoid Weimar's mistakes; the text was called Basic Law because the state was to be provisional. Lessons: the Federal President has little power, no emergency decrees like Article 48, is elected by the Federal Convention instead of the people and can only rarely dissolve the Bundestag, for instance after a lost vote of confidence. The Bundestag elects the chancellor and the President appoints them; the Bundestag can only remove the chancellor by electing a successor (constructive vote of no confidence), so that governments are stable. Basic rights bind parliament, government and courts, and the Federal Constitutional Court watches over them. The eternity clause protects Article 1 and the principles of Article 20. Article 1 (human dignity) responds to people being stripped of rights and murdered in the Nazi state.
+
+    At the end the page judges the division: the victorious powers governed, the USA and the Soviet Union mistrusted each other (Marshall Plan, new money, Berlin Blockade), and no division into states had been decided at Potsdam. The Western powers wanted reconstruction and no Soviet influence in the West; France feared a strong Germany but went along; the invaded Soviet Union wanted protection and influence. In the West many wanted freedom and a better life and built the state despite fearing division, hence provisional; in the East the SED was in charge. A balanced judgement does not blame one side alone. From outside, trust between the USA and the Soviet Union with a joint government and currency might have prevented two states. Link to today: the Basic Law has applied to all Germany since 1990, Article 1 and Article 3 paragraph 1.
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Zwei Verfassungen im Vergleich
+      en: Two constitutions compared
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Was hat das Grundgesetz aus der Weimarer Republik gelernt?**
+
+            Die Weimarer Demokratie hatte 1933 ein Ende gefunden, und danach herrschten die Nationalsozialisten. Wer 1949 neue Regeln schrieb, wollte das nicht noch einmal erleben. Auf dieser Seite lernst du Grundsätze des Grundgesetzes kennen und die Lehren, die darin stecken.
+
+            Die beiden Schaubilder beantworten die Frage: Wer hat in Weimar und wer im Grundgesetz wie viel Macht? Achte darauf, wer wen wählt, wer wen entlassen oder stürzen kann und wer wen auflösen darf.
+
+            So liest du ein Schaubild: Jeder Kasten ist ein Amt oder eine Gruppe, die Legende erklärt die Farben. Reichstag und Bundestag sind die Parlamente. Die Sätze darunter sagen, wer was mit wem tut. Auf breiten Bildschirmen zeigen Pfeile dasselbe. Zu bedienen gibt es nichts.
+          en: |
+            **Key question: what did the Basic Law learn from the Weimar Republic?**
+
+            The Weimar democracy had come to an end in 1933, and after that the Nazis ruled. Those who wrote new rules in 1949 did not want to go through that again. On this page you get to know principles of the Basic Law and the lessons behind them.
+
+            The two diagrams answer this question: who has how much power in Weimar and who under the Basic Law? Watch who elects whom, who can dismiss or topple whom and who may dissolve whom.
+
+            How to read a diagram: each box is an office or a group, and the key explains the colours. Reichstag and Bundestag are the parliaments. The sentences below say who does what to whom. On wide screens arrows show the same. There is nothing to operate.
+      - type: vue-component
+        component: SchaubildAnzeige
+        props:
+          kaesten: { data: verfassung-weimar-kaesten }
+          pfeile: { data: verfassung-weimar-pfeile }
+          verben: { data: verfassung-weimar-verben }
+          texte:
+            amt: { de: "Amt", en: "Office" }
+            herrscher: { de: "Staatsoberhaupt", en: "Head of state" }
+            liste: { de: "Die Pfeile als Sätze:", en: "The arrows as sentences:" }
+            satz: { de: "{von} {verb} {nach}.", en: "{von} {verb} {nach}." }
+            titel: { de: "Schaubild 1: Verfassung von Weimar 1919", en: "Diagram 1: the Weimar constitution of 1919" }
+            versammlung: { de: "Versammlung", en: "Assembly" }
+            volk: { de: "Volk", en: "People" }
+            weg: { de: "bis", en: "until" }
+            wegSatz: { de: "{satz} (Nicht mehr seit {datum}.)", en: "{satz} (No longer since {datum}.)" }
+        nojs:
+          de: "Schaubild der Weimarer Verfassung: Das Volk wählt Reichstag und Reichspräsident. Der Reichspräsident ernennt und entlässt den Reichskanzler, löst den Reichstag auf und erlässt Notverordnungen. Der Reichstag kann den Kanzler stürzen und Notverordnungen aufheben."
+          en: "Diagram of the Weimar constitution: the people elect the Reichstag and the Reich President. The Reich President appoints and dismisses the Chancellor, dissolves the Reichstag and issues emergency decrees. The Reichstag can topple the Chancellor and cancel emergency decrees."
+      - type: vue-component
+        component: SchaubildAnzeige
+        props:
+          kaesten: { data: verfassung-gg-kaesten }
+          pfeile: { data: verfassung-gg-pfeile }
+          verben: { data: verfassung-gg-verben }
+          texte:
+            amt: { de: "Amt", en: "Office" }
+            herrscher: { de: "Staatsoberhaupt", en: "Head of state" }
+            liste: { de: "Die Pfeile als Sätze:", en: "The arrows as sentences:" }
+            satz: { de: "{von} {verb} {nach}.", en: "{von} {verb} {nach}." }
+            titel: { de: "Schaubild 2: Grundgesetz 1949", en: "Diagram 2: the Basic Law of 1949" }
+            versammlung: { de: "Versammlung", en: "Assembly" }
+            volk: { de: "Volk", en: "People" }
+            weg: { de: "bis", en: "until" }
+            wegSatz: { de: "{satz} (Nicht mehr seit {datum}.)", en: "{satz} (No longer since {datum}.)" }
+        nojs:
+          de: "Schaubild des Grundgesetzes: Das Volk wählt den Bundestag. Der Bundestag wählt den Bundeskanzler, und der Bundespräsident ernennt ihn. Der Bundestag kann den Kanzler nur durch die Wahl eines Nachfolgers stürzen. Der Bundespräsident kann den Bundestag nur selten auflösen, etwa nach einer verlorenen Vertrauensfrage. Das Bundesverfassungsgericht kontrolliert den Bundestag."
+          en: "Diagram of the Basic Law: the people elect the Bundestag. The Bundestag elects the Chancellor and the Federal President appoints him. The Bundestag can topple the Chancellor only by electing a successor. The Federal President can dissolve the Bundestag only rarely, for example after a lost vote of confidence. The Federal Constitutional Court reviews the Bundestag."
+  - type: section
+    id: erklaerung
+    title:
+      de: Was sich geändert hat
+      en: What has changed
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Warum „Grundgesetz“?** Der Parlamentarische Rat nannte seinen Text nicht Verfassung, weil der Staat nur vorläufig sein sollte. Die Westmächte verlangten eine Demokratie mit Grundrechten. Auch die Deutschen im Rat wollten das. Und sie wollten Fehler von Weimar vermeiden.
+
+            - **Schwacher Präsident:** In Weimar konnte der Reichspräsident mit Notverordnungen ohne das Parlament regieren. Deshalb soll der Bundespräsident wenig Macht haben. Er darf keine Notverordnungen wie nach Artikel 48 erlassen, für Notlagen gelten enge Sonderregeln. Auch wählt ihn nicht das Volk, sondern die Bundesversammlung, eine eigene Wahlversammlung. So kann er sich nicht darauf berufen, vom Volk gewählt zu sein, und sich damit gegen das Parlament stellen. Den Bundestag kann er nur selten auflösen, zum Beispiel nach einer verlorenen Vertrauensfrage. Dabei fragt der Kanzler den Bundestag, ob die Mehrheit noch hinter ihm steht.
+            - **Stabile Regierung:** In Weimar wechselten die Regierungen oft. Deshalb kann der Bundestag den Kanzler nur stürzen, wenn er zugleich einen Nachfolger wählt. Das heißt **konstruktives Misstrauensvotum**.
+            - **Starke Grundrechte:** Grundrechte sind Rechte, die jeder Mensch gegenüber dem Staat hat. In Weimar konnten Gesetze sie leicht einschränken. Deshalb müssen jetzt Parlament, Regierung und Gerichte sie beachten. Das Bundesverfassungsgericht wacht darüber.
+            - **Ewigkeitsklausel:** In Weimar ließ sich die Demokratie auch mit Gesetzen abschaffen. Deshalb dürfen Artikel 1 und die Grundsätze von Artikel 20, zum Beispiel die Demokratie, nie geändert werden.
+
+            Die Schaubilder zeigen all das nur vereinfacht.
+          en: |
+            **Why “Basic Law”?** The Parliamentary Council did not call its text a constitution because the state was meant to be temporary. The western powers demanded a democracy with basic rights. The Germans in the Council wanted this too. And they wanted to avoid the mistakes of Weimar.
+
+            - **Weak president:** In Weimar the Reich President could govern without parliament by using emergency decrees. So the Federal President is meant to have little power. He may not issue emergency decrees like those under Article 48, and narrow special rules apply to emergencies. Nor is he elected by the people, but by the Federal Convention, a special electing assembly. So he cannot claim to be elected by the people and use this against parliament. He can dissolve the Bundestag only rarely, for example after a lost vote of confidence. In this vote the Chancellor asks the Bundestag whether the majority still supports him.
+            - **Stable government:** In Weimar governments often changed. That is why the Bundestag can topple the Chancellor only if it elects a successor at the same time. This is called a **constructive vote of no confidence**.
+            - **Strong basic rights:** Basic rights are rights that every person has towards the state. In Weimar, laws could easily restrict them. That is why parliament, government and courts must now respect them. The Federal Constitutional Court watches over this.
+            - **Eternity clause:** In Weimar democracy could also be abolished by laws. That is why Article 1 and the principles of Article 20, for example democracy, may never be changed.
+
+            The diagrams show all this only in a simplified way.
+      - type: definition
+        term: { de: "Grundgesetz", en: "Basic Law" }
+        explanation:
+          de: Die Verfassung der Bundesrepublik Deutschland, beschlossen 1949. Sie gilt seit 1990 für ganz Deutschland.
+          en: The constitution of the Federal Republic of Germany, adopted in 1949. Since 1990 it has applied to the whole of Germany.
+      - type: definition
+        term: { de: "Konstruktives Misstrauensvotum", en: "Constructive vote of no confidence" }
+        explanation:
+          de: Der Bundestag kann einen Kanzler nur stürzen, indem er mit Mehrheit einen neuen Kanzler wählt.
+          en: The Bundestag can topple a chancellor only by electing a new chancellor by majority.
+      - type: quote
+        text:
+          de: "Die Würde des Menschen ist unantastbar. Sie zu achten und zu schützen ist Verpflichtung aller staatlichen Gewalt."
+          en: "Human dignity is inviolable. Respecting and protecting it is the duty of all state authority."
+        origin:
+          author: Grundgesetz für die Bundesrepublik Deutschland
+          work: { de: "Artikel 1, Absatz 1", en: "Article 1, paragraph 1" }
+          year: 1949
+        source:
+          {
+            de: "gesetze-im-internet.de (amtliches Werk); englisch: eigene Übersetzung",
+            en: "gesetze-im-internet.de (official text); English: own translation",
+          }
+        licence: gemeinfrei
+      - type: text
+        text:
+          de: "Die Tabelle beantwortet die Frage: Wer schrieb diese Sätze, für wen und warum?"
+          en: "The table answers this question: who wrote these sentences, for whom and why?"
+      - type: table
+        caption: { de: "Quellenkärtchen zu Artikel 1", en: "Source card for Article 1" }
+        header:
+          - { de: "Frage", en: "Question" }
+          - { de: "Antwort", en: "Answer" }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Der Anfang von Artikel 1 des Grundgesetzes", en: "The opening of Article 1 of the Basic Law" }
+          - - { de: "Wer?", en: "Who?" }
+            - { de: "Der Parlamentarische Rat", en: "The Parliamentary Council" }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "23. Mai 1949", en: "23 May 1949" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - {
+                de: "Für alle Menschen dort, wo das Grundgesetz gilt, und für den Staat",
+                en: "For all people where the Basic Law applies, and for the state",
+              }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Weil die Nationalsozialisten die Menschenwürde verletzt hatten, muss der Staat sie nun schützen",
+                en: "Because the Nazis had violated human dignity, the state must now protect it",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Remnant or tradition?" }
+            - { de: "Überrest: der Gesetzestext selbst", en: "Remnant: the legal text itself" }
+  - type: section
+    id: uebung
+    title: { de: "Übung", en: "Practice" }
+    blocks:
+      - type: matching
+        id: gg-lehren
+        text:
+          de: Welche Lehre zog das Grundgesetz aus welcher Schwäche der Weimarer Verfassung? Ordne zu.
+          en: Which lesson did the Basic Law draw from which weakness of the Weimar constitution? Match them.
+        pairs:
+          - {
+              left:
+                {
+                  de: "Der Reichspräsident konnte mit Notverordnungen ohne den Reichstag regieren",
+                  en: "The Reich President could govern without the Reichstag by emergency decrees",
+                },
+              right:
+                {
+                  de: "Der Bundespräsident hat keine Notverordnungen wie Artikel 48",
+                  en: "The Federal President has no emergency decrees like Article 48",
+                },
+            }
+          - {
+              left: { de: "Regierungen konnten leicht gestürzt werden", en: "Governments could be toppled easily" },
+              right:
+                {
+                  de: "Wer den Kanzler stürzen will, muss zugleich einen Nachfolger wählen",
+                  en: "To topple the Chancellor, one must elect a successor at the same time",
+                },
+            }
+          - {
+              left:
+                {
+                  de: "Gesetze konnten Grundrechte leicht einschränken",
+                  en: "Laws could easily restrict basic rights",
+                },
+              right:
+                {
+                  de: "Auch neue Gesetze müssen die Grundrechte achten, ein Gericht wacht darüber",
+                  en: "New laws must respect basic rights too, and a court watches over this",
+                },
+            }
+          - {
+              left:
+                {
+                  de: "Der Präsident konnte den Reichstag leicht auflösen",
+                  en: "The President could dissolve the Reichstag easily",
+                },
+              right:
+                {
+                  de: "Die Auflösung ist nur selten möglich, etwa nach einer verlorenen Vertrauensfrage",
+                  en: "Dissolution is possible only rarely, for example after a lost vote of confidence",
+                },
+            }
+        explanation:
+          de: Jede Lehre soll einen Fehler verhindern, der die Demokratie in Weimar geschwächt hatte.
+          en: Each lesson is meant to prevent a flaw that had weakened democracy in Weimar.
+      - type: single-choice
+        id: gg-kanzler
+        text:
+          de: "Wie kommt im Grundgesetz ein Bundeskanzler ins Amt?"
+          en: "How does a Chancellor take office under the Basic Law?"
+        options:
+          - text:
+              {
+                de: "Das Volk wählt ihn in einer Direktwahl neben der Bundestagswahl.",
+                en: "The people elect him in a direct election alongside the Bundestag election.",
+              }
+            correct: false
+            info: { de: "Das Volk wählt nur den Bundestag.", en: "The people elect only the Bundestag." }
+          - text:
+              {
+                de: "Der Bundespräsident sucht ihn nach eigenem Ermessen aus und ernennt ihn.",
+                en: "The Federal President picks him at his own discretion and appoints him.",
+              }
+            correct: false
+            info:
+              {
+                de: "So war es in Weimar, wo der Präsident sehr mächtig war.",
+                en: "That was how it was in Weimar, where the president was very powerful.",
+              }
+          - text:
+              {
+                de: "Der Bundestag wählt ihn, der Bundespräsident ernennt ihn.",
+                en: "The Bundestag elects him, the Federal President appoints him.",
+              }
+            correct: true
+            info:
+              {
+                de: "Richtig. Der Bundestag entscheidet, der Präsident führt die Entscheidung aus.",
+                en: "Correct. The Bundestag decides, and the President carries out the decision.",
+              }
+          - text:
+              {
+                de: "Das Bundesverfassungsgericht schlägt ihn dem Bundestag vor.",
+                en: "The Federal Constitutional Court proposes him to the Bundestag.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das Gericht prüft nur, ob sich alle an die Verfassung halten.",
+                en: "The court only checks whether everyone keeps to the constitution.",
+              }
+        explanation:
+          de: "Über den Kanzler entscheidet der Bundestag, nicht der Bundespräsident. Denn in Weimar hatte der Präsident zu viel Macht."
+          en: "The Bundestag, not the Federal President, decides who becomes Chancellor. That is because in Weimar the president had too much power."
+      - type: single-choice
+        id: gg-artikel1
+        text:
+          de: Welche Erfahrung führte zu Artikel 1 des Grundgesetzes?
+          en: Which experience led to Article 1 of the Basic Law?
+        options:
+          - text:
+              {
+                de: "Der NS-Staat hatte Menschen ihre Würde und ihre Rechte genommen.",
+                en: "The Nazi state had taken away people's dignity and their rights.",
+              }
+            correct: true
+            info:
+              {
+                de: "Richtig. Deshalb verpflichtet Artikel 1 den ganzen Staat, die Würde zu schützen.",
+                en: "Correct. That is why Article 1 obliges the whole state to protect dignity.",
+              }
+          - text:
+              {
+                de: "In der Weimarer Verfassung hatten überhaupt keine Grundrechte gestanden.",
+                en: "The Weimar constitution had not contained any basic rights at all.",
+              }
+            correct: false
+            info:
+              {
+                de: "Auch Weimar hatte Grundrechte, aber sie waren schwächer gesichert.",
+                en: "Weimar had basic rights too, but they were less well secured.",
+              }
+          - text:
+              {
+                de: "Die Siegermächte hatten den Deutschen genau diese Sätze vorgeschrieben.",
+                en: "The victorious powers had dictated exactly these sentences to the Germans.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Westmächte stellten Bedingungen, aber diese Sätze schrieben die Deutschen selbst.",
+                en: "The western powers set conditions, but the Germans wrote these sentences themselves.",
+              }
+          - text:
+              {
+                de: "Die Länder, also Teile Deutschlands, wollten ihre eigenen Rechte schützen.",
+                en: "The Länder, the regions of Germany, wanted to protect their own rights.",
+              }
+            correct: false
+            info: { de: "Dafür stehen andere Artikel.", en: "Other articles deal with that." }
+        explanation:
+          de: Die Nationalsozialisten hatten Millionen Menschen entrechtet und ermordet. Deshalb steht der Schutz der Würde ganz am Anfang des Grundgesetzes.
+          en: The Nazis had taken away the rights of millions of people and murdered them. That is why the protection of dignity comes right at the start of the Basic Law.
+  - type: section
+    id: urteil
+    title:
+      de: Urteil und Gegenwart
+      en: Verdict and present
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage des Kapitels: Wie kam es 1949 zu zwei deutschen Staaten?** Jetzt kannst du sie beantworten. Prüfe dafür, was die Belege zeigen.
+          en: |
+            **Key question of the chapter: how did two German states come about in 1949?** Now you can answer it. To do so, test what the evidence shows.
+      - type: multiple-choice
+        id: urteil-staaten
+        text:
+          de: Jemand urteilt, dass der Kalte Krieg zur Teilung Deutschlands führte. Welche Belege stützen dieses Urteil?
+          en: Someone gives the verdict that the Cold War led to the division of Germany. Which pieces of evidence support it?
+        options:
+          - text:
+              {
+                de: "Der Streit um den Marshallplan trennte die Wirtschaft in West und Ost.",
+                en: "The dispute over the Marshall Plan split the economy between West and East.",
+              }
+            correct: true
+            info:
+              {
+                de: "Richtig. Die westlichen Zonen bekamen die Hilfe, die Sowjetunion lehnte sie ab.",
+                en: "Correct. The western zones received the aid, the Soviet Union refused it.",
+              }
+          - text:
+              {
+                de: "In Potsdam beschlossen die Siegermächte, vier getrennte Staaten zu gründen.",
+                en: "At Potsdam the victorious powers decided to found four separate states.",
+              }
+            correct: false
+            info:
+              {
+                de: "In Potsdam ging es um Besatzungszonen, nicht um eigene Staaten. Gemeinsame Fragen sollten die Siegermächte zusammen entscheiden.",
+                en: "Potsdam was about occupation zones, not separate states. The victorious powers were to decide common questions together.",
+              }
+          - text:
+              {
+                de: "Schon 1945 forderten die meisten Deutschen zwei getrennte Staaten.",
+                en: "As early as 1945 most Germans demanded two separate states.",
+              }
+            correct: false
+            info:
+              {
+                de: "Dafür gibt es im Kapitel keinen Beleg. Viele Deutsche fürchteten die Teilung sogar.",
+                en: "There is no evidence for that in the chapter. Many Germans even feared the division.",
+              }
+          - text:
+              {
+                de: "Neues Geld im Westen und die Berlin-Blockade vertieften den Bruch.",
+                en: "New money in the West and the Berlin blockade deepened the rift.",
+              }
+            correct: true
+            info: { de: "Richtig. Jede Seite gab der anderen die Schuld.", en: "Correct. Each side blamed the other." }
+        explanation:
+          de: Die Teilung entstand aus dem Streit der Siegermächte. Die Deutschen in West und Ost machten dabei mit, aber den Rahmen setzten die Siegermächte.
+          en: The division grew out of the dispute among the victorious powers. Germans in West and East took part, but the victorious powers set the framework.
+      - type: single-choice
+        id: urteil-heute
+        text:
+          de: "Wer war schuld an der Teilung? Welches Urteil passt am besten zu den Belegen?"
+          en: "Who was to blame for the division? Which verdict fits the evidence best?"
+        options:
+          - text:
+              {
+                de: "Die Sowjetunion plante die Teilung von Beginn an und setzte sie durch.",
+                en: "The Soviet Union planned the division from the start and carried it out.",
+              }
+            correct: false
+            info:
+              {
+                de: "So sahen es die Westmächte. Aber kein Beleg im Kapitel zeigt einen frühen Plan.",
+                en: "That is how the western powers saw it. But no evidence in the chapter shows an early plan.",
+              }
+          - text:
+              {
+                de: "Die Westmächte planten die Teilung von Beginn an und setzten sie durch.",
+                en: "The western powers planned the division from the start and carried it out.",
+              }
+            correct: false
+            info:
+              {
+                de: "So sah es die Sowjetunion. Aber kein Beleg im Kapitel zeigt einen frühen Plan.",
+                en: "That is how the Soviet Union saw it. But no evidence in the chapter shows an early plan.",
+              }
+          - text:
+              {
+                de: "Die deutschen Politiker in West und Ost entschieden 1949 selbst darüber.",
+                en: "German politicians in West and East decided on it themselves in 1949.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Deutschen waren beteiligt, aber den Rahmen setzten die Siegermächte.",
+                en: "The Germans took part, but the victorious powers set the framework.",
+              }
+          - text:
+              {
+                de: "Die Siegermächte stritten, und West und Ost trieben die Teilung voran.",
+                en: "The victorious powers quarrelled, and West and East pushed the division on.",
+              }
+            correct: true
+            info:
+              {
+                de: "Richtig. Dieses Urteil berücksichtigt, was beide Seiten getan haben.",
+                en: "Correct. This verdict takes into account what both sides did.",
+              }
+        explanation:
+          de: "Ein gutes Urteil prüft die Belege zu beiden Seiten. Es gibt nicht einer Seite allein die Schuld, wenn die Belege das nicht zeigen."
+          en: "A good verdict tests the evidence on both sides. It does not blame one side alone if the evidence does not show that."
+      - type: open-task
+        id: urteil-lage
+        task:
+          de: |
+            Beschreibe in eigenen Worten, wie die Lage in Deutschland 1948 war und was die Menschen dazu brachte, zwei Staaten zu gründen. Denke an die Westmächte, die Sowjetunion und die Deutschen in West und Ost.
+
+            Was hätte sich von außen ändern müssen, damit die Menschen anders gehandelt hätten?
+          en: |
+            Describe in your own words what the situation in Germany was like in 1948 and what made people found two states. Think of the western powers, the Soviet Union and the Germans in West and East.
+
+            What would have had to change from outside for people to act differently?
+        points:
+          - text:
+              de: "Die Lage: Die Siegermächte regierten das Land. Die USA und die Sowjetunion stritten, und Deutschland war in den Streit hineingezogen (neues Geld, Berlin-Blockade)."
+              en: "The situation: the victorious powers governed the country. The USA and the Soviet Union quarrelled, and Germany was drawn into the dispute (new money, Berlin blockade)."
+            source: /zwei-staaten/kalter-krieg/#quellen
+          - text:
+              de: "Die Gründe der Siegermächte: Die Westmächte wollten Wiederaufbau und keinen Einfluss der Sowjetunion im Westen. Die Sowjetunion wollte Schutz vor Deutschland und eigenen Einfluss."
+              en: "The reasons of the victorious powers: the western powers wanted reconstruction and no Soviet influence in the West. The Soviet Union wanted protection from Germany and influence of its own."
+            source: /zwei-staaten/kalter-krieg/#einstieg
+          - text:
+              de: "Die Deutschen: Im Westen wollten viele Freiheit und Wiederaufbau, fürchteten aber die Teilung. Im Osten bestimmte die SED, die der Sowjetunion folgte."
+              en: "The Germans: in the West many wanted freedom and reconstruction but feared the division. In the East the SED was in charge, which followed the Soviet Union."
+            source: /zwei-staaten/doppelte-staatsgruendung/#erklaerung
+          - text:
+              de: "Du nennst, was sich von außen hätte ändern müssen, und begründest es mit „weil“ oder „deshalb“."
+              en: "You name what would have had to change from outside, and give reasons using “because” or “so”."
+            kind: form
+        solution:
+          de: |
+            1948 war Deutschland besiegt und in Zonen geteilt. Entscheiden konnten vor allem die Siegermächte, und die USA und die Sowjetunion misstrauten einander.
+
+            Die Westmächte wollten, dass die Wirtschaft in ihren Zonen wieder läuft, und dass die Sowjetunion dort keinen Einfluss bekommt. Frankreich fürchtete ein starkes Deutschland, machte aber am Ende mit. Die Sowjetunion war von Deutschland überfallen worden. Sie wollte Schutz und Einfluss und sah in den Plänen des Westens eine Gefahr.
+
+            Im Westen wollten viele Deutsche Freiheit und ein besseres Leben. Deshalb arbeiteten ihre Politiker am neuen Staat, obwohl sie die Teilung fürchteten. Darum nannten sie ihn vorläufig. Im Osten bestimmte die SED, die der Sowjetunion folgte.
+
+            Anders hätten die Menschen vielleicht gehandelt, wenn die USA und die Sowjetunion einander vertraut und sich auf eine gemeinsame Regierung und eine gemeinsame Währung für ganz Deutschland geeinigt hätten. Dann hätte es keinen Grund für zwei Staaten gegeben.
+          en: |
+            In 1948 Germany was defeated and divided into zones. It was mainly the victorious powers who could decide, and the USA and the Soviet Union mistrusted each other.
+
+            The western powers wanted the economy in their zones to work again, and they did not want the Soviet Union to gain influence there. France feared a strong Germany but joined in the end. The Soviet Union had been invaded by Germany. It wanted protection and influence and saw a danger in the plans of the West.
+
+            In the West many Germans wanted freedom and a better life. So their politicians worked on the new state although they feared the division. That is why they called it temporary. In the East the SED was in charge, which followed the Soviet Union.
+
+            People might have acted differently if the USA and the Soviet Union had trusted each other and agreed on a joint government and a joint currency for the whole of Germany. Then there would have been no reason for two states.
+      - type: note
+        title: { de: "Gegenwartsbezug", en: "Link to the present" }
+        blocks:
+          - type: text
+            text:
+              de: |
+                Das Grundgesetz gilt heute für ganz Deutschland, also auch für dich. Artikel 1 schützt die Würde jedes Menschen. Artikel 3 Absatz 1 sagt: „Alle Menschen sind vor dem Gesetz gleich.“
+
+                Frag dich: Wo begegnet dir dieser Grundsatz in deinem Alltag?
+              en: |
+                Today the Basic Law applies to the whole of Germany, so it applies to you too. Article 1 protects the dignity of every person. Article 3, paragraph 1, says (own translation): “All people are equal before the law.”
+
+                Ask yourself: where do you meet this principle in your daily life?

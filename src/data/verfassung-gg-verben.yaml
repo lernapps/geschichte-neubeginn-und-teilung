@@ -1,0 +1,23 @@
+# Verben des Verfassungsschaubilds Grundgesetz, Daten für SchaubildAnzeige (G-03).
+- id: waehlt
+  text: { de: wählt, en: elects }
+  mehr: { de: wählen, en: elect }
+- id: ernennt
+  text: { de: ernennt, en: appoints }
+  mehr: { de: ernennen, en: appoint }
+- id: stuerzt
+  text: { de: stürzt, en: topples }
+  mehr: { de: stürzen, en: topple }
+  partikel: { de: "nur durch die Wahl eines Nachfolgers (Art. 67)", en: "only by electing a successor (Art. 67)" }
+- id: loest-auf
+  text: { de: löst, en: dissolves }
+  mehr: { de: lösen, en: dissolve }
+  partikel:
+    {
+      de: "nur selten auf, etwa nach einer verlorenen Vertrauensfrage (Art. 68)",
+      en: "only rarely, for example after a lost vote of confidence (Art. 68)",
+    }
+- id: kontrolliert
+  text: { de: kontrolliert, en: reviews }
+  mehr: { de: kontrollieren, en: review }
+  partikel: { de: "(Art. 93)", en: "(Art. 93)" }

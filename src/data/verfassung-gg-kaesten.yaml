@@ -1,0 +1,38 @@
+# Verfassungsschaubild der Bundesrepublik (Grundgesetz vom 23. Mai 1949), Daten für SchaubildAnzeige (G-03).
+# Eigene Zusammenstellung nach dem Grundgesetz; Aufbau wie verfassung-weimar-kaesten.yaml (Herkunft: lernapps/geschichte-weimarer-republik, #520).
+- id: volk
+  art: volk
+  platz: unten-links
+  name: { de: Wahlberechtigte, en: Voters }
+  zeile: { de: "alle ab 21 Jahren", en: "everyone from age 21" }
+  satzVon: { de: Die Wahlberechtigten, en: The voters }
+  satzNach: { de: die Wahlberechtigten, en: the voters }
+  mehrzahl: true
+- id: bundestag
+  art: versammlung
+  platz: links
+  name: { de: Bundestag, en: Bundestag }
+  zeile: { de: "Wahl alle 4 Jahre", en: "elected every 4 years" }
+  satzVon: { de: Der Bundestag, en: The Bundestag }
+  satzNach: { de: den Bundestag, en: the Bundestag }
+- id: praesident
+  art: herrscher
+  platz: oben
+  name: { de: Bundespräsident, en: Federal President }
+  zeile: { de: "Wahl alle 5 Jahre", en: "elected every 5 years" }
+  satzVon: { de: Der Bundespräsident, en: The Federal President }
+  satzNach: { de: den Bundespräsidenten, en: the Federal President }
+- id: kanzler
+  art: amt
+  platz: rechts
+  name: { de: Bundeskanzler, en: Chancellor }
+  zeile: { de: "und die Minister", en: "and the ministers" }
+  satzVon: { de: Der Bundeskanzler, en: The Chancellor }
+  satzNach: { de: den Bundeskanzler, en: the Chancellor }
+- id: gericht
+  art: amt
+  platz: unten-rechts
+  name: { de: Verfassungsgericht, en: Constitutional Court }
+  zeile: { de: "wacht über Grundrechte", en: "guards basic rights" }
+  satzVon: { de: Das Bundesverfassungsgericht, en: The Federal Constitutional Court }
+  satzNach: { de: das Bundesverfassungsgericht, en: the Federal Constitutional Court }

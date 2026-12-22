@@ -1,0 +1,353 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Der Fragebogen
+  en: The questionnaire
+description:
+  de: Was Entnazifizierung bedeutete und wie die Siegermächte sie durchführten, am Beispiel eines Fragebogens.
+  en: What denazification meant and how the victorious powers carried it out, using a questionnaire.
+competencies: [entnazifizierung]
+scope:
+  de: |
+    Die Seite erklärt die Entnazifizierung: Nationalsozialisten sollten aus Staat, Schulen und Wirtschaft verschwinden und nie wieder Macht bekommen, wie in Potsdam beschlossen. Die Hauptkriegsverbrecher standen ab November 1945 in Nürnberg vor einem Gericht der vier Mächte. In der amerikanischen Zone füllten Millionen Erwachsene einen Fragebogen aus (Beispiel: der erfundene Lehrer Konrad Brandt, NSDAP-Mitglied ohne Amt); ab März 1946 ordneten deutsche Spruchkammern, Gerichte aus Laien, jeden anhand von Angaben und Zeugen ein: Hauptschuldige, Belastete, Minderbelastete, Mitläufer, Entlastete. Davon hing ab, ob jemand weiter arbeiten durfte, deshalb konnte man in Fragebögen etwas verschweigen und viele besorgten sich Persilscheine. Die meisten galten am Ende als Mitläufer. Im Westen wurden die Verfahren milder, weil man im Kalten Krieg die Deutschen als Partner gewinnen wollte und beim Wiederaufbau Fachleute fehlten; Ende der 1940er-Jahre waren sie abgeschlossen. In der sowjetischen Zone gab es Entlassungen und Enteignungen von Großgrundbesitzern und Unternehmern, weil die Sowjetunion die Gesellschaft nach ihrem Vorbild umbauen wollte und diese als Mitverursacher des Nationalsozialismus sah, sowie Speziallager für Verdächtige, auch ohne schwere Schuld. 1948 wurde die Entnazifizierung dort beendet; viele frühere NSDAP-Mitglieder fanden Platz in der SED, weil diese Mitglieder und Fachleute brauchte.
+  en: |
+    The page explains denazification: National Socialists were to disappear from the state, schools and the economy and never hold power again, as decided at Potsdam. The major war criminals stood trial before a court of the four powers in Nuremberg from November 1945. In the American zone millions of adults filled in a questionnaire (example: the invented teacher Konrad Brandt, a Nazi Party member without office); from March 1946 German denazification tribunals made up of lay people classified each person using their statements and witnesses: major offenders, offenders, lesser offenders, followers, exonerated. The group decided whether someone could keep working, so people had reason to leave things out of the questionnaire and many obtained “Persil certificates”. In the end most counted as followers. In the West the proceedings became milder because in the Cold War the Western powers wanted the Germans as partners and specialists were missing for reconstruction; they were finished by the end of the 1940s. In the Soviet zone there were dismissals and expropriation of large landowners and business owners, because the Soviet Union wanted to reshape society on its own model and saw them as having helped make National Socialism possible, as well as special camps for suspects, including people without serious guilt. Denazification was ended there in 1948; many former Nazi Party members found a place in the SED because it needed members and specialists.
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein Fragebogen für Großvater Konrad
+      en: A questionnaire for Grandfather Konrad
+    blocks:
+      - type: text
+        text:
+          de: |
+            Frühjahr 1946 in Frankfurt am Main. **Konrad Brandt** (61) ist Lehrer an einem Gymnasium und Großvater von Lotte und Karl. Er will wieder unterrichten, denn er braucht seine Stelle.
+
+            Doch die Amerikaner regieren hier. Sie wollen keine Nationalsozialisten in den Schulen. Deshalb darf Konrad erst wieder unterrichten, wenn er einen Fragebogen ausgefüllt hat.
+
+            Die Familie Brandt ist **erfunden**. Der Fragebogen unten ist eine **Nachbildung**: Er ist den echten Formularen der Militärregierung nachgemacht. Das Original hatte 131 Fragen.
+
+            Nach dieser Seite kannst du erklären, was Entnazifizierung bedeutete und wie die Siegermächte sie durchführten.
+          en: |
+            Spring 1946 in Frankfurt am Main. **Konrad Brandt** (61) teaches at a grammar school and is the grandfather of Lotte and Karl. He wants to teach again because he needs his job.
+
+            But the Americans govern here. They do not want National Socialists in the schools. So Konrad may only teach again once he has filled in a questionnaire.
+
+            The Brandt family is **invented**. The questionnaire below is a **reconstruction**: it copies the style of the real forms of the military government. The original had 131 questions.
+
+            After this page you can explain what denazification meant and how the victorious powers carried it out.
+      - type: text
+        text:
+          de: "Was wollten die Amerikaner von Konrad wissen? Die Tabelle zeigt vier der Fragen und seine Antworten. Die NSDAP war die Partei der Nationalsozialisten, SA und SS waren ihre Kampftruppen."
+          en: "What did the Americans want to know from Konrad? The table shows four of the questions and his answers. The Nazi Party (NSDAP) was the party of the National Socialists, and the SA and SS were its fighting units."
+      - type: table
+        caption:
+          de: Fragebogen von Konrad Brandt (erfunden, nachgebildet)
+          en: Questionnaire of Konrad Brandt (invented, reconstructed)
+        header:
+          - { de: "Frage", en: "Question" }
+          - { de: "Antwort", en: "Answer" }
+        rowHeaders: true
+        rows:
+          - - { de: "Waren Sie Mitglied der NSDAP? Seit wann?", en: "Were you a member of the Nazi Party? Since when?" }
+            - { de: "Ja, seit 1937", en: "Yes, since 1937" }
+          - - { de: "Gehörten Sie der SA oder der SS an?", en: "Did you belong to the SA or the SS?" }
+            - { de: "Nein", en: "No" }
+          - - { de: "Hatten Sie ein Amt in der Partei?", en: "Did you hold an office in the party?" }
+            - { de: "Nein", en: "No" }
+          - - {
+                de: "Waren Sie im Nationalsozialistischen Lehrerbund?",
+                en: "Were you in the National Socialist Teachers'' League?",
+              }
+            - { de: "Ja, seit 1934", en: "Yes, since 1934" }
+      - type: text
+        text:
+          de: "Ein echter Fragebogen ist hier nicht abgebildet, weil es kein Bild gibt, das wir frei verwenden dürfen. Ansehen kannst du ihn hier: [Fragebogen zur Entnazifizierung 1946 (German History in Documents and Images)](https://germanhistorydocs.org/de/die-besatzungszeit-und-die-entstehung-zweier-staaten-1945-1961/fragebogen-zur-entnazifizierung-1946)."
+          en: "A real questionnaire is not shown here because there is no picture of it that we are free to use. You can look at one here: [Questionnaire on denazification 1946 (German History in Documents and Images)](https://germanhistorydocs.org/de/die-besatzungszeit-und-die-entstehung-zweier-staaten-1945-1961/fragebogen-zur-entnazifizierung-1946)."
+      - type: single-choice
+        id: fragebogen-einstufung
+        text:
+          de: "Konrad Brandt war nur Mitglied und hatte kein Amt in der Partei. Ein Gesetz von 1946 teilte die Menschen in fünf Gruppen ein: Hauptschuldige, Belastete (schwer beteiligt), Minderbelastete (weniger schwer beteiligt), Mitläufer (nur mitgemacht) und Entlastete (nicht schuldig). Welche passte am ehesten zu ihm?"
+          en: "Konrad Brandt was only a member and held no office in the party. A law of 1946 sorted people into five groups: major offenders, offenders (heavily involved), lesser offenders (less heavily involved), followers (only went along) and exonerated persons (not guilty). Which one fitted him best?"
+        options:
+          - text: { de: "Belasteter", en: "Offender" }
+            correct: false
+            info:
+              {
+                de: "Belastete hatten sich stark eingesetzt, Vorteile gezogen oder den Militarismus gefördert.",
+                en: "Offenders had been very active, had profited or had promoted militarism.",
+              }
+          - text: { de: "Entlasteter", en: "Exonerated person" }
+            correct: false
+            info:
+              {
+                de: "Dafür hätte er nachweisen müssen, dass er sich gegen die Nationalsozialisten gewehrt hatte.",
+                en: "For that he would have had to prove that he had resisted the National Socialists.",
+              }
+          - text: { de: "Mitläufer", en: "Follower" }
+            correct: true
+            info:
+              {
+                de: "So hießen Menschen, die nur mitgemacht hatten, ohne selbst Täter zu sein.",
+                en: "This was the name for people who had only gone along without being perpetrators themselves.",
+              }
+          - text: { de: "Hauptschuldiger", en: "Major offender" }
+            correct: false
+            info:
+              {
+                de: "Das waren führende Täter wie Kriegsverbrecher.",
+                en: "These were leading perpetrators such as war criminals.",
+              }
+        explanation:
+          de: Es zählte nicht nur, ob jemand Mitglied war, sondern auch, was er getan hatte. Deshalb prüfte eine Spruchkammer, ein Gericht aus Bürgern, jeden Fall einzeln.
+          en: What counted was not only whether someone was a member but also what they had done. So a tribunal (Spruchkammer), a court of ordinary citizens, looked at each case on its own.
+  - type: section
+    id: erklaerung
+    title:
+      de: Was Entnazifizierung war
+      en: What denazification was
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Was heißt Entnazifizierung?** **Entnazifizierung** heißt: Nationalsozialisten sollten aus Staat, Schulen und Wirtschaft verschwinden. Sie sollten nie wieder Macht bekommen. Das hatten die Siegermächte in Potsdam beschlossen.
+
+            **Der Prozess in Nürnberg.** Die wichtigsten Täter kamen vor ein Gericht der vier Siegermächte. Seit November 1945 standen diese Hauptkriegsverbrecher in Nürnberg vor Gericht.
+
+            **Amerikanische Zone: Fragebogen und Spruchkammer.** Hier mussten Millionen Erwachsene einen Fragebogen ausfüllen. Seit März 1946 entschieden dann deutsche **Spruchkammern**. Das waren Gerichte aus Laien, also aus Menschen ohne Ausbildung zum Richter. Sie ordneten jeden in eine von fünf Gruppen ein: Hauptschuldige (führende Täter), Belastete (stark eingesetzt oder Vorteile gezogen), Minderbelastete (weniger schwer beteiligt), Mitläufer (nur mitgemacht) und Entlastete (haben sich nachweislich gewehrt).
+
+            **Persilscheine.** Von der Gruppe hing ab, ob jemand weiter arbeiten durfte. Deshalb hatten viele Grund, im Fragebogen etwas zu verschweigen. Und deshalb ließen sich viele von Nachbarn oder Bekannten bestätigen, dass sie keine überzeugten Nationalsozialisten gewesen seien. Solche Papiere „wuschen“ fast jeden „rein“. Darum hießen sie **Persilscheine**, nach dem Waschmittel Persil. Am Ende galten die meisten als „Mitläufer“, also als Menschen, die nur mitgemacht hatten.
+
+            **Mildere Verfahren im Westen.** Mit der Zeit urteilte man milder, und dafür gab es zwei Gründe. Erstens begann der Kalte Krieg, ein Streit zwischen den USA und der Sowjetunion. Die Westmächte, also die USA, Großbritannien und Frankreich, wollten die Deutschen jetzt als Partner gewinnen. Zweitens fehlten beim Wiederaufbau Fachleute, zum Beispiel in Ämtern und Betrieben. Ende der 1940er-Jahre waren die Verfahren abgeschlossen.
+
+            **Sowjetische Zone: Entlassung und Enteignung.** Auch hier mussten viele Menschen ihre Stellen in Verwaltung und Schulen verlassen. Außerdem nahm man großen Landbesitzern und Unternehmern ihr Eigentum weg. Man nennt das enteignen. Die Sowjetunion wollte die Gesellschaft nach ihrem Vorbild umbauen. Aus ihrer Sicht hatten diese Reichen den Nationalsozialismus mit möglich gemacht.
+
+            **Speziallager.** Die sowjetische Militärregierung sperrte Verdächtige in Speziallager, weil sie diese Menschen für gefährlich hielten. Darunter waren auch Menschen ohne schwere Schuld.
+
+            **Ende im Osten.** 1948 erklärte die sowjetische Militärregierung die Entnazifizierung für beendet. Danach fanden viele frühere Mitglieder der NSDAP trotz ihrer Vergangenheit einen Platz in der SED, der Partei, die im Osten die Macht bekam. Denn die neue Partei brauchte Mitglieder und Fachleute.
+          en: |
+            **What is denazification?** **Denazification** means: National Socialists were to disappear from the state, schools and business. They were never to have power again. The victorious powers had decided this at Potsdam.
+
+            **The trial at Nuremberg.** The most important perpetrators were brought before a court of the four victorious powers. From November 1945 these main war criminals stood trial at Nuremberg.
+
+            **American zone: questionnaire and tribunal.** Here millions of adults had to fill in a questionnaire. From March 1946 German **tribunals** (Spruchkammern) then made the decisions. These were courts of lay people, that is, people not trained as judges. They placed each person in one of five groups: major offenders (leading perpetrators), offenders (very active or profited), lesser offenders (less heavily involved), followers (only went along) and exonerated persons (can be shown to have resisted).
+
+            **Persilscheine.** The group decided whether someone was allowed to go on working. So many had a reason to hide things in the questionnaire. And so many asked neighbours or acquaintances to confirm that they had not been convinced Nazis. Such papers "washed" almost everyone "clean". That is why they were called **Persilscheine**, after the washing powder Persil. In the end most people counted as "followers", that is, people who had only gone along.
+
+            **Milder procedures in the West.** Over time the judgements became milder, for two reasons. First, the Cold War began, a quarrel between the USA and the Soviet Union. The western powers, the USA, Great Britain and France, now wanted to win the Germans as partners. Second, experts were missing for rebuilding, for example in offices and firms. By the end of the 1940s the procedures were finished.
+
+            **Soviet zone: dismissal and expropriation.** Here too many people had to leave their jobs in administration and schools. In addition, large landowners and business owners had their property taken away. This is called expropriation. The Soviet Union wanted to rebuild society on its own model. In its view these rich people had helped to make National Socialism possible.
+
+            **Special camps.** The Soviet military government locked suspects up in special camps because it thought they were dangerous. Among them were also people without serious guilt.
+
+            **The end in the East.** In 1948 the Soviet military government declared denazification finished. After that, many former members of the Nazi Party found a place in the SED despite their past. The SED was the party that came to power in the East, and it was new: it needed members and experts.
+      - type: definition
+        term: { de: "Entnazifizierung", en: "Denazification" }
+        explanation:
+          de: Der Versuch der Siegermächte, Nationalsozialisten aus Staat, Schulen und Wirtschaft zu entfernen.
+          en: The attempt of the victorious powers to remove National Socialists from the state, schools and business.
+      - type: definition
+        term: { de: "Spruchkammer", en: "Denazification tribunal (Spruchkammer)" }
+        explanation:
+          de: Ein Gericht aus Laien in der amerikanischen Zone. Es entschied ab 1946, in welche Gruppe ein Mensch kam.
+          en: A court of lay people in the American zone. From 1946 it decided which group a person was placed in.
+      - type: definition
+        term: { de: "Persilschein", en: "Persilschein" }
+        explanation:
+          de: Ein Schreiben von Bekannten, in dem steht, dass jemand kein überzeugter Nationalsozialist war. Der Name kommt vom Waschmittel Persil.
+          en: A letter from acquaintances saying that someone had not been a convinced Nazi. The name comes from the washing powder Persil.
+  - type: section
+    id: uebung
+    title: { de: "Übung", en: "Practice" }
+    blocks:
+      - type: matching
+        id: entnazi-gruppen
+        text:
+          de: In welche Gruppe ordnete die Spruchkammer einen solchen Menschen ein? Ordne zu.
+          en: Which group did the tribunal put such a person in? Match them.
+        pairs:
+          - {
+              left: { de: "Hat bei Verbrechen an führender Stelle mitgemacht", en: "Played a leading part in crimes" },
+              right: { de: "Hauptschuldiger", en: "Major offender" },
+            }
+          - {
+              left:
+                {
+                  de: "Hat sich stark eingesetzt oder Vorteile gezogen",
+                  en: "Was very active for the regime or profited from it",
+                },
+              right: { de: "Belasteter", en: "Offender" },
+            }
+          - {
+              left: { de: "War nur Mitglied und zahlte Beiträge", en: "Was only a member and paid dues" },
+              right: { de: "Mitläufer", en: "Follower" },
+            }
+          - {
+              left:
+                {
+                  de: "Hat sich nachweislich gegen die Nationalsozialisten gewehrt",
+                  en: "Can be shown to have resisted the Nazis",
+                },
+              right: { de: "Entlasteter", en: "Exonerated person" },
+            }
+        explanation:
+          de: Die Gruppen zeigten, wie viel Schuld jemand trug.
+          en: The groups showed how much guilt a person had.
+      - type: single-choice
+        id: entnazi-quelle
+        text:
+          de: Ein ausgefüllter Fragebogen ist eine Quelle. Warum darf man nicht alles glauben, was darin steht?
+          en: A completed questionnaire is a source. Why should you not believe everything in it?
+        options:
+          - text:
+              {
+                de: "Die Fragebögen wurden erst Jahrzehnte später geschrieben.",
+                en: "The questionnaires were written only decades later.",
+              }
+            correct: false
+            info:
+              {
+                de: "Sie entstanden 1945 und 1946, also in der Zeit selbst.",
+                en: "They were made in 1945 and 1946, that is in the time itself.",
+              }
+          - text:
+              {
+                de: "Die Amerikaner haben alle Antworten selbst eingetragen.",
+                en: "The Americans entered all the answers themselves.",
+              }
+            correct: false
+            info: { de: "Die Menschen füllten die Bögen selbst aus.", en: "People filled in the forms themselves." }
+          - text:
+              {
+                de: "In den Fragebögen standen nur erfundene Fragen.",
+                en: "The questionnaires contained only invented questions.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Fragen stammten von der Militärregierung.",
+                en: "The questions came from the military government.",
+              }
+          - text:
+              {
+                de: "Wer ihn ausfüllte, hatte Grund, etwas zu verschweigen.",
+                en: "The people filling it in had a reason to hide things.",
+              }
+            correct: true
+            info:
+              {
+                de: "Von der Einstufung, also der Gruppe, hing ab, ob sie arbeiten durften.",
+                en: "Their group decided whether they were allowed to work.",
+              }
+        explanation:
+          de: Der Fragebogen zeigt, was jemand angab, aber nicht immer, was stimmte. Deshalb hörten die Spruchkammern auch Zeugen.
+          en: The questionnaire shows what someone stated, but not always what was true. That is why the tribunals also heard witnesses.
+      - type: ordering
+        id: entnazi-ablauf
+        text:
+          de: Bring den Ablauf eines Verfahrens in der amerikanischen Zone in die richtige Reihenfolge.
+          en: Put the course of a procedure in the American zone in the right order.
+        items:
+          - { de: "Der Mensch füllt den Fragebogen aus", en: "The person fills in the questionnaire" }
+          - { de: "Die Spruchkammer prüft Angaben und Zeugen", en: "The tribunal checks statements and witnesses" }
+          - { de: "Die Spruchkammer ordnet ihn in eine Gruppe ein", en: "The tribunal places him in a group" }
+          - {
+              de: "Die Gruppe entscheidet, ob er wieder arbeiten darf",
+              en: "The group decides whether he may work again",
+            }
+        explanation:
+          de: Zuerst sammelte man die Angaben, dann prüfte man sie. Erst danach konnte die Spruchkammer entscheiden, was mit dem Menschen geschieht.
+          en: First the facts were collected, then checked. Only then could the tribunal decide what would happen to the person.
+      - type: multiple-choice
+        id: entnazi-wandel
+        text:
+          de: Warum wurde die Entnazifizierung in den westlichen Zonen mit den Jahren milder?
+          en: Why did denazification in the western zones become milder over the years?
+        options:
+          - text:
+              {
+                de: "Der Streit mit der Sowjetunion wurde nun wichtiger.",
+                en: "The quarrel with the Soviet Union now mattered more.",
+              }
+            correct: true
+            info:
+              {
+                de: "Ja, die Westmächte wollten die Deutschen als Partner gewinnen.",
+                en: "Yes, the western powers wanted to win the Germans as partners.",
+              }
+          - text:
+              {
+                de: "Die Siegermächte fanden die Verbrechen nun nicht mehr schlimm.",
+                en: "The victorious powers no longer found the crimes serious.",
+              }
+            correct: false
+            info:
+              {
+                de: "Nein, die Verbrechen blieben Verbrechen. Das zeigen die Urteile von Nürnberg.",
+                en: "No, the crimes remained crimes. The Nuremberg verdicts show this.",
+              }
+          - text:
+              {
+                de: "Fachleute für Verwaltung und Wirtschaft wurden gebraucht.",
+                en: "Experts for administration and business were needed.",
+              }
+            correct: true
+            info:
+              {
+                de: "Ja, denn wer entlassen war, fehlte beim Wiederaufbau.",
+                en: "Yes, because anyone dismissed was missing when the country was rebuilt.",
+              }
+          - text:
+              {
+                de: "Die Siegermächte verließen Deutschland schon 1947.",
+                en: "The victorious powers left Germany as early as 1947.",
+              }
+            correct: false
+            info:
+              {
+                de: "Nein, die Besatzung dauerte bis 1949 und länger.",
+                en: "No, the occupation lasted until 1949 and longer.",
+              }
+        explanation:
+          de: Zwei Gründe wirkten zusammen, der Streit mit der Sowjetunion und der Bedarf an Fachleuten. Deshalb konnten viele bald wieder in ihren Beruf zurück.
+          en: Two reasons worked together, the quarrel with the Soviet Union and the need for experts. So many people could soon return to their jobs.
+      - type: single-choice
+        id: entnazi-ost-west
+        text:
+          de: Die amerikanische und die sowjetische Zone gingen unterschiedlich vor. Was traf nur für die sowjetische Zone zu?
+          en: The American and the Soviet zones proceeded differently. What applied only to the Soviet zone?
+        options:
+          - text:
+              { de: "Spruchkammern mit deutschen Laien entschieden.", en: "Tribunals of German lay people decided." }
+            correct: false
+            info: { de: "So lief es in der amerikanischen Zone.", en: "That is how it worked in the American zone." }
+          - text:
+              { de: "Persilscheine halfen bei der Einstufung.", en: "Persilscheine helped with the classification." }
+            correct: false
+            info:
+              {
+                de: "Persilscheine gab es in der amerikanischen Zone.",
+                en: "Persilscheine were used in the American zone.",
+              }
+          - text:
+              { de: "Großen Landbesitzern nahm man ihr Eigentum.", en: "Large landowners had their property taken." }
+            correct: true
+            info:
+              {
+                de: "Ja, die Sowjetunion wollte damit zugleich die Gesellschaft umbauen.",
+                en: "Yes, the Soviet Union wanted to remodel society at the same time.",
+              }
+          - text:
+              {
+                de: "Die Hauptkriegsverbrecher wurden vor Gericht gestellt.",
+                en: "The main war criminals were put on trial.",
+              }
+            correct: false
+            info:
+              {
+                de: "Den Prozess in Nürnberg führten alle vier Siegermächte gemeinsam.",
+                en: "All four victorious powers held the Nuremberg trial together.",
+              }
+        explanation:
+          de: Alle Siegermächte wollten den Nationalsozialismus beseitigen. Die Sowjetunion wollte dabei aber auch die Gesellschaft umbauen.
+          en: All the victorious powers wanted to get rid of National Socialism. But the Soviet Union also wanted to remodel society.

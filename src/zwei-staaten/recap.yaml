@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+recap: [geschichte/weimarer-verfassung]
+scope:
+  de: |
+    Die Seite wiederholt Vorwissen zur Weimarer Verfassung: Das Volk wählte Reichstag und Reichspräsident. Der Präsident konnte den Kanzler ernennen und entlassen, den Reichstag auflösen und nach Artikel 48 Notverordnungen erlassen, die ohne Beschluss des Parlaments wie Gesetze galten. Seine große Macht war eine Schwäche.
+  en: |
+    The page revises prior knowledge about the Weimar constitution: the people elected the Reichstag and the Reich President. The President could appoint and dismiss the chancellor, dissolve the Reichstag and, under Article 48, issue emergency decrees that applied like laws without a vote by parliament. His great power was a weakness.
+blocks:
+  - type: text
+    text:
+      de: |
+        Kannst du das schon?
+
+        **Weimarer Verfassung:** Ich kann Stärken und Schwächen der Weimarer Reichsverfassung erklären. Eine Schwäche war zum Beispiel die große Macht des Reichspräsidenten.
+
+        In der Weimarer Republik wählte das Volk den Reichstag, also das Parlament, und den Reichspräsidenten. Der Präsident konnte den Kanzler ernennen und entlassen. Er konnte auch den Reichstag auflösen. Und nach Artikel 48 durfte er Notverordnungen erlassen: Das sind Regeln, die wie Gesetze gelten, obwohl das Parlament sie nicht beschlossen hat.
+
+        Mehr dazu findest du in der App [Weimarer Republik](https://lernapps.net/geschichte-weimarer-republik/).
+      en: |
+        Do you know this already?
+
+        **Weimar constitution:** I can explain strengths and weaknesses of the Weimar Reich constitution. One weakness, for example, was the great power of the Reich President.
+
+        In the Weimar Republic the people elected the Reichstag, which was the parliament, and the Reich President. The President could appoint and dismiss the Chancellor. He could also dissolve the Reichstag. And under Article 48 he was allowed to issue emergency decrees: these are rules that apply like laws although parliament did not pass them.
+
+        You find more about this in the app [Weimar Republic](https://lernapps.net/geschichte-weimarer-republik/).
+  - type: self-test
+    question:
+      de: Wer konnte in der Weimarer Republik den Reichstag auflösen?
+      en: Who could dissolve the Reichstag in the Weimar Republic?
+    options:
+      - text: { de: "Der Reichspräsident", en: "The Reich President" }
+        correct: true
+        info:
+          {
+            de: "Richtig. Das gab dem Präsidenten große Macht über das Parlament.",
+            en: "Correct. This gave the President great power over parliament.",
+          }
+      - text: { de: "Der Reichskanzler allein", en: "The Chancellor alone" }
+        correct: false
+        info:
+          {
+            de: "Der Kanzler durfte das nicht. Auflösen konnte den Reichstag nur der Präsident.",
+            en: "The Chancellor was not allowed to do that. Only the President could dissolve the Reichstag.",
+          }

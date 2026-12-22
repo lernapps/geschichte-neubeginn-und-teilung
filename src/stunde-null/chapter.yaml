@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Stunde Null?
+  en: Zero hour?
+summary:
+  de: Nach dem Krieg teilen die Siegermächte Deutschland in Zonen. Die Familie Brandt hungert und friert, und der Großvater muss einen Fragebogen ausfüllen. Begann 1945 wirklich alles neu?
+  en: After the war the victorious powers divide Germany into zones. The Brandt family goes hungry and freezes, and the grandfather has to fill in a questionnaire. Did everything really start anew in 1945?
+pages: [recap, zonen, entnazifizierung, alltag]

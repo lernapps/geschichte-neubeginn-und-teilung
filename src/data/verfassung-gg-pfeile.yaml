@@ -1,0 +1,7 @@
+# Pfeile des Verfassungsschaubilds Grundgesetz (Artikel 38, 63, 67, 68, 93), Daten für SchaubildAnzeige (G-03).
+- { von: volk, nach: bundestag, verb: waehlt }
+- { von: bundestag, nach: kanzler, verb: waehlt }
+- { von: praesident, nach: kanzler, verb: ernennt }
+- { von: bundestag, nach: kanzler, verb: stuerzt }
+- { von: praesident, nach: bundestag, verb: loest-auf }
+- { von: gericht, nach: bundestag, verb: kontrolliert }
